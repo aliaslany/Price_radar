@@ -3,6 +3,13 @@ main = "src/index.ts"
 compatibility_date = "2025-09-01"
 workers_dev = true
 
+# ساب‌دامین priceradar.startstar.ir به سرویس startstar-sites متصل است (Custom Domain)
+# و فقط مسیرهای /api/* و /webhook به این Worker هدایت می‌شوند تا وب‌هوک تلگرام و API بدون CORS هم فعال بمانند.
+routes = [
+  { pattern = "priceradar.startstar.ir/api/*", zone_name = "startstar.ir" },
+  { pattern = "priceradar.startstar.ir/webhook", zone_name = "startstar.ir" }
+]
+
 [observability]
 enabled = true
 
@@ -16,10 +23,6 @@ database_id = "9d9ac072-e952-40bd-ae0d-e10b0f2bc38c"
 
 [vars]
 GITHUB_REPO = "aliaslany/Price_radar"
-
-# نکته: ساب‌دامین priceradar.startstar.ir از طریق سرویس startstar-sites به GitHub Pages متصل است.
-# تنها مسیرهای API و وب‌هوک تلگرام (در صورت پشتیبانی Route کنار Custom Domain) به این Worker هدایت می‌شوند
-# و همچنین آدرس مستقیم price-radar.a77aslani.workers.dev همیشه فعال است.
 
 # مقادیر محرمانه با wrangler secret put تنظیم می‌شوند:
 #   TELEGRAM_BOT_TOKEN
