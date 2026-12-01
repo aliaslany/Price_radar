@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T21:58:44.592Z",
+  "updatedAt": "2026-12-01T22:10:20.948Z",
   "usdRate": {
     "usdToman": 296813,
     "usdBestSellToman": 297027,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-01T21:58:06.451Z",
+    "updatedAt": "2026-12-01T22:09:59.668Z",
     "history": [
       {
         "date": "1405/07/25",
@@ -531,7 +531,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4084
+        "count": 4085
       },
       "source": "digikala",
       "error": null,
@@ -1275,7 +1275,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53249
+        "count": 53252
       },
       "source": "digikala",
       "error": null,
@@ -1705,6 +1705,31 @@
       "error": null
     },
     {
+      "id": "digikala:5113170",
+      "dkp": "5113170",
+      "url": "https://www.digikala.com/product/dkp-5113170/",
+      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
+      "titleEn": "",
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2710200,
+      "rrpPrice": 8320000,
+      "discountPercent": 67,
+      "currency": "IRR",
+      "available": true,
+      "seller": "بهدارو رسان",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 5565
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:7158804",
       "dkp": "7158804",
       "url": "https://www.digikala.com/product/dkp-7158804/",
@@ -1725,31 +1750,6 @@
       "rating": {
         "rate": 4.5,
         "count": 16746
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:5113170",
-      "dkp": "5113170",
-      "url": "https://www.digikala.com/product/dkp-5113170/",
-      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2900000,
-      "rrpPrice": 8320000,
-      "discountPercent": 65,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 5565
       },
       "source": "digikala",
       "error": null
@@ -1949,7 +1949,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 7622
+        "count": 7623
       },
       "source": "digikala",
       "error": null
