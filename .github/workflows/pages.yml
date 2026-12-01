@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "docs/**"
+      - "prices.json"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

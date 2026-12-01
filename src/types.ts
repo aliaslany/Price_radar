@@ -9,14 +9,55 @@ export interface Env {
   VAPID_SUBJECT?: string;
 }
 
+export interface PriceHistoryPoint {
+  t: string;
+  p: number; // Rial
+  rrp?: number; // Rial
+}
+
+export interface ProductRating {
+  rate: number;
+  count: number;
+}
+
 export interface ScrapedProduct {
   id: string;
+  dkp?: string;
   title: string;
-  price: number;
+  titleEn?: string;
+  brand?: string;
+  category?: string;
+  image?: string;
+  price: number; // Rial (Digikala native selling_price)
+  rrpPrice?: number;
+  discountPercent?: number;
   currency: "IRR";
   available: boolean;
+  seller?: string;
+  warranty?: string;
+  badge?: string;
+  isIncredible?: boolean;
+  rating?: ProductRating | null;
   url: string;
   source: string;
+  minPrice?: number;
+  maxPrice?: number;
+  avgPrice?: number;
+  history?: PriceHistoryPoint[];
+  error?: string | null;
+}
+
+export interface PricesSnapshot {
+  updatedAt: string;
+  usdRate?: {
+    usdToman: number;
+    usdBestSellToman?: number;
+    source: string;
+    updatedAt: string;
+    history?: { date: string; rateToman: number }[];
+  };
+  products: (Partial<ScrapedProduct> & { id: string; url: string; title: string; error: string | null })[];
+  trending?: ScrapedProduct[];
 }
 
 export interface Scraper {

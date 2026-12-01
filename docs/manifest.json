@@ -1,11 +1,20 @@
 {
-  "name": "Price Radar",
-  "short_name": "Price Radar",
+  "name": "رادار قیمت | Price Radar",
+  "short_name": "رادار قیمت",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#08101d",
-  "theme_color": "#0b1220",
-  "description": "رصد قیمت محصولات دیجی‌کالا"
+  "background_color": "#070910",
+  "theme_color": "#0b1120",
+  "description": "پایش هوشمند قیمت دیجی‌کالا، تحلیل ارزش دلاری واقعی، نمودار ۳۰ روزه و هشدار افت قیمت",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

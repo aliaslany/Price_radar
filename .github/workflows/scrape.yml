@@ -3,7 +3,7 @@ name: Scrape Prices
 on:
   schedule:
     - cron: "*/30 * * * *"
-  workflow_dispatch: {}   # این بخش اجازه می‌ده Worker با API درخواست اجرای فوری بده
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Run scraper
         run: node scripts/scrape.js
@@ -25,6 +25,6 @@ jobs:
         run: |
           git config user.name "price-radar-bot"
           git config user.email "actions@github.com"
-          git add prices.json
+          git add prices.json docs/prices.json
           git diff --quiet --cached || git commit -m "chore: update prices [skip ci]"
           git push

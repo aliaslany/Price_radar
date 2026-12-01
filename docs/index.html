@@ -1,18 +1,414 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Price Radar؛ رصد قیمت محصولات دیجی‌کالا بدون نیاز به تلگرام."><meta name="theme-color" content="#0b1220">
-  <title>Price Radar | رصد قیمت</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07080d" />
+  <meta
+    name="description"
+    content="رادار قیمت (Price Radar) — پایش لحظه‌ای قیمت دیجی‌کالا، محاسبه ارزش واقعی دلاری کالا، تشخیص تخفیف جعلی از افت واقعی، نمودار ۳۰ روزه و هشدار فوری مرورگر و تلگرام."
+  />
+  <meta property="og:title" content="رادار قیمت | پایش هوشمند قیمت و ارزش واقعی کالا" />
+  <meta
+    property="og:description"
+    content="تحلیل قیمت دیجی‌کالا هم‌تراز با نرخ دلار آزاد، تاریخچه ۳۰ روزه و هشدار خودکار افت قیمت بدون نیاز به ثبت‌نام."
+  />
+  <meta property="og:type" content="website" />
+  <title>رادار قیمت | Price Radar — پایش هوشمند قیمت و ارزش واقعی</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@500;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body><main class="container">
-<header class="hero"><div class="brand"><span class="logo">🔍</span><div><h1>Price Radar</h1><p>رصد قیمت بدون نیاز به تلگرام</p></div></div><span class="badge">دیجی‌کالا</span></header>
-<section class="card search-card"><h2>قیمت محصول را پیدا کن</h2><p class="muted">لینک محصول دیجی‌کالا را وارد کن؛ قیمت، موجودی و تاریخچه را ببین.</p>
-<form id="price-form"><label for="url">لینک محصول</label><div class="input-row"><input id="url" type="url" dir="ltr" autocomplete="off" placeholder="https://www.digikala.com/product/dkp-.../" required><button type="submit">بررسی قیمت</button></div></form>
-<div class="hint">مثال: لینک محصولی که با <code>dkp-...</code> شروع می‌شود.</div></section>
-<section id="status" class="status hidden"></section>
-<section id="result" class="card result-card hidden"><div class="product-head"><div><span class="source">دیجی‌کالا</span><h2 id="title">—</h2><a id="product-link" target="_blank" rel="noopener">مشاهده محصول ↗</a></div><span id="availability" class="availability">—</span></div>
-<div class="price-box"><span>قیمت فعلی</span><strong id="price">—</strong><small>تومان</small></div><div class="stats"><div><span>کمترین ثبت‌شده</span><strong id="min-price">—</strong></div><div><span>بیشترین ثبت‌شده</span><strong id="max-price">—</strong></div><div><span>آخرین بررسی</span><strong id="updated">—</strong></div></div>
-<div class="target-row"><div><label for="target">قیمت هدف</label><p class="muted">با رسیدن قیمت به هدف، اعلان مرورگر دریافت کن.</p></div><div class="target-input"><input id="target" inputmode="numeric" placeholder="مثلاً ۲۰٬۰۰۰٬۰۰۰"><button id="save-target" type="button">ذخیره</button></div></div>
-<button id="notify-btn" class="notify-btn" type="button">🔔 فعال‌کردن اعلان قیمت</button><div id="history" class="history"></div></section>
-<footer>Price Radar · رصد ساده و سریع قیمت</footer></main><script src="app.js"></script></body></html>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <img class="brand-icon" src="icon.svg" alt="Price Radar" />
+        <div class="brand-text">
+          <strong>رادار قیمت <span style="font-weight:500;color:var(--accent)">Price Radar</span></strong>
+          <span>زیرمجموعه مهندسی startStar.ir</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="ناوبری اصلی">
+        <a href="#inspector">تحلیل</a>
+        <a href="#radar">بازار</a>
+        <a href="#watchlist">دیده‌بان <span id="watch-count" class="nav-badge">0</span></a>
+        <a href="#simulator">سنجش حباب</a>
+        <a href="#plans">تعرفه‌ها</a>
+        <a href="#faq">راهنما</a>
+      </nav>
+
+      <div class="topbar-meta">
+        <div class="usd-pill" title="نرخ لحظه‌ای مبنا از نوبیتکس و شبکه ارز">
+          <span class="pulse-dot"></span>
+          <span>دلار مبنا: <strong id="top-usd-rate">—</strong> تومان</span>
+        </div>
+        <a class="btn btn-soft btn-sm" href="https://startstar.ir" target="_blank" rel="noopener">startStar ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero & Quick Inspector -->
+    <section class="hero">
+      <span class="hero-eyebrow">⚡ رصد زنده بازار ایران · محاسبه ارزش دلاری و تومانی بدون نیاز به اکانت</span>
+
+      <div class="hero-grid">
+        <div>
+          <h1>قیمت واقعی را شکار کن؛ <span class="gradient-text">فریب تخفیف نمایشی را نخور!</span></h1>
+          <p class="hero-sub">
+            رادار قیمت هر ۳۰ دقیقه قیمت محصولات دیجی‌کالا را با نرخ روز دلار آزاد تطبیق می‌دهد، نمودار ۳۰ روزه واقعی را رسم می‌کند و به محض افت واقعی قیمت، روی مرورگر یا تلگرام به شما هشدار می‌دهد.
+          </p>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">کالاهای فعال در رصد زنده</span>
+              <strong id="kpi-count" class="kpi-value">—</strong>
+              <span id="kpi-updated" class="kpi-foot">در حال دریافت آخرین اسنپ‌شات…</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">شاخص دلار آزاد مبنا</span>
+              <strong id="kpi-usd" class="kpi-value">—</strong>
+              <span id="kpi-usd-delta" class="kpi-foot">به‌روزرسانی خودکار از بازار</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">بیشترین تخفیف واقعی امروز</span>
+              <strong id="kpi-max-discount" class="kpi-value" style="color:var(--mint)">—</strong>
+              <span id="kpi-max-title" class="kpi-foot">در بین کالاهای رصدشده</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">فرصت‌های زیر میانگین ۳۰ روز</span>
+              <strong id="kpi-deals" class="kpi-value" style="color:var(--accent)">—</strong>
+              <span class="kpi-foot">کالاهای مناسب خرید در لحظه</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card search-panel">
+          <h2 style="margin:0 0 6px;font-size:19px;">بررسی و ثبت محصول جدید</h2>
+          <p style="margin:0 0 12px;font-size:13.5px;color:var(--text-soft);">
+            لینک صفحه محصول دیجی‌کالا یا فقط کد <code class="ltr">dkp-...</code> را وارد کنید تا سابقه قیمت، ارزش دلاری و هشدار افت آن فعال شود.
+          </p>
+
+          <form id="price-form">
+            <label for="url" style="font-size:12.5px;color:var(--text-soft);">لینک یا شناسه محصول دیجی‌کالا</label>
+            <div class="search-form-row">
+              <input
+                id="url"
+                class="input ltr"
+                type="text"
+                autocomplete="off"
+                placeholder="https://www.digikala.com/product/dkp-646752/ یا dkp-646752"
+                required
+              />
+              <button type="submit" class="btn btn-primary">تحلیل قیمت</button>
+            </div>
+          </form>
+
+          <div id="quick-chips" class="quick-chips">
+            <span class="chip-label">نمونه زنده:</span>
+          </div>
+
+          <section id="status" class="status hidden" role="status"></section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Dive Product Inspector -->
+    <section id="inspector" class="section">
+      <div class="section-head">
+        <div>
+          <h2>تحلیل عمیق و نمودار تاریخچه قیمت</h2>
+          <p>مقایسه قیمت تومانی، قیمت خط‌خورده، ارزش دلاری و میانگین ۳۰ روز گذشته</p>
+        </div>
+        <button id="export-single-csv" type="button" class="btn btn-soft btn-sm">⬇ دانلود تاریخچه CSV</button>
+      </div>
+
+      <article id="result" class="card inspector-card hidden">
+        <div class="product-media">
+          <div class="product-img-wrap">
+            <img id="product-image" src="icon.svg" alt="تصویر محصول" loading="lazy" />
+          </div>
+          <div class="meta-list">
+            <div class="meta-row"><span>فروشگاه</span><strong id="meta-source">دیجی‌کالا</strong></div>
+            <div class="meta-row"><span>برند</span><strong id="meta-brand">—</strong></div>
+            <div class="meta-row"><span>دسته‌بندی</span><strong id="meta-category">—</strong></div>
+            <div class="meta-row"><span>فروشنده فعلی</span><strong id="meta-seller">—</strong></div>
+            <div class="meta-row"><span>گارانتی</span><strong id="meta-warranty">—</strong></div>
+            <div class="meta-row"><span>امتیاز خریداران</span><strong id="meta-rating">—</strong></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="product-main-top">
+            <div>
+              <div class="badges-row">
+                <span id="availability" class="pill mint">—</span>
+                <span id="badge-promo" class="pill amber hidden">—</span>
+                <span id="badge-dkp" class="pill sky mono ltr">dkp-</span>
+              </div>
+              <h2 id="title">—</h2>
+              <p id="title-en" class="subtitle-en ltr"></p>
+            </div>
+            <a id="product-link" class="btn btn-soft btn-sm" target="_blank" rel="noopener">خرید از دیجی‌کالا ↗</a>
+          </div>
+
+          <div id="verdict-box" class="verdict-box neutral">
+            <span id="verdict-text">در حال ارزیابی ارزش خرید…</span>
+            <strong id="verdict-metric">—</strong>
+          </div>
+
+          <div class="price-hero-grid">
+            <div class="price-tile">
+              <div class="price-tile-top">
+                <span>قیمت فروش فعلی</span>
+                <span id="discount-pill" class="pill mint hidden">۰٪ تخفیف</span>
+              </div>
+              <div class="price-main-num">
+                <strong id="price">—</strong>
+                <span style="color:var(--text-soft);font-size:14px;">تومان</span>
+                <span id="rrp-price" class="price-rrp hidden">—</span>
+              </div>
+            </div>
+
+            <div class="price-tile">
+              <div class="price-tile-top">
+                <span>ارزش واقعی دلاری (بر مبنای دلار روز)</span>
+                <span id="usd-change-pill" class="pill">—</span>
+              </div>
+              <div class="price-main-num">
+                <strong id="price-usd" class="ltr" style="color:var(--mint);">—</strong>
+                <span style="color:var(--text-soft);font-size:13px;">USD</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-mini"><span>کف ۳۰ روزه</span><strong id="min-price">—</strong></div>
+            <div class="stat-mini"><span>میانگین ۳۰ روزه</span><strong id="avg-price">—</strong></div>
+            <div class="stat-mini"><span>سقف ۳۰ روزه</span><strong id="max-price">—</strong></div>
+            <div class="stat-mini"><span>آخرین پایش</span><strong id="updated">—</strong></div>
+          </div>
+
+          <div class="chart-box">
+            <div class="chart-head">
+              <strong style="font-size:14px;">روند تاریخی قیمت و ارزش دلاری</strong>
+              <div class="chart-tabs" role="tablist">
+                <button type="button" class="chart-tab active" data-mode="toman">نمودار تومانی</button>
+                <button type="button" class="chart-tab" data-mode="usd">ارزش دلاری ($)</button>
+                <button type="button" class="chart-tab" data-mode="fx">نرخ دلار آزاد</button>
+              </div>
+            </div>
+            <div id="chart-wrap" class="chart-canvas-wrap">
+              <div id="chart-tooltip" class="chart-tooltip hidden"></div>
+              <svg id="price-chart" class="chart-svg" viewBox="0 0 700 195" preserveAspectRatio="none"></svg>
+            </div>
+          </div>
+
+          <div class="alert-drawer">
+            <div>
+              <label for="target" style="display:block;font-weight:700;font-size:14px;margin-bottom:4px;">
+                ثبت قیمت هدف (تومان) و هشدار افت قیمت
+              </label>
+              <div class="target-presets">
+                <button type="button" class="chip preset-target" data-pct="0.95">۵٪ ارزان‌تر</button>
+                <button type="button" class="chip preset-target" data-pct="0.90">۱۰٪ ارزان‌تر</button>
+                <button type="button" class="chip preset-target" data-pct="0.80">۲۰٪ ارزان‌تر</button>
+              </div>
+              <div class="target-input-row">
+                <input id="target" class="input" inputmode="numeric" placeholder="مثلاً ۷۵۰٬۰۰۰ تومان" />
+                <button id="save-target" type="button" class="btn btn-primary">ذخیره در دیده‌بان</button>
+              </div>
+            </div>
+
+            <div class="alert-actions">
+              <button id="notify-btn" type="button" class="btn btn-mint">🔔 فعال‌سازی اعلان مرورگر</button>
+              <button id="copy-tg-btn" type="button" class="btn btn-soft" title="کپی دستور برای ربات تلگرام">✈ دستور ربات تلگرام</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Live Market Observatory -->
+    <section id="radar" class="section">
+      <div class="section-head">
+        <div>
+          <h2>رصدخانه زنده بازار و تخفیف‌ها</h2>
+          <p>کالاهای تحت پایش دائمی به همراه پرفروش‌ترین تخفیف‌های واقعی روز</p>
+        </div>
+        <button id="export-catalog-csv" type="button" class="btn btn-soft btn-sm">📊 خروجی اکسل (CSV) کاتالوگ</button>
+      </div>
+
+      <div class="toolbar">
+        <input id="catalog-search" class="input" type="search" placeholder="جستجو در نام محصول، برند یا کد کالا…" />
+        <select id="catalog-sort" aria-label="مرتب‌سازی">
+          <option value="discount">بیشترین تخفیف</option>
+          <option value="tracked">اولویت کالاهای تاریخچه‌دار</option>
+          <option value="price-asc">ارزان‌ترین</option>
+          <option value="price-desc">گران‌ترین</option>
+        </select>
+        <label class="chip" style="padding:9px 14px;">
+          <input id="only-discounted" type="checkbox" style="margin-left:6px;" />
+          فقط تخفیف‌دارها
+        </label>
+      </div>
+
+      <div id="cat-pills" class="cat-pills"></div>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+
+    <!-- Personal Watchlist -->
+    <section id="watchlist" class="section">
+      <div class="section-head">
+        <div>
+          <h2>دیده‌بان شخصی من</h2>
+          <p>کالاهایی که برای آن‌ها قیمت هدف ثبت کرده‌اید (ذخیره‌شده روی مرورگر + هماهنگ با اعلان)</p>
+        </div>
+      </div>
+      <div id="watchlist-box" class="card">
+        <div id="watchlist-list" class="watchlist-list"></div>
+      </div>
+    </section>
+
+    <!-- Real Inflation & Fake Discount Simulator -->
+    <section id="simulator" class="section">
+      <div class="section-head">
+        <div>
+          <h2>آزمایشگاه تشخیص تخفیف واقعی از حباب دلاری</h2>
+          <p>بررسی کنید آیا تخفیف ۳۰٪ فروشگاه واقعاً ارزان‌تر از ماه قبل است یا فقط با جهش دلار قیمت‌سازی شده</p>
+        </div>
+      </div>
+
+      <div class="card sim-grid">
+        <div>
+          <div class="sim-field">
+            <label for="sim-old-toman"><span>قیمت ماه قبل کالا (تومان)</span><strong id="sim-old-toman-val">۱۰٬۰۰۰٬۰۰۰</strong></label>
+            <input id="sim-old-toman" type="range" min="500000" max="100000000" step="250000" value="10000000" />
+          </div>
+          <div class="sim-field">
+            <label for="sim-new-toman"><span>قیمت فعلی با تخفیف (تومان)</span><strong id="sim-new-toman-val">۱۰٬۵۰۰٬۰۰۰</strong></label>
+            <input id="sim-new-toman" type="range" min="500000" max="100000000" step="250000" value="10500000" />
+          </div>
+          <div class="sim-field">
+            <label for="sim-usd-move"><span>تغییر نرخ دلار در این بازه (٪)</span><strong id="sim-usd-move-val" class="ltr">+۱۸٪</strong></label>
+            <input id="sim-usd-move" type="range" min="-20" max="60" step="1" value="18" />
+          </div>
+        </div>
+
+        <div class="price-tile" style="display:flex;flex-direction:column;justify-content:center;gap:12px;">
+          <span style="font-size:13px;color:var(--text-soft);">نتیجه تحلیل الگوریتم رادار قیمت</span>
+          <strong id="sim-verdict" style="font-size:21px;color:var(--mint);">ارزش دلاری کالا ۱۰.۲٪ کاهش یافته است (فرصت خرید)</strong>
+          <div class="stats-row" style="grid-template-columns:1fr 1fr;">
+            <div class="stat-mini"><span>تغییر اسمی تومانی</span><strong id="sim-nom-pct" class="ltr">+5.0%</strong></div>
+            <div class="stat-mini"><span>تغییر واقعی دلاری</span><strong id="sim-real-pct" class="ltr">-11.0%</strong></div>
+          </div>
+          <p id="sim-explain" style="margin:0;font-size:13px;color:var(--text-soft);">
+            با اینکه قیمت تومانی رشد کرده، چون رشد قیمت کمتر از تورم دلار بوده، خرید امروز به‌صرفه‌تر از ماه گذشته است.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commercial Plans & Architecture -->
+    <section id="plans" class="section">
+      <div class="section-head">
+        <div>
+          <h2>پلن‌های تجاری و استفاده سازمانی</h2>
+          <p>مناسب خریداران هوشمند، کانال‌های معرفی تخفیف و فروشگاه‌های نیازمند پایش قیمت رقبا</p>
+        </div>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card">
+          <span class="pill sky" style="width:max-content;">شخصی / رایگان</span>
+          <h3 style="margin:0;">کاربر عادی و شکارچی تخفیف</h3>
+          <div class="plan-price">رایگان <small style="font-size:13px;color:var(--muted);">برای همیشه</small></div>
+          <ul class="plan-features">
+            <li>✓ بررسی فوری لینک‌های دیجی‌کالا و کد dkp</li>
+            <li>✓ نمودار تاریخچه ۳۰ روزه و شاخص دلاری</li>
+            <li>✓ ذخیره نامحدود دیده‌بان روی مرورگر</li>
+            <li>✓ دسترسی به ربات تلگرام رادار قیمت</li>
+          </ul>
+          <a href="#inspector" class="btn btn-soft" style="margin-top:auto;">شروع استفاده فوری</a>
+        </div>
+
+        <div class="plan-card featured">
+          <span class="pill mint" style="width:max-content;">محبوب‌ترین</span>
+          <h3 style="margin:0;">حرفه‌ای (Web Push + تلگرام فوری)</h3>
+          <div class="plan-price">۱۹۹٬۰۰۰ <small style="font-size:13px;color:var(--muted);">تومان / ماهانه</small></div>
+          <ul class="plan-features">
+            <li>✓ پایش خودکار تا ۵۰ محصول همزمان در سرور</li>
+            <li>✓ اعلان Push روی موبایل و دسکتاپ حتی با مرورگر بسته</li>
+            <li>✓ فیلتر هوشمند افت واقعی دلاری بالای ۱۰٪</li>
+            <li>✓ اولویت صف دریافت قیمت زیر ۳۰ ثانیه</li>
+          </ul>
+          <a href="mailto:a77aslani@gmail.com?subject=Price%20Radar%20Pro" class="btn btn-primary" style="margin-top:auto;">درخواست فعال‌سازی</a>
+        </div>
+
+        <div class="plan-card">
+          <span class="pill" style="width:max-content;">سازمانی و فروشگاهی</span>
+          <h3 style="margin:0;">API و مانیتورینگ رقبا</h3>
+          <div class="plan-price">توافقی <small style="font-size:13px;color:var(--muted);">زیرساخت اختصاصی</small></div>
+          <ul class="plan-features">
+            <li>✓ خروجی JSON / Webhook برای سیستم‌های قیمت‌گذاری پویا</li>
+            <li>✓ دیتابیس D1 اختصاصی و آرشیو بلندمدت</li>
+            <li>✓ امکان اتصال به ترب، ایمالز و فروشگاه‌های اختصاصی</li>
+            <li>✓ پشتیبانی مستقیم مهندسی و SLA</li>
+          </ul>
+          <a href="https://startstar.ir" target="_blank" rel="noopener" class="btn btn-soft" style="margin-top:auto;">مشاوره فنی در startStar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <div>
+          <h2>سوالات متداول</h2>
+          <p>نحوه عملکرد معماری بدون سرور، دقت داده‌ها و امنیت اعلان‌ها</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>قیمت‌ها هر چند دقیقه به‌روزرسانی می‌شوند و آیا واقعی هستند؟ <span>▾</span></summary>
+          <p>تمامی قیمت‌ها مستقیماً از صفحات محصول دیجی‌کالا و نمودار رسمی ۳۰ روزه هر کالا دریافت می‌شوند و کل کاتالوگ هر ۳۰ دقیقه یک‌بار به‌روزرسانی می‌گردد. در صورت ثبت محصول جدید، اسکرپر به‌صورت آنی اجرا می‌شود.</p>
+        </details>
+        <details class="faq-item">
+          <summary>«تغییر واقعی (مستقل از دلار)» یعنی چه؟ <span>▾</span></summary>
+          <p>در بازار ایران بسیاری از افزایش قیمت‌ها ناشی از رشد نرخ ارز است و برعکس برخی تخفیف‌های درصدی روی قیمت خط‌خورده جعلی اعمال می‌شوند. رادار قیمت ارزش کالا را هم بر حسب تومان و هم بر حسب دلار آزاد در هر روز محاسبه می‌کند تا بفهمید واقعاً ارزان شده یا خیر.</p>
+        </details>
+        <details class="faq-item">
+          <summary>اگر محصول جدیدی ثبت کنم چقدر طول می‌کشد؟ <span>▾</span></summary>
+          <p>اگر محصول قبلاً در کاتالوگ یا لیست پرفروش‌ها باشد، نتیجه آنی (کمتر از ۱ ثانیه) نمایش داده می‌شود. اگر محصول کاملاً جدید باشد، درخواست از طریق Cloudflare Worker به صف قیمت‌گیری ارسال شده و معمولاً حدود ۴۵ تا ۶۰ ثانیه بعد آماده می‌شود.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <strong>رادار قیمت (Price Radar)</strong> · توسعه و معماری بدون سرور روی Cloudflare Workers + D1 + GitHub Pages
+        </div>
+        <div class="footer-links">
+          <span id="worker-status" class="pill">بررسی وضعیت سرور…</span>
+          <a href="https://priceradar.startstar.ir/">priceradar.startstar.ir</a>
+          <a href="https://aliaslany.github.io/Price_radar/">GitHub Pages</a>
+          <a href="https://github.com/aliaslany/Price_radar" target="_blank" rel="noopener">مخزن گیت‌هاب</a>
+          <a href="https://startstar.ir" target="_blank" rel="noopener">startstar.ir</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

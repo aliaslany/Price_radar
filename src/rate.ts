@@ -1,26 +1,47 @@
-// نرخ دلار بازار آزاد (نه نرخ رسمی بانک مرکزی).
-// چند provider رایگان ایرانی این را می‌دهند؛ اینجا از navasan.net به‌عنوان نمونه استفاده شده.
-// اگر provider تغییر کرد، فقط همین فایل را عوض کن - بقیه پروژه به آن وابسته نیست.
+// دریافت نرخ دلار بازار آزاد (تومان) با fallback رایگان Nobitex در صورت نبود یا خطای navasan
+
+async function fetchNavasanUsd(apiKey: string): Promise<number> {
+  const res = await fetch(`https://api.navasan.tech/latest/?api_key=${encodeURIComponent(apiKey)}`, {
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) {
+    throw new Error(`navasan HTTP ${res.status}`);
+  }
+  const data = await res.json<{ usd_sell?: { value?: string | number }; usd?: { value?: string | number } }>();
+  const rate = Number(data?.usd_sell?.value ?? data?.usd?.value);
+  if (!rate || Number.isNaN(rate)) {
+    throw new Error("نرخ دلار در پاسخ navasan پیدا نشد");
+  }
+  return rate;
+}
+
+async function fetchNobitexUsdToman(): Promise<number> {
+  const res = await fetch("https://apiv2.nobitex.ir/market/stats?srcCurrency=usdt&dstCurrency=rls", {
+    headers: { Accept: "application/json", "User-Agent": "PriceRadarWorker/2.0" },
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) {
+    throw new Error(`nobitex HTTP ${res.status}`);
+  }
+  const data = await res.json<{
+    status?: string;
+    stats?: { "usdt-rls"?: { latest?: string; mark?: string; bestSell?: string } };
+  }>();
+  const s = data?.stats?.["usdt-rls"];
+  const rawRial = Number(s?.mark ?? s?.latest ?? s?.bestSell);
+  if (!rawRial || Number.isNaN(rawRial)) {
+    throw new Error("نرخ USDT در پاسخ نوبیتکس پیدا نشد");
+  }
+  return Math.round(rawRial / 10);
+}
 
 export async function fetchUsdIrrRate(apiKey?: string): Promise<number> {
-  // نمونه: https://api.navasan.tech/latest/?api_key=XXX
-  // خروجی چیزی شبیه: { "usd_sell": { "value": "605000", ... }, ... }  (واحد: تومان)
-  if (!apiKey) {
-    throw new Error("USD_RATE_API_KEY تنظیم نشده - در wrangler با secret put اضافه کن");
+  if (apiKey) {
+    try {
+      return await fetchNavasanUsd(apiKey);
+    } catch (err) {
+      console.log("navasan failed, trying nobitex fallback:", err);
+    }
   }
-
-  const res = await fetch(`https://api.navasan.tech/latest/?api_key=${apiKey}`);
-  if (!res.ok) {
-    throw new Error(`سرویس نرخ ارز وضعیت ${res.status} برگرداند`);
-  }
-
-  const data: any = await res.json();
-  const raw = data?.usd_sell?.value ?? data?.usd?.value;
-  const rate = Number(raw);
-
-  if (!rate || Number.isNaN(rate)) {
-    throw new Error("نرخ دلار در پاسخ provider پیدا نشد");
-  }
-
-  return rate; // تومان به ازای هر دلار
+  return fetchNobitexUsdToman();
 }
