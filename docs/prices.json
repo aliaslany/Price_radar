@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-02T14:02:43.198Z",
+  "updatedAt": "2026-12-03T16:58:30.159Z",
   "usdRate": {
-    "usdToman": 301031,
-    "usdBestSellToman": 301239,
+    "usdToman": 305026,
+    "usdBestSellToman": 305000,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-02T14:02:21.258Z",
+    "updatedAt": "2026-12-03T16:46:36.233Z",
     "history": [
-      {
-        "date": "1405/07/25",
-        "rateToman": 263800
-      },
       {
         "date": "1405/07/26",
         "rateToman": 262800
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/10",
         "rateToman": 295021
+      },
+      {
+        "date": "1405/09/11",
+        "rateToman": 295000
       }
     ]
   },
@@ -192,7 +192,7 @@
         "count": 11
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15507323/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 21945000,
       "maxPrice": 23100000,
       "avgPrice": 22727419,
@@ -353,7 +353,7 @@
           "rrp": 23100000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:646752",
@@ -378,7 +378,7 @@
         "count": 7809
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/646752/\ncurl: (28) Connection timed out after 15002 milliseconds\n)",
       "minPrice": 8167500,
       "maxPrice": 14850000,
       "avgPrice": 14395740,
@@ -509,7 +509,7 @@
           "rrp": 14850000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:16994906",
@@ -534,7 +534,7 @@
         "count": 4086
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/16994906/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 26230000,
       "maxPrice": 33700000,
       "avgPrice": 30072129,
@@ -695,7 +695,7 @@
           "rrp": 34389000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:11801878",
@@ -720,7 +720,7 @@
         "count": 44131
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/11801878/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 28205000,
       "maxPrice": 35000000,
       "avgPrice": 30976581,
@@ -881,7 +881,7 @@
           "rrp": 35000000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:15375697",
@@ -906,7 +906,7 @@
         "count": 225
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15375697/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 65000000,
       "maxPrice": 67000000,
       "avgPrice": 66050000,
@@ -1062,7 +1062,7 @@
           "rrp": 65500000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:15148662",
@@ -1087,7 +1087,7 @@
         "count": 688
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15148662/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 41780000,
       "maxPrice": 69000000,
       "avgPrice": 56826710,
@@ -1248,7 +1248,7 @@
           "rrp": 69000000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:5715766",
@@ -1273,7 +1273,7 @@
         "count": 53315
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/5715766/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
       "minPrice": 469900,
       "maxPrice": 8684000,
       "avgPrice": 6817029,
@@ -1434,7 +1434,7 @@
           "rrp": 14686000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:18236685",
@@ -1459,7 +1459,7 @@
         "count": 935
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/18236685/\ncurl: (28) Connection timed out after 15001 milliseconds\n)",
       "minPrice": 12590000,
       "maxPrice": 15970000,
       "avgPrice": 14575161,
@@ -1620,7 +1620,7 @@
           "rrp": 45000000
         }
       ],
-      "stale": false
+      "stale": true
     }
   ],
   "trending": [
