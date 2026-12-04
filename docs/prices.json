@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-03T16:58:30.159Z",
+  "updatedAt": "2026-12-04T09:06:38.071Z",
   "usdRate": {
-    "usdToman": 305026,
-    "usdBestSellToman": 305000,
+    "usdToman": 306156,
+    "usdBestSellToman": 306309,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-03T16:46:36.233Z",
+    "updatedAt": "2026-12-04T09:06:14.883Z",
     "history": [
-      {
-        "date": "1405/07/26",
-        "rateToman": 262800
-      },
       {
         "date": "1405/07/27",
         "rateToman": 263395
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/11",
         "rateToman": 295000
+      },
+      {
+        "date": "1405/09/12",
+        "rateToman": 294050
       }
     ]
   },
@@ -192,21 +192,11 @@
         "count": 11
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15507323/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
+      "error": null,
       "minPrice": 21945000,
       "maxPrice": 23100000,
-      "avgPrice": 22727419,
+      "avgPrice": 22676500,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 23100000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/08/13",
           "p": 23100000,
@@ -348,12 +338,17 @@
           "rrp": 23100000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/11",
+          "p": 21945000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/09/12",
           "p": 23100000,
           "rrp": 23100000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:646752",
@@ -378,10 +373,10 @@
         "count": 7809
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/646752/\ncurl: (28) Connection timed out after 15002 milliseconds\n)",
+      "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 14395740,
+      "avgPrice": 14156192,
       "history": [
         {
           "t": "1405/08/16",
@@ -507,9 +502,14 @@
           "t": "1405/09/10",
           "p": 8167500,
           "rrp": 14850000
+        },
+        {
+          "t": "1405/09/11",
+          "p": 8167500,
+          "rrp": 14850000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:16994906",
@@ -520,35 +520,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32290000,
-      "rrpPrice": 34389000,
-      "discountPercent": 6,
+      "price": 31990000,
+      "rrpPrice": 33330000,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4086
+        "count": 4093
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/16994906/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
+      "error": null,
       "minPrice": 26230000,
       "maxPrice": 33700000,
-      "avgPrice": 30072129,
+      "avgPrice": 30335533,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 26230000,
-          "rrp": 48578000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 26230000,
-          "rrp": 48578000
-        },
         {
           "t": "1405/08/13",
           "p": 33700000,
@@ -690,12 +680,17 @@
           "rrp": 34389000
         },
         {
-          "t": "اکنون",
-          "p": 32290000,
-          "rrp": 34389000
+          "t": "1405/09/11",
+          "p": 30590000,
+          "rrp": 33250000
+        },
+        {
+          "t": "1405/09/12",
+          "p": 31990000,
+          "rrp": 33330000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:11801878",
@@ -706,35 +701,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 35000000,
-      "rrpPrice": 35000000,
+      "price": 40100000,
+      "rrpPrice": 40100000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "لناهاب نیک",
-      "warranty": "گارانتی 18 ماهه مهراد",
+      "seller": "آریا همراه اورانوس",
+      "warranty": "گارانتی 18 ماهه آگرین ارتباطات ایرانیان",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44131
+        "count": 44205
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/11801878/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
-      "minPrice": 28205000,
-      "maxPrice": 35000000,
-      "avgPrice": 30976581,
+      "error": null,
+      "minPrice": 28490000,
+      "maxPrice": 40100000,
+      "avgPrice": 31598161,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 31000000,
-          "rrp": 31000000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 28205000,
-          "rrp": 48844000
-        },
         {
           "t": "1405/08/13",
           "p": 30990000,
@@ -876,12 +861,22 @@
           "rrp": 38440000
         },
         {
+          "t": "1405/09/11",
+          "p": 34590000,
+          "rrp": 38440000
+        },
+        {
+          "t": "1405/09/12",
+          "p": 38784000,
+          "rrp": 38784000
+        },
+        {
           "t": "اکنون",
-          "p": 35000000,
-          "rrp": 35000000
+          "p": 40100000,
+          "rrp": 40100000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:15375697",
@@ -892,35 +887,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 65500000,
-      "rrpPrice": 65500000,
+      "price": 65000000,
+      "rrpPrice": 65000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "تهران اکسسوریز",
-      "warranty": "گارانتی 18 ماهه پدیده نو",
+      "seller": "پارس اینر",
+      "warranty": "گارانتی 18 ماهه ایران رهجو",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 225
+        "rate": 4.4,
+        "count": 226
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15375697/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
+      "error": null,
       "minPrice": 65000000,
       "maxPrice": 67000000,
       "avgPrice": 66050000,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 65000000,
-          "rrp": 65000000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 65000000,
-          "rrp": 65000000
-        },
         {
           "t": "1405/08/13",
           "p": 65000000,
@@ -1060,9 +1045,19 @@
           "t": "1405/09/10",
           "p": 65500000,
           "rrp": 65500000
+        },
+        {
+          "t": "1405/09/11",
+          "p": 65000000,
+          "rrp": 65000000
+        },
+        {
+          "t": "1405/09/12",
+          "p": 65000000,
+          "rrp": 65000000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:15148662",
@@ -1073,8 +1068,8 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 69000000,
-      "rrpPrice": 69000000,
+      "price": 71000000,
+      "rrpPrice": 71000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1083,29 +1078,19 @@
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 688
+        "rate": 4.5,
+        "count": 693
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/15148662/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
+      "error": null,
       "minPrice": 41780000,
-      "maxPrice": 69000000,
-      "avgPrice": 56826710,
+      "maxPrice": 71000000,
+      "avgPrice": 57401645,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 57877000,
-          "rrp": 66975000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 58600000,
-          "rrp": 58600000
-        },
         {
           "t": "1405/08/13",
           "p": 57877000,
-          "rrp": 69875000
+          "rrp": 69936000
         },
         {
           "t": "1405/08/14",
@@ -1243,12 +1228,22 @@
           "rrp": 41780000
         },
         {
+          "t": "1405/09/11",
+          "p": 65000000,
+          "rrp": 65000000
+        },
+        {
+          "t": "1405/09/12",
+          "p": 67300000,
+          "rrp": 67300000
+        },
+        {
           "t": "اکنون",
-          "p": 69000000,
-          "rrp": 69000000
+          "p": 71000000,
+          "rrp": 71000000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:5715766",
@@ -1259,35 +1254,25 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 8077300,
+      "price": 8500000,
       "rrpPrice": 14686000,
-      "discountPercent": 45,
+      "discountPercent": 42,
       "currency": "IRR",
       "available": true,
-      "seller": "آنیلیا شاپ",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "seller": "کالا میفای",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53315
+        "count": 53536
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/5715766/\ncurl: (28) Connection timed out after 15000 milliseconds\n)",
+      "error": null,
       "minPrice": 469900,
       "maxPrice": 8684000,
-      "avgPrice": 6817029,
+      "avgPrice": 6702945,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 8517800,
-          "rrp": 14686000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 8517800,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/13",
           "p": 8200000,
@@ -1429,12 +1414,22 @@
           "rrp": 14686000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/11",
+          "p": 4999000,
+          "rrp": 14686000
+        },
+        {
+          "t": "1405/09/12",
           "p": 8077300,
+          "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 8500000,
           "rrp": 14686000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:18236685",
@@ -1456,24 +1451,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 935
+        "count": 1069
       },
       "source": "digikala",
-      "error": "stale fallback (Command failed: curl -sS -L --max-redirs 6 --max-time 15 -b /tmp/price-radar-dk-2384.txt -c /tmp/price-radar-dk-2384.txt -w \n__HTTP_CODE__:%{http_code} -H User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 -H Accept: application/json, text/plain, */* -H Accept-Language: fa-IR,fa;q=0.9,en-US;q=0.8 -H Origin: https://www.digikala.com -H Referer: https://www.digikala.com/ https://api.digikala.com/v2/product/18236685/\ncurl: (28) Connection timed out after 15001 milliseconds\n)",
-      "minPrice": 12590000,
-      "maxPrice": 15970000,
-      "avgPrice": 14575161,
+      "error": null,
+      "minPrice": 12600000,
+      "maxPrice": 17770000,
+      "avgPrice": 15876129,
       "history": [
-        {
-          "t": "1405/08/11",
-          "p": 14970000,
-          "rrp": 45000000
-        },
-        {
-          "t": "1405/08/12",
-          "p": 14970000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/08/13",
           "p": 14970000,
@@ -1561,56 +1546,66 @@
         },
         {
           "t": "1405/08/30",
-          "p": 12590000,
+          "p": 15970000,
           "rrp": 45000000
         },
         {
           "t": "1405/09/01",
-          "p": 12590000,
+          "p": 15970000,
           "rrp": 45000000
         },
         {
           "t": "1405/09/02",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 17770000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/03",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 17770000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/04",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 12600000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/05",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/06",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/07",
-          "p": 12590000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/08",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/09",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/10",
+          "p": 17550000,
+          "rrp": 39000000
+        },
+        {
+          "t": "1405/09/11",
+          "p": 17550000,
+          "rrp": 39000000
+        },
+        {
+          "t": "1405/09/12",
           "p": 15970000,
           "rrp": 45000000
         },
@@ -1620,10 +1615,60 @@
           "rrp": 45000000
         }
       ],
-      "stale": true
+      "stale": false
     }
   ],
   "trending": [
+    {
+      "id": "digikala:21942857",
+      "dkp": "21942857",
+      "url": "https://www.digikala.com/product/dkp-21942857/",
+      "title": "عطر جیبی زنانه و مردانه مدل کپسولی با رایحه خنک و طبیعت حجم 0.3 میلی‌لیتر مجموعه 3 عددی",
+      "titleEn": "",
+      "brand": "متفرقه",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 375000,
+      "rrpPrice": 1500000,
+      "discountPercent": 75,
+      "currency": "IRR",
+      "available": true,
+      "seller": "درمانپزشکی",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 3.1,
+        "count": 593
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1530000,
+      "rrpPrice": 5720000,
+      "discountPercent": 73,
+      "currency": "IRR",
+      "available": true,
+      "seller": " دارو کاپ",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 17254
+      },
+      "source": "digikala",
+      "error": null
+    },
     {
       "id": "digikala:3536523",
       "dkp": "3536523",
@@ -1644,57 +1689,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18270
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2000000,
-      "rrpPrice": 5720000,
-      "discountPercent": 65,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 16880
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3549737",
-      "dkp": "3549737",
-      "url": "https://www.digikala.com/product/dkp-3549737/",
-      "title": "کپسول فرودین هولیستیکا بسته 32 عددی ",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9a50de988e334badbc09fdfdc365e4cb35aa290d_1603007772.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2000000,
-      "rrpPrice": 5280000,
-      "discountPercent": 62,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 7152
+        "count": 18454
       },
       "source": "digikala",
       "error": null
@@ -1708,143 +1703,18 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/8ed7d8fe8fa8e00efcb6b0201db9f337cc04ae3d_1601977021.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4820000,
+      "price": 4637600,
       "rrpPrice": 11735000,
-      "discountPercent": 59,
+      "discountPercent": 60,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 26331
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3516245",
-      "dkp": "3516245",
-      "url": "https://www.digikala.com/product/dkp-3516245/",
-      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3150000,
-      "rrpPrice": 6420000,
-      "discountPercent": 51,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 23448
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8423381",
-      "dkp": "8423381",
-      "url": "https://www.digikala.com/product/dkp-8423381/",
-      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5100000,
-      "rrpPrice": 9900000,
-      "discountPercent": 48,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهفام دارو",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 8626
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:21329866",
-      "dkp": "21329866",
-      "url": "https://www.digikala.com/product/dkp-21329866/",
-      "title": "فوم شست‌وشوی صورت ویتالیر مدل Activit مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "ویتالیر",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1c8583372a510137c033c23f51d93d79bb1e3531_1785496394.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4400500,
-      "rrpPrice": 7214000,
-      "discountPercent": 39,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.7,
-        "count": 2396
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:581829",
-      "dkp": "581829",
-      "url": "https://www.digikala.com/product/dkp-581829/",
-      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
-      "titleEn": "",
-      "brand": "کالیستا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8570000,
-      "rrpPrice": 12631100,
-      "discountPercent": 32,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 19953
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3364307",
-      "dkp": "3364307",
-      "url": "https://www.digikala.com/product/dkp-3364307/",
-      "title": "اکتان بوستر کاسپین مدل 300 حجم 300 میلی لیتر",
-      "titleEn": "Caspian Super-MMT Fuel Supplement 300 ml",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4f5a2f7f80c54c7a29ed87a70501ea3d38140ca7_1761994878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6023000,
-      "rrpPrice": 8700000,
-      "discountPercent": 31,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 11882
+        "count": 26399
       },
       "source": "digikala",
       "error": null
@@ -1858,93 +1728,168 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6080000,
+      "price": 4056000,
       "rrpPrice": 8700000,
-      "discountPercent": 30,
+      "discountPercent": 53,
       "currency": "IRR",
       "available": true,
-      "seller": "گلد آفر",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.3,
-        "count": 7672
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4368207",
-      "dkp": "4368207",
-      "url": "https://www.digikala.com/product/dkp-4368207/",
-      "title": "استیک ضد تعریق زنانه آمبرلا مدل Energy + Fresh حجم 75 میلی لیتر",
-      "titleEn": "",
-      "brand": "آمبرلا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/010902638f833f8c7d598a63d125b967b1be116c_1785670989.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3031700,
-      "rrpPrice": 4270000,
-      "discountPercent": 29,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دهلیز",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 15755
+        "count": 7878
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:16553815",
-      "dkp": "16553815",
-      "url": "https://www.digikala.com/product/dkp-16553815/",
-      "title": "ماسک مو ویتاپلکس مدل Bleach Care حجم 500 میلی لیتر",
+      "id": "digikala:3516245",
+      "dkp": "3516245",
+      "url": "https://www.digikala.com/product/dkp-3516245/",
+      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
       "titleEn": "",
-      "brand": "ویتاپلکس",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c7474eef8c6124d4d964f2d7d7cf1aeb7636c544_1788945664.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6760000,
-      "rrpPrice": 8732000,
-      "discountPercent": 23,
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3700000,
+      "rrpPrice": 6420000,
+      "discountPercent": 42,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 3423
+        "rate": 4.6,
+        "count": 23794
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:11062252",
-      "dkp": "11062252",
-      "url": "https://www.digikala.com/product/dkp-11062252/",
-      "title": "ژل شست‌وشوی صورت ویتالیر مدل اکتیویت مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر",
+      "id": "digikala:21329866",
+      "dkp": "21329866",
+      "url": "https://www.digikala.com/product/dkp-21329866/",
+      "title": "فوم شست‌وشوی صورت ویتالیر مدل Activit مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر",
       "titleEn": "",
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4084000,
-      "rrpPrice": 4168000,
-      "discountPercent": 2,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1c8583372a510137c033c23f51d93d79bb1e3531_1785496394.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4328400,
+      "rrpPrice": 7214000,
+      "discountPercent": 40,
+      "currency": "IRR",
+      "available": true,
+      "seller": " کامک",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.7,
+        "count": 2492
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8675816",
+      "dkp": "8675816",
+      "url": "https://www.digikala.com/product/dkp-8675816/",
+      "title": "فلوئید ضدآفتاب بی‌رنگ پرایم SPF50 مدل C-Prime Fusion Water مناسب انواع پوست، حجم 40 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "پرایم",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1bc2c5e4376c5b2b39fa7ec8a680c17e60dbc9f4_1754248399.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 8385000,
+      "rrpPrice": 12900000,
+      "discountPercent": 35,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.6,
+        "count": 11392
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:21874401",
+      "dkp": "21874401",
+      "url": "https://www.digikala.com/product/dkp-21874401/",
+      "title": "لامپ ال‌ ای دی 18 وات وین شید مدل حبابی پایه E27",
+      "titleEn": "",
+      "brand": "وین شید",
+      "category": "خانه و آشپزخانه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a703110b26c9569d1ada0897424e91d6521feda2_1779612761.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4340000,
+      "rrpPrice": 6322000,
+      "discountPercent": 31,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 12 ماهه توسعه صنایع نیمه رسانا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 9224
+        "count": 167
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:581829",
+      "dkp": "581829",
+      "url": "https://www.digikala.com/product/dkp-581829/",
+      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "titleEn": "",
+      "brand": "کالیستا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 9473400,
+      "rrpPrice": 12631100,
+      "discountPercent": 25,
+      "currency": "IRR",
+      "available": true,
+      "seller": "سوسپانسو",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 20145
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7438107",
+      "dkp": "7438107",
+      "url": "https://www.digikala.com/product/dkp-7438107/",
+      "title": "پودر پروتئین با طعم شکلات کاله پرو - 1800 گرم",
+      "titleEn": "",
+      "brand": "کاله پرو",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1f7ae2d9c2f8a50f3a81c13696012afb7cc649e3_1791808863.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 105881000,
+      "rrpPrice": 135000000,
+      "discountPercent": 22,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دکتر ساپ",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 8863
       },
       "source": "digikala",
       "error": null
@@ -1958,18 +1903,18 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 42900000,
-      "rrpPrice": 42900000,
-      "discountPercent": 0,
+      "price": 44990000,
+      "rrpPrice": 47290000,
+      "discountPercent": 5,
       "currency": "IRR",
       "available": true,
-      "seller": "کالای بارزش",
-      "warranty": "گارانتی 18 ماهه همراه تجارت خاورمیانه",
-      "badge": "",
-      "isIncredible": false,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12300
+        "count": 12367
       },
       "source": "digikala",
       "error": null
@@ -1983,18 +1928,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 428990000,
-      "rrpPrice": 428990000,
-      "discountPercent": 0,
+      "price": 414955000,
+      "rrpPrice": 432245000,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه صدرتل",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2540
+        "count": 2568
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:3364307",
+      "dkp": "3364307",
+      "url": "https://www.digikala.com/product/dkp-3364307/",
+      "title": "اکتان بوستر کاسپین مدل 300 حجم 300 میلی لیتر",
+      "titleEn": "Caspian Super-MMT Fuel Supplement 300 ml",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/4f5a2f7f80c54c7a29ed87a70501ea3d38140ca7_1761994878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 8499000,
+      "rrpPrice": 8700000,
+      "discountPercent": 2,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 11949
       },
       "source": "digikala",
       "error": null
@@ -2008,18 +1978,43 @@
       "brand": "کیو سی وای",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 32493700,
-      "rrpPrice": 32493700,
+      "price": 34790000,
+      "rrpPrice": 34790000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "نبض دیجیتال جانبی",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14853
+        "count": 14890
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4545846",
+      "dkp": "4545846",
+      "url": "https://www.digikala.com/product/dkp-4545846/",
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "راکوتن",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4900000,
+      "rrpPrice": 4900000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "افرا زیبا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 30960
       },
       "source": "digikala",
       "error": null
