@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T09:06:38.071Z",
+  "updatedAt": "2026-12-04T18:16:08.929Z",
   "usdRate": {
-    "usdToman": 306156,
-    "usdBestSellToman": 306309,
+    "usdToman": 302808,
+    "usdBestSellToman": 302756,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-04T09:06:14.883Z",
+    "updatedAt": "2026-12-04T18:15:47.059Z",
     "history": [
       {
         "date": "1405/07/27",
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 14156192,
+      "avgPrice": 13934389,
       "history": [
         {
           "t": "1405/08/16",
@@ -507,6 +507,11 @@
           "t": "1405/09/11",
           "p": 8167500,
           "rrp": 14850000
+        },
+        {
+          "t": "1405/09/12",
+          "p": 8167500,
+          "rrp": 14850000
         }
       ],
       "stale": false
@@ -531,7 +536,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4093
+        "count": 4095
       },
       "source": "digikala",
       "error": null,
@@ -712,7 +717,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44205
+        "count": 44220
       },
       "source": "digikala",
       "error": null,
@@ -887,13 +892,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 65000000,
-      "rrpPrice": 65000000,
+      "price": 64000000,
+      "rrpPrice": 64000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پارس اینر",
-      "warranty": "گارانتی 18 ماهه ایران رهجو",
+      "seller": "تهران اکسسوریز",
+      "warranty": "گارانتی 18 ماهه پدیده نو",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -902,9 +907,9 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 65000000,
+      "minPrice": 64000000,
       "maxPrice": 67000000,
-      "avgPrice": 66050000,
+      "avgPrice": 65983871,
       "history": [
         {
           "t": "1405/08/13",
@@ -1055,6 +1060,11 @@
           "t": "1405/09/12",
           "p": 65000000,
           "rrp": 65000000
+        },
+        {
+          "t": "اکنون",
+          "p": 64000000,
+          "rrp": 64000000
         }
       ],
       "stale": false
@@ -1265,7 +1275,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53536
+        "count": 53604
       },
       "source": "digikala",
       "error": null,
@@ -1451,7 +1461,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1069
+        "count": 1123
       },
       "source": "digikala",
       "error": null,
@@ -1639,7 +1649,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 593
+        "count": 634
       },
       "source": "digikala",
       "error": null
@@ -1664,7 +1674,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 17254
+        "count": 17366
       },
       "source": "digikala",
       "error": null
@@ -1689,7 +1699,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18454
+        "count": 18516
       },
       "source": "digikala",
       "error": null
@@ -1703,18 +1713,18 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/8ed7d8fe8fa8e00efcb6b0201db9f337cc04ae3d_1601977021.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4637600,
+      "price": 4780000,
       "rrpPrice": 11735000,
-      "discountPercent": 60,
+      "discountPercent": 59,
       "currency": "IRR",
       "available": true,
-      "seller": "بهدارو رسان",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 26399
+        "count": 26423
       },
       "source": "digikala",
       "error": null
@@ -1739,7 +1749,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 7878
+        "count": 7933
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:581829",
+      "dkp": "581829",
+      "url": "https://www.digikala.com/product/dkp-581829/",
+      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "titleEn": "",
+      "brand": "کالیستا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 6947100,
+      "rrpPrice": 12631100,
+      "discountPercent": 45,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسپرت10",
+      "warranty": "گارانتی 18 ماهه آواژنگ",
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.2,
+        "count": 20195
       },
       "source": "digikala",
       "error": null
@@ -1764,7 +1799,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 23794
+        "count": 23901
       },
       "source": "digikala",
       "error": null
@@ -1789,7 +1824,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.7,
-        "count": 2492
+        "count": 2533
       },
       "source": "digikala",
       "error": null
@@ -1814,57 +1849,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 11392
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:21874401",
-      "dkp": "21874401",
-      "url": "https://www.digikala.com/product/dkp-21874401/",
-      "title": "لامپ ال‌ ای دی 18 وات وین شید مدل حبابی پایه E27",
-      "titleEn": "",
-      "brand": "وین شید",
-      "category": "خانه و آشپزخانه",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a703110b26c9569d1ada0897424e91d6521feda2_1779612761.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4340000,
-      "rrpPrice": 6322000,
-      "discountPercent": 31,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 12 ماهه توسعه صنایع نیمه رسانا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 167
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:581829",
-      "dkp": "581829",
-      "url": "https://www.digikala.com/product/dkp-581829/",
-      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
-      "titleEn": "",
-      "brand": "کالیستا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 9473400,
-      "rrpPrice": 12631100,
-      "discountPercent": 25,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سوسپانسو",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 20145
+        "count": 11407
       },
       "source": "digikala",
       "error": null
@@ -1878,9 +1863,9 @@
       "brand": "کاله پرو",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1f7ae2d9c2f8a50f3a81c13696012afb7cc649e3_1791808863.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 105881000,
+      "price": 111664000,
       "rrpPrice": 135000000,
-      "discountPercent": 22,
+      "discountPercent": 17,
       "currency": "IRR",
       "available": true,
       "seller": "دکتر ساپ",
@@ -1889,7 +1874,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 8863
+        "count": 8873
       },
       "source": "digikala",
       "error": null
@@ -1914,7 +1899,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12367
+        "count": 12385
       },
       "source": "digikala",
       "error": null
@@ -1928,18 +1913,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 414955000,
-      "rrpPrice": 432245000,
+      "price": 417843000,
+      "rrpPrice": 435253000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه صدرتل",
+      "warranty": "گارانتی 18 ماهه نوین پرداز همراه هرمس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2568
+        "count": 2572
       },
       "source": "digikala",
       "error": null
@@ -1964,7 +1949,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11949
+        "count": 11971
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:21874401",
+      "dkp": "21874401",
+      "url": "https://www.digikala.com/product/dkp-21874401/",
+      "title": "لامپ ال‌ ای دی 18 وات وین شید مدل حبابی پایه E27",
+      "titleEn": "",
+      "brand": "وین شید",
+      "category": "خانه و آشپزخانه",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a703110b26c9569d1ada0897424e91d6521feda2_1779612761.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5870000,
+      "rrpPrice": 5870000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "مهتانت",
+      "warranty": "گارانتی 12 ماهه توسعه صنایع نیمه رسانا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 179
       },
       "source": "digikala",
       "error": null
@@ -1978,8 +1988,8 @@
       "brand": "کیو سی وای",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 34790000,
-      "rrpPrice": 34790000,
+      "price": 34590000,
+      "rrpPrice": 34590000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1989,7 +1999,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14890
+        "count": 14900
       },
       "source": "digikala",
       "error": null
@@ -2014,7 +2024,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 30960
+        "count": 30990
       },
       "source": "digikala",
       "error": null
