@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T09:33:22.929Z",
+  "updatedAt": "2026-12-05T18:38:30.100Z",
   "usdRate": {
-    "usdToman": 302118,
-    "usdBestSellToman": 302149,
+    "usdToman": 299851,
+    "usdBestSellToman": 299969,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-05T09:32:59.019Z",
+    "updatedAt": "2026-12-05T18:38:05.965Z",
     "history": [
       {
         "date": "1405/07/27",
@@ -541,7 +541,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4102
+        "count": 4105
       },
       "source": "digikala",
       "error": null,
@@ -716,8 +716,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 40100000,
-      "rrpPrice": 40100000,
+      "price": 41900000,
+      "rrpPrice": 41900000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -727,13 +727,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44248
+        "count": 44268
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28490000,
-      "maxPrice": 40100000,
-      "avgPrice": 31856548,
+      "maxPrice": 41900000,
+      "avgPrice": 31914613,
       "history": [
         {
           "t": "1405/08/14",
@@ -887,8 +887,8 @@
         },
         {
           "t": "اکنون",
-          "p": 40100000,
-          "rrp": 40100000
+          "p": 41900000,
+          "rrp": 41900000
         }
       ],
       "stale": false
@@ -902,13 +902,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 64000000,
-      "rrpPrice": 64000000,
+      "price": 65000000,
+      "rrpPrice": 65000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "تهران اکسسوریز",
-      "warranty": "گارانتی 18 ماهه پدیده نو",
+      "seller": "پارس اینر",
+      "warranty": "گارانتی 18 ماهه ایران رهجو",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -919,7 +919,7 @@
       "error": null,
       "minPrice": 64000000,
       "maxPrice": 67000000,
-      "avgPrice": 66016667,
+      "avgPrice": 65983871,
       "history": [
         {
           "t": "1405/08/14",
@@ -1070,6 +1070,11 @@
           "t": "1405/09/13",
           "p": 64000000,
           "rrp": 64000000
+        },
+        {
+          "t": "اکنون",
+          "p": 65000000,
+          "rrp": 65000000
         }
       ],
       "stale": false
@@ -1094,7 +1099,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 695
+        "count": 697
       },
       "source": "digikala",
       "error": null,
@@ -1280,7 +1285,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53664
+        "count": 53740
       },
       "source": "digikala",
       "error": null,
@@ -1466,7 +1471,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1157
+        "count": 1203
       },
       "source": "digikala",
       "error": null,
@@ -1643,18 +1648,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1530000,
-      "rrpPrice": 5720000,
+      "price": 1422900,
+      "rrpPrice": 5270000,
       "discountPercent": 73,
       "currency": "IRR",
       "available": true,
-      "seller": " دارو کاپ",
+      "seller": "افرادارو",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 17470
+        "count": 17589
       },
       "source": "digikala",
       "error": null
@@ -1679,7 +1684,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18562
+        "count": 18623
       },
       "source": "digikala",
       "error": null
@@ -1693,7 +1698,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4056000,
+      "price": 4053000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1704,32 +1709,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 7992
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3600000,
-      "rrpPrice": 7920000,
-      "discountPercent": 55,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 19734
+        "count": 8068
       },
       "source": "digikala",
       "error": null
@@ -1743,43 +1723,18 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3700000,
+      "price": 3551700,
       "rrpPrice": 6420000,
-      "discountPercent": 42,
+      "discountPercent": 45,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 23988
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8024139",
-      "dkp": "8024139",
-      "url": "https://www.digikala.com/product/dkp-8024139/",
-      "title": "ژل آبرسان ساین اسکین مدل aqua حجم 75 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "ساین اسکین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/cd0feaf2d348e933aa1024baf3dee6205a596198_1788862919.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4481000,
-      "rrpPrice": 6500000,
-      "discountPercent": 31,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 6165
+        "count": 24100
       },
       "source": "digikala",
       "error": null
@@ -1793,18 +1748,68 @@
       "brand": "کالیستا",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8999000,
+      "price": 6947100,
       "rrpPrice": 12631100,
-      "discountPercent": 29,
+      "discountPercent": 45,
       "currency": "IRR",
       "available": true,
-      "seller": "گلد آفر",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
+      "seller": "اسپرت10",
+      "warranty": "گارانتی 18 ماهه آواژنگ",
+      "badge": "شگفت‌انگیز سفارشی",
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 20264
+        "count": 20326
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4990000,
+      "rrpPrice": 7920000,
+      "discountPercent": 37,
+      "currency": "IRR",
+      "available": true,
+      "seller": "هلثی فارما",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.6,
+        "count": 19774
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8024139",
+      "dkp": "8024139",
+      "url": "https://www.digikala.com/product/dkp-8024139/",
+      "title": "ژل آبرسان ساین اسکین مدل aqua حجم 75 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "ساین اسکین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/cd0feaf2d348e933aa1024baf3dee6205a596198_1788862919.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5070000,
+      "rrpPrice": 6500000,
+      "discountPercent": 22,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 6173
       },
       "source": "digikala",
       "error": null
@@ -1828,8 +1833,8 @@
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.6,
-        "count": 213
+        "rate": 4.5,
+        "count": 223
       },
       "source": "digikala",
       "error": null
@@ -1854,7 +1859,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 14915
+        "count": 14923
       },
       "source": "digikala",
       "error": null
@@ -1879,7 +1884,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12400
+        "count": 12419
       },
       "source": "digikala",
       "error": null
@@ -1904,7 +1909,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11986
+        "count": 12006
       },
       "source": "digikala",
       "error": null
@@ -1928,8 +1933,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.2,
-        "count": 105
+        "rate": 4.1,
+        "count": 111
       },
       "source": "digikala",
       "error": null
@@ -1943,18 +1948,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 419990000,
-      "rrpPrice": 419990000,
+      "price": 440490000,
+      "rrpPrice": 440490000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
+      "seller": "سپاهان همراه یاقوت",
       "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2581
+        "count": 2586
       },
       "source": "digikala",
       "error": null
@@ -1968,18 +1973,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 660000000,
-      "rrpPrice": 660000000,
+      "price": 669000000,
+      "rrpPrice": 669000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سگالینو",
-      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1454
+        "count": 1460
       },
       "source": "digikala",
       "error": null
@@ -1993,18 +1998,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 773990000,
-      "rrpPrice": 773990000,
+      "price": 779000000,
+      "rrpPrice": 779000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "سگالینو",
+      "warranty": "گارانتی 18 ماهه پیشتازان فناوری سیب طلایی (سی تلکام)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 1520
+        "count": 1522
       },
       "source": "digikala",
       "error": null
@@ -2029,7 +2034,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 9066
+        "count": 9076
       },
       "source": "digikala",
       "error": null
