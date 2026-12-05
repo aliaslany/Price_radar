@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T18:16:08.929Z",
+  "updatedAt": "2026-12-05T01:13:14.113Z",
   "usdRate": {
-    "usdToman": 302808,
-    "usdBestSellToman": 302756,
+    "usdToman": 302899,
+    "usdBestSellToman": 302908,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-04T18:15:47.059Z",
+    "updatedAt": "2026-12-05T01:12:53.783Z",
     "history": [
       {
         "date": "1405/07/27",
@@ -198,11 +198,6 @@
       "avgPrice": 22676500,
       "history": [
         {
-          "t": "1405/08/13",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
           "t": "1405/08/14",
           "p": 23100000,
           "rrp": 23100000
@@ -344,6 +339,11 @@
         },
         {
           "t": "1405/09/12",
+          "p": 23100000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/09/13",
           "p": 23100000,
           "rrp": 23100000
         }
@@ -525,30 +525,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 31990000,
-      "rrpPrice": 33330000,
-      "discountPercent": 4,
+      "price": 32274000,
+      "rrpPrice": 34389000,
+      "discountPercent": 6,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4095
+        "count": 4098
       },
       "source": "digikala",
       "error": null,
       "minPrice": 26230000,
-      "maxPrice": 33700000,
-      "avgPrice": 30335533,
+      "maxPrice": 33300000,
+      "avgPrice": 30342903,
       "history": [
-        {
-          "t": "1405/08/13",
-          "p": 33700000,
-          "rrp": 33700000
-        },
         {
           "t": "1405/08/14",
           "p": 26230000,
@@ -693,6 +688,16 @@
           "t": "1405/09/12",
           "p": 31990000,
           "rrp": 33330000
+        },
+        {
+          "t": "1405/09/13",
+          "p": 31990000,
+          "rrp": 33330000
+        },
+        {
+          "t": "اکنون",
+          "p": 32274000,
+          "rrp": 34389000
         }
       ],
       "stale": false
@@ -717,19 +722,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44220
+        "count": 44233
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28490000,
       "maxPrice": 40100000,
-      "avgPrice": 31598161,
+      "avgPrice": 31856548,
       "history": [
-        {
-          "t": "1405/08/13",
-          "p": 30990000,
-          "rrp": 48844000
-        },
         {
           "t": "1405/08/14",
           "p": 30990000,
@@ -876,6 +876,11 @@
           "rrp": 38784000
         },
         {
+          "t": "1405/09/13",
+          "p": 39000000,
+          "rrp": 39000000
+        },
+        {
           "t": "اکنون",
           "p": 40100000,
           "rrp": 40100000
@@ -909,13 +914,8 @@
       "error": null,
       "minPrice": 64000000,
       "maxPrice": 67000000,
-      "avgPrice": 65983871,
+      "avgPrice": 66016667,
       "history": [
-        {
-          "t": "1405/08/13",
-          "p": 65000000,
-          "rrp": 65000000
-        },
         {
           "t": "1405/08/14",
           "p": 65000000,
@@ -1062,7 +1062,7 @@
           "rrp": 65000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/13",
           "p": 64000000,
           "rrp": 64000000
         }
@@ -1095,17 +1095,12 @@
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 71000000,
-      "avgPrice": 57401645,
+      "avgPrice": 57716258,
       "history": [
-        {
-          "t": "1405/08/13",
-          "p": 57877000,
-          "rrp": 69936000
-        },
         {
           "t": "1405/08/14",
           "p": 59621000,
-          "rrp": 69973000
+          "rrp": 67073000
         },
         {
           "t": "1405/08/15",
@@ -1129,8 +1124,8 @@
         },
         {
           "t": "1405/08/19",
-          "p": 61470000,
-          "rrp": 61470000
+          "p": 61800000,
+          "rrp": 61800000
         },
         {
           "t": "1405/08/20",
@@ -1248,6 +1243,11 @@
           "rrp": 67300000
         },
         {
+          "t": "1405/09/13",
+          "p": 67300000,
+          "rrp": 67300000
+        },
+        {
           "t": "اکنون",
           "p": 71000000,
           "rrp": 71000000
@@ -1275,7 +1275,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53604
+        "count": 53634
       },
       "source": "digikala",
       "error": null,
@@ -1461,7 +1461,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1123
+        "count": 1140
       },
       "source": "digikala",
       "error": null,
@@ -1649,7 +1649,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 634
+        "count": 659
       },
       "source": "digikala",
       "error": null
@@ -1674,7 +1674,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 17366
+        "count": 17405
       },
       "source": "digikala",
       "error": null
@@ -1699,7 +1699,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18516
+        "count": 18541
       },
       "source": "digikala",
       "error": null
@@ -1713,18 +1713,18 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/8ed7d8fe8fa8e00efcb6b0201db9f337cc04ae3d_1601977021.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4780000,
+      "price": 5291200,
       "rrpPrice": 11735000,
-      "discountPercent": 59,
+      "discountPercent": 55,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 26423
+        "count": 26435
       },
       "source": "digikala",
       "error": null
@@ -1749,7 +1749,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 7933
+        "count": 7960
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4545846",
+      "dkp": "4545846",
+      "url": "https://www.digikala.com/product/dkp-4545846/",
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "راکوتن",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3785000,
+      "rrpPrice": 7570000,
+      "discountPercent": 50,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.4,
+        "count": 31005
       },
       "source": "digikala",
       "error": null
@@ -1774,7 +1799,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 20195
+        "count": 20227
       },
       "source": "digikala",
       "error": null
@@ -1799,7 +1824,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 23901
+        "count": 23939
       },
       "source": "digikala",
       "error": null
@@ -1824,7 +1849,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.7,
-        "count": 2533
+        "count": 2551
       },
       "source": "digikala",
       "error": null
@@ -1849,7 +1874,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 11407
+        "count": 11412
       },
       "source": "digikala",
       "error": null
@@ -1863,9 +1888,9 @@
       "brand": "کاله پرو",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1f7ae2d9c2f8a50f3a81c13696012afb7cc649e3_1791808863.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 111664000,
+      "price": 114655000,
       "rrpPrice": 135000000,
-      "discountPercent": 17,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دکتر ساپ",
@@ -1874,32 +1899,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 8873
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 44990000,
-      "rrpPrice": 47290000,
-      "discountPercent": 5,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.4,
-        "count": 12385
+        "count": 8878
       },
       "source": "digikala",
       "error": null
@@ -1924,7 +1924,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2572
+        "count": 2578
       },
       "source": "digikala",
       "error": null
@@ -1938,7 +1938,7 @@
       "brand": "کاسپین",
       "category": "خودرو و موتورسیکلت",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f5a2f7f80c54c7a29ed87a70501ea3d38140ca7_1761994878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8499000,
+      "price": 8526000,
       "rrpPrice": 8700000,
       "discountPercent": 2,
       "currency": "IRR",
@@ -1949,7 +1949,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11971
+        "count": 11979
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+      "titleEn": "",
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 47242000,
+      "rrpPrice": 48366000,
+      "discountPercent": 2,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه ایستا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 12391
       },
       "source": "digikala",
       "error": null
@@ -1974,7 +1999,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 179
+        "count": 180
       },
       "source": "digikala",
       "error": null
@@ -1999,32 +2024,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14900
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4545846",
-      "dkp": "4545846",
-      "url": "https://www.digikala.com/product/dkp-4545846/",
-      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "راکوتن",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4900000,
-      "rrpPrice": 4900000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "افرا زیبا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 30990
+        "count": 14906
       },
       "source": "digikala",
       "error": null
