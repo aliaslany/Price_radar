@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-05T18:38:30.100Z",
+  "updatedAt": "2026-12-06T00:46:33.086Z",
   "usdRate": {
-    "usdToman": 299851,
-    "usdBestSellToman": 299969,
+    "usdToman": 299822,
+    "usdBestSellToman": 299824,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-05T18:38:05.965Z",
+    "updatedAt": "2026-12-06T00:46:09.807Z",
     "history": [
-      {
-        "date": "1405/07/27",
-        "rateToman": 263395
-      },
       {
         "date": "1405/07/28",
         "rateToman": 264800
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/12",
         "rateToman": 294050
+      },
+      {
+        "date": "1405/09/14",
+        "rateToman": 294000
       }
     ]
   },
@@ -370,13 +370,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7809
+        "count": 7810
       },
       "source": "digikala",
       "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 13728429,
+      "avgPrice": 13536672,
       "history": [
         {
           "t": "1405/08/16",
@@ -517,6 +517,11 @@
           "t": "1405/09/13",
           "p": 8167500,
           "rrp": 14850000
+        },
+        {
+          "t": "1405/09/14",
+          "p": 8167500,
+          "rrp": 14850000
         }
       ],
       "stale": false
@@ -530,15 +535,15 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32274000,
-      "rrpPrice": 34389000,
-      "discountPercent": 6,
+      "price": 31990000,
+      "rrpPrice": 33680000,
+      "discountPercent": 5,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.8,
         "count": 4105
@@ -547,7 +552,7 @@
       "error": null,
       "minPrice": 26230000,
       "maxPrice": 33300000,
-      "avgPrice": 30342903,
+      "avgPrice": 30278533,
       "history": [
         {
           "t": "1405/08/14",
@@ -698,11 +703,6 @@
           "t": "1405/09/13",
           "p": 31990000,
           "rrp": 33330000
-        },
-        {
-          "t": "اکنون",
-          "p": 32274000,
-          "rrp": 34389000
         }
       ],
       "stale": false
@@ -727,7 +727,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44268
+        "count": 44276
       },
       "source": "digikala",
       "error": null,
@@ -1099,7 +1099,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 697
+        "count": 701
       },
       "source": "digikala",
       "error": null,
@@ -1285,7 +1285,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53740
+        "count": 53773
       },
       "source": "digikala",
       "error": null,
@@ -1471,7 +1471,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1203
+        "count": 1218
       },
       "source": "digikala",
       "error": null,
@@ -1648,18 +1648,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1422900,
-      "rrpPrice": 5270000,
+      "price": 1520000,
+      "rrpPrice": 5720000,
       "discountPercent": 73,
       "currency": "IRR",
       "available": true,
-      "seller": "افرادارو",
+      "seller": " دارو کاپ",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
-      "isIncredible": true,
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 17589
+        "count": 17628
       },
       "source": "digikala",
       "error": null
@@ -1684,7 +1684,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18623
+        "count": 18635
       },
       "source": "digikala",
       "error": null
@@ -1709,57 +1709,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8068
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3516245",
-      "dkp": "3516245",
-      "url": "https://www.digikala.com/product/dkp-3516245/",
-      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3551700,
-      "rrpPrice": 6420000,
-      "discountPercent": 45,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهدارو رسان",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 24100
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:581829",
-      "dkp": "581829",
-      "url": "https://www.digikala.com/product/dkp-581829/",
-      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
-      "titleEn": "",
-      "brand": "کالیستا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6947100,
-      "rrpPrice": 12631100,
-      "discountPercent": 45,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسپرت10",
-      "warranty": "گارانتی 18 ماهه آواژنگ",
-      "badge": "شگفت‌انگیز سفارشی",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.2,
-        "count": 20326
+        "count": 8089
       },
       "source": "digikala",
       "error": null
@@ -1773,18 +1723,43 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4990000,
+      "price": 3600000,
       "rrpPrice": 7920000,
-      "discountPercent": 37,
+      "discountPercent": 55,
       "currency": "IRR",
       "available": true,
-      "seller": "هلثی فارما",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
-      "isIncredible": true,
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 19774
+        "count": 19784
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:3516245",
+      "dkp": "3516245",
+      "url": "https://www.digikala.com/product/dkp-3516245/",
+      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
+      "titleEn": "",
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3208300,
+      "rrpPrice": 6420000,
+      "discountPercent": 50,
+      "currency": "IRR",
+      "available": true,
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.6,
+        "count": 24132
       },
       "source": "digikala",
       "error": null
@@ -1799,42 +1774,42 @@
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/cd0feaf2d348e933aa1024baf3dee6205a596198_1788862919.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
       "price": 5070000,
-      "rrpPrice": 6500000,
-      "discountPercent": 22,
+      "rrpPrice": 8450000,
+      "discountPercent": 40,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 6173
+        "count": 6176
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:21684338",
-      "dkp": "21684338",
-      "url": "https://www.digikala.com/product/dkp-21684338/",
-      "title": "سکه گرمی طلا 18 عیار پارسس مدل SHPRSS",
+      "id": "digikala:581829",
+      "dkp": "581829",
+      "url": "https://www.digikala.com/product/dkp-581829/",
+      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
       "titleEn": "",
-      "brand": "پارسس",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/71110e7637b52235490175253e4a1515df28fa64_1776754070.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5866200,
-      "rrpPrice": 6376400,
-      "discountPercent": 8,
+      "brand": "کالیستا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 9473400,
+      "rrpPrice": 12631100,
+      "discountPercent": 25,
       "currency": "IRR",
       "available": true,
-      "seller": "شهر طلای حجت",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا.",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "سوسپانسو",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 223
+        "rate": 4.2,
+        "count": 20352
       },
       "source": "digikala",
       "error": null
@@ -1848,18 +1823,18 @@
       "brand": "کیو سی وای",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 33990000,
-      "rrpPrice": 36678000,
-      "discountPercent": 7,
+      "price": 32651000,
+      "rrpPrice": 38413000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14923
+        "count": 14926
       },
       "source": "digikala",
       "error": null
@@ -1873,18 +1848,43 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 45790000,
-      "rrpPrice": 48158000,
-      "discountPercent": 5,
+      "price": 45281000,
+      "rrpPrice": 52047000,
+      "discountPercent": 13,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12419
+        "count": 12428
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 629686000,
+      "rrpPrice": 655923000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه صدرتل",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1462
       },
       "source": "digikala",
       "error": null
@@ -1909,7 +1909,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 12006
+        "count": 12011
       },
       "source": "digikala",
       "error": null
@@ -1934,7 +1934,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 111
+        "count": 112
       },
       "source": "digikala",
       "error": null
@@ -1948,43 +1948,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 440490000,
-      "rrpPrice": 440490000,
+      "price": 427797000,
+      "rrpPrice": 427797000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سپاهان همراه یاقوت",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه صدرتل",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2586
+        "count": 2591
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 669000000,
-      "rrpPrice": 669000000,
+      "id": "digikala:21684338",
+      "dkp": "21684338",
+      "url": "https://www.digikala.com/product/dkp-21684338/",
+      "title": "سکه گرمی طلا 18 عیار پارسس مدل SHPRSS",
+      "titleEn": "",
+      "brand": "پارسس",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/71110e7637b52235490175253e4a1515df28fa64_1776754070.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 6223200,
+      "rrpPrice": 6223200,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "شهر طلای حجت",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا.",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 1460
+        "rate": 4.5,
+        "count": 224
       },
       "source": "digikala",
       "error": null
@@ -1998,18 +1998,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 779000000,
-      "rrpPrice": 779000000,
+      "price": 773990000,
+      "rrpPrice": 773990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سگالینو",
-      "warranty": "گارانتی 18 ماهه پیشتازان فناوری سیب طلایی (سی تلکام)",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 1522
+        "count": 1524
       },
       "source": "digikala",
       "error": null
@@ -2034,7 +2034,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 9076
+        "count": 9079
       },
       "source": "digikala",
       "error": null
