@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T08:33:16.782Z",
+  "updatedAt": "2026-12-06T17:39:59.961Z",
   "usdRate": {
-    "usdToman": 298807,
-    "usdBestSellToman": 298611,
+    "usdToman": 300893,
+    "usdBestSellToman": 300989,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-06T08:32:53.550Z",
+    "updatedAt": "2026-12-06T17:39:36.357Z",
     "history": [
       {
         "date": "1405/07/28",
@@ -546,7 +546,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4108
+        "count": 4110
       },
       "source": "digikala",
       "error": null,
@@ -732,7 +732,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44283
+        "count": 44308
       },
       "source": "digikala",
       "error": null,
@@ -1088,24 +1088,24 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 71000000,
-      "rrpPrice": 71000000,
+      "price": 70000000,
+      "rrpPrice": 70000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "چلسی",
+      "seller": "محسن مارکت",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 701
+        "count": 705
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 71000000,
-      "avgPrice": 57795581,
+      "maxPrice": 70000000,
+      "avgPrice": 57763323,
       "history": [
         {
           "t": "1405/08/15",
@@ -1259,8 +1259,8 @@
         },
         {
           "t": "اکنون",
-          "p": 71000000,
-          "rrp": 71000000
+          "p": 70000000,
+          "rrp": 70000000
         }
       ],
       "stale": false
@@ -1274,24 +1274,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 8500000,
+      "price": 9546000,
       "rrpPrice": 14686000,
-      "discountPercent": 42,
+      "discountPercent": 35,
       "currency": "IRR",
       "available": true,
-      "seller": "کالا میفای",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 53805
+        "count": 53880
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 8684000,
-      "avgPrice": 6648953,
+      "maxPrice": 9546000,
+      "avgPrice": 6742406,
       "history": [
         {
           "t": "1405/08/15",
@@ -1442,6 +1442,11 @@
           "t": "1405/09/14",
           "p": 8500000,
           "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 9546000,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1466,7 +1471,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1235
+        "count": 1280
       },
       "source": "digikala",
       "error": null,
@@ -1654,7 +1659,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 17687
+        "count": 17803
       },
       "source": "digikala",
       "error": null
@@ -1679,32 +1684,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18659
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4051000,
-      "rrpPrice": 10580000,
-      "discountPercent": 62,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 8115
+        "count": 18713
       },
       "source": "digikala",
       "error": null
@@ -1729,7 +1709,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 24172
+        "count": 24278
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:581829",
+      "dkp": "581829",
+      "url": "https://www.digikala.com/product/dkp-581829/",
+      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "titleEn": "",
+      "brand": "کالیستا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 6947100,
+      "rrpPrice": 12631100,
+      "discountPercent": 45,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسپرت10",
+      "warranty": "گارانتی 18 ماهه آواژنگ",
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.2,
+        "count": 20454
       },
       "source": "digikala",
       "error": null
@@ -1754,82 +1759,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 6180
+        "count": 6191
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:581829",
-      "dkp": "581829",
-      "url": "https://www.digikala.com/product/dkp-581829/",
-      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
       "titleEn": "",
-      "brand": "کالیستا",
+      "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 9473400,
-      "rrpPrice": 12631100,
-      "discountPercent": 25,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سوسپانسو",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 20378
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13287099",
-      "dkp": "13287099",
-      "url": "https://www.digikala.com/product/dkp-13287099/",
-      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
-      "titleEn": "",
-      "brand": "کیو سی وای",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 32651000,
-      "rrpPrice": 38413000,
-      "discountPercent": 15,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 7390000,
+      "rrpPrice": 10580000,
+      "discountPercent": 30,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 14929
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 45141000,
-      "rrpPrice": 52047000,
-      "discountPercent": 13,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12437
+        "count": 8178
       },
       "source": "digikala",
       "error": null
@@ -1843,18 +1798,43 @@
       "brand": "پارسس",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/71110e7637b52235490175253e4a1515df28fa64_1776754070.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5999500,
-      "rrpPrice": 6249500,
-      "discountPercent": 4,
+      "price": 5786500,
+      "rrpPrice": 6222200,
+      "discountPercent": 7,
       "currency": "IRR",
       "available": true,
       "seller": "شهر طلای حجت",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا.",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 225
+        "count": 239
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 749990000,
+      "rrpPrice": 773190000,
+      "discountPercent": 3,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 1530
       },
       "source": "digikala",
       "error": null
@@ -1879,7 +1859,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 12017
+        "count": 12031
       },
       "source": "digikala",
       "error": null
@@ -1904,7 +1884,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 45
+        "count": 49
       },
       "source": "digikala",
       "error": null
@@ -1918,8 +1898,8 @@
       "brand": "بارز",
       "category": "خودرو و موتورسیکلت",
       "image": "https://dkstatics-public.digikala.com/digikala-products/20d10e41d1b75d9611858025af88603515aec505_1760854027.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 92120000,
-      "rrpPrice": 94000000,
+      "price": 92113000,
+      "rrpPrice": 93993000,
       "discountPercent": 2,
       "currency": "IRR",
       "available": true,
@@ -1929,7 +1909,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 114
+        "count": 123
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+      "titleEn": "",
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 45790000,
+      "rrpPrice": 45790000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه آگرین همراه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 12453
       },
       "source": "digikala",
       "error": null
@@ -1943,18 +1948,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 435180000,
-      "rrpPrice": 435180000,
+      "price": 434990000,
+      "rrpPrice": 434990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سپاهان همراه یاقوت",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "بهار کیهان ارتباطات",
+      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2592
+        "count": 2601
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13287099",
+      "dkp": "13287099",
+      "url": "https://www.digikala.com/product/dkp-13287099/",
+      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
+      "titleEn": "",
+      "brand": "کیو سی وای",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 34300000,
+      "rrpPrice": 34300000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آریا همراه اورانوس",
+      "warranty": "گارانتی 18 ماهه آگرین ارتباطات ایرانیان",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 14941
       },
       "source": "digikala",
       "error": null
@@ -1968,43 +1998,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 670000000,
-      "rrpPrice": 670000000,
+      "price": 664990000,
+      "rrpPrice": 664990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سورین همراه ایرانیان",
-      "warranty": "گارانتی 18 ماهه همراه خدمات خاورمیانه",
+      "seller": "بهار کیهان ارتباطات",
+      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1464
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 779990000,
-      "rrpPrice": 779990000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 1525
+        "count": 1468
       },
       "source": "digikala",
       "error": null
@@ -2029,7 +2034,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 9081
+        "count": 9092
       },
       "source": "digikala",
       "error": null
