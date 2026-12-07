@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T23:56:53.354Z",
+  "updatedAt": "2026-12-07T06:54:35.818Z",
   "usdRate": {
-    "usdToman": 300447,
-    "usdBestSellToman": 300494,
+    "usdToman": 300599,
+    "usdBestSellToman": 300800,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-06T23:56:30.793Z",
+    "updatedAt": "2026-12-07T06:54:14.790Z",
     "history": [
       {
         "date": "1405/07/29",
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 13536672,
+      "avgPrice": 13357700,
       "history": [
         {
           "t": "1405/08/16",
@@ -522,6 +522,11 @@
           "t": "1405/09/14",
           "p": 8167500,
           "rrp": 14850000
+        },
+        {
+          "t": "1405/09/15",
+          "p": 8167500,
+          "rrp": 14850000
         }
       ],
       "stale": false
@@ -535,7 +540,7 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32255000,
+      "price": 32459000,
       "rrpPrice": 34389000,
       "discountPercent": 6,
       "currency": "IRR",
@@ -552,7 +557,7 @@
       "error": null,
       "minPrice": 26230000,
       "maxPrice": 32950000,
-      "avgPrice": 30434226,
+      "avgPrice": 30440806,
       "history": [
         {
           "t": "1405/08/16",
@@ -706,7 +711,7 @@
         },
         {
           "t": "اکنون",
-          "p": 32255000,
+          "p": 32459000,
           "rrp": 34389000
         }
       ],
@@ -732,19 +737,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44325
+        "count": 44329
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28490000,
       "maxPrice": 39000000,
-      "avgPrice": 32014613,
+      "avgPrice": 32048767,
       "history": [
-        {
-          "t": "1405/08/15",
-          "p": 30990000,
-          "rrp": 48844000
-        },
         {
           "t": "1405/08/16",
           "p": 29440000,
@@ -891,9 +891,9 @@
           "rrp": 39000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/15",
           "p": 36990000,
-          "rrp": 38784000
+          "rrp": 36990000
         }
       ],
       "stale": false
@@ -1088,24 +1088,24 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 67450000,
-      "rrpPrice": 71000000,
-      "discountPercent": 5,
+      "price": 70000000,
+      "rrpPrice": 70000000,
+      "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "چلسی",
+      "seller": "محسن مارکت",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
-      "badge": "فروش ویژه",
+      "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 706
+        "count": 707
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 67450000,
-      "avgPrice": 57652433,
+      "maxPrice": 70000000,
+      "avgPrice": 58050742,
       "history": [
         {
           "t": "1405/08/16",
@@ -1256,6 +1256,11 @@
           "t": "1405/09/15",
           "p": 67450000,
           "rrp": 71000000
+        },
+        {
+          "t": "اکنون",
+          "p": 70000000,
+          "rrp": 70000000
         }
       ],
       "stale": false
@@ -1280,7 +1285,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 53918
+        "count": 53937
       },
       "source": "digikala",
       "error": null,
@@ -1466,7 +1471,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1290
+        "count": 1299
       },
       "source": "digikala",
       "error": null,
@@ -1654,7 +1659,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 17855
+        "count": 17890
       },
       "source": "digikala",
       "error": null
@@ -1679,7 +1684,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18742
+        "count": 18764
       },
       "source": "digikala",
       "error": null
@@ -1704,48 +1709,23 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 24330
+        "count": 24370
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:581829",
-      "dkp": "581829",
-      "url": "https://www.digikala.com/product/dkp-581829/",
-      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "id": "digikala:4012333",
+      "dkp": "4012333",
+      "url": "https://www.digikala.com/product/dkp-4012333/",
+      "title": "تونر پاک کننده صورت لافارر مدل مولتی اکتیو مناسب پوست های چرب و مختلط حجم 170 میلی لیتر",
       "titleEn": "",
-      "brand": "کالیستا",
+      "brand": "لافارر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6300000,
-      "rrpPrice": 12631100,
-      "discountPercent": 50,
-      "currency": "IRR",
-      "available": true,
-      "seller": "پاساژ آرایشی صدف",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.2,
-        "count": 20479
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8024139",
-      "dkp": "8024139",
-      "url": "https://www.digikala.com/product/dkp-8024139/",
-      "title": "ژل آبرسان ساین اسکین مدل aqua حجم 75 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "ساین اسکین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/cd0feaf2d348e933aa1024baf3dee6205a596198_1788862919.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6028000,
-      "rrpPrice": 10393200,
-      "discountPercent": 42,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d17d7f933f4f7418d7d8debbb9b403d3fb9d466f_1794490762.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3159000,
+      "rrpPrice": 5850000,
+      "discountPercent": 46,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1753,8 +1733,33 @@
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.5,
-        "count": 6195
+        "rate": 4.4,
+        "count": 44901
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8675816",
+      "dkp": "8675816",
+      "url": "https://www.digikala.com/product/dkp-8675816/",
+      "title": "فلوئید ضدآفتاب بی‌رنگ پرایم SPF50 مدل C-Prime Fusion Water مناسب انواع پوست، حجم 40 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "پرایم",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/1bc2c5e4376c5b2b39fa7ec8a680c17e60dbc9f4_1754248399.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 7740000,
+      "rrpPrice": 12900000,
+      "discountPercent": 40,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.6,
+        "count": 11481
       },
       "source": "digikala",
       "error": null
@@ -1779,7 +1784,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 8207
+        "count": 8218
       },
       "source": "digikala",
       "error": null
@@ -1810,6 +1815,31 @@
       "error": null
     },
     {
+      "id": "digikala:581829",
+      "dkp": "581829",
+      "url": "https://www.digikala.com/product/dkp-581829/",
+      "title": "ریمل حجم دهنده کالیستا مدل Extend Volume",
+      "titleEn": "",
+      "brand": "کالیستا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 9473400,
+      "rrpPrice": 12631100,
+      "discountPercent": 25,
+      "currency": "IRR",
+      "available": true,
+      "seller": "سوسپانسو",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 20485
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:16200986",
       "dkp": "16200986",
       "url": "https://www.digikala.com/product/dkp-16200986/",
@@ -1829,7 +1859,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12459
+        "count": 12464
       },
       "source": "digikala",
       "error": null
@@ -1854,7 +1884,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 12040
+        "count": 12043
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20621503",
+      "dkp": "20621503",
+      "url": "https://www.digikala.com/product/dkp-20621503/",
+      "title": "سکه گرمی طلا 18 عیار ماربر مدل NM",
+      "titleEn": "",
+      "brand": "ماربر",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 8894100,
+      "rrpPrice": 9525700,
+      "discountPercent": 7,
+      "currency": "IRR",
+      "available": true,
+      "seller": "شهر طلای حجت",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.6,
+        "count": 5707
       },
       "source": "digikala",
       "error": null
@@ -1879,7 +1934,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2601
+        "count": 2603
       },
       "source": "digikala",
       "error": null
@@ -1904,32 +1959,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 241
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:6073798",
-      "dkp": "6073798",
-      "url": "https://www.digikala.com/product/dkp-6073798/",
-      "title": "لاستیک خودرو سواری رادیال چهارفصل بارز مدل Elpida P640 سایز 14 اینچ، پهنا 185 میلی‌متر، فاق 65 درصد، تولید 2025، ساخت ایران",
-      "titleEn": "",
-      "brand": "بارز",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/20d10e41d1b75d9611858025af88603515aec505_1760854027.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 90928000,
-      "rrpPrice": 93993000,
-      "discountPercent": 3,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 30 ماهه بارز",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 124
+        "count": 242
       },
       "source": "digikala",
       "error": null
@@ -1954,7 +1984,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14948
+        "count": 14957
       },
       "source": "digikala",
       "error": null
@@ -1968,13 +1998,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 664990000,
-      "rrpPrice": 664990000,
+      "price": 669000000,
+      "rrpPrice": 669000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "بهار کیهان ارتباطات",
-      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -1993,43 +2023,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 779990000,
-      "rrpPrice": 779990000,
+      "price": 774990000,
+      "rrpPrice": 774990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
+      "seller": "بهار کیهان ارتباطات",
       "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
         "count": 1532
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3153650",
-      "dkp": "3153650",
-      "url": "https://www.digikala.com/product/dkp-3153650/",
-      "title": "اسپری ضد جوش آردن سبوما مدل SALICYL2 حجم 250 میلی لیتر ",
-      "titleEn": "",
-      "brand": "آردن سبوما",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/7a364de40d3a29df970b069b4496044da221bc0e_1677564302.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 9985000,
-      "rrpPrice": 9985000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 9100
       },
       "source": "digikala",
       "error": null
