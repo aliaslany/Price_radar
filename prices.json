@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T06:59:17.806Z",
+  "updatedAt": "2026-12-08T19:27:09.015Z",
   "usdRate": {
-    "usdToman": 299450,
-    "usdBestSellToman": 299700,
+    "usdToman": 297773,
+    "usdBestSellToman": 297998,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-08T06:58:55.878Z",
+    "updatedAt": "2026-12-08T19:26:39.708Z",
     "history": [
       {
         "date": "1405/07/30",
@@ -198,11 +198,6 @@
       "avgPrice": 22676500,
       "history": [
         {
-          "t": "1405/08/16",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
           "t": "1405/08/17",
           "p": 23100000,
           "rrp": 23100000
@@ -344,6 +339,11 @@
         },
         {
           "t": "1405/09/15",
+          "p": 23100000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/09/16",
           "p": 23100000,
           "rrp": 23100000
         }
@@ -370,29 +370,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7811
+        "count": 7812
       },
       "source": "digikala",
       "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 13333984,
+      "avgPrice": 13160172,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 13292000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/17",
-          "p": 13292000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/18",
-          "p": 13292000,
-          "rrp": 14850000
-        },
         {
           "t": "1405/08/19",
           "p": 14850000,
@@ -525,6 +510,11 @@
         },
         {
           "t": "1405/09/15",
+          "p": 8167500,
+          "rrp": 14850000
+        },
+        {
+          "t": "1405/09/16",
           "p": 8167500,
           "rrp": 14850000
         },
@@ -556,7 +546,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4118
+        "count": 4119
       },
       "source": "digikala",
       "error": null,
@@ -727,29 +717,24 @@
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
       "price": 36990000,
-      "rrpPrice": 38784000,
-      "discountPercent": 5,
+      "rrpPrice": 43517000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "warranty": "گارانتی 18 ماهه ایستا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44375
+        "count": 44411
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28490000,
       "maxPrice": 39000000,
-      "avgPrice": 32048767,
+      "avgPrice": 32300433,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 29440000,
-          "rrp": 49035000
-        },
         {
           "t": "1405/08/17",
           "p": 28490000,
@@ -894,6 +879,11 @@
           "t": "1405/09/15",
           "p": 36990000,
           "rrp": 36990000
+        },
+        {
+          "t": "1405/09/16",
+          "p": 36990000,
+          "rrp": 38784000
         }
       ],
       "stale": false
@@ -924,13 +914,8 @@
       "error": null,
       "minPrice": 64000000,
       "maxPrice": 67000000,
-      "avgPrice": 65950000,
+      "avgPrice": 65916667,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 65000000,
-          "rrp": 65000000
-        },
         {
           "t": "1405/08/17",
           "p": 65000000,
@@ -1075,6 +1060,11 @@
           "t": "1405/09/15",
           "p": 64000000,
           "rrp": 64000000
+        },
+        {
+          "t": "1405/09/16",
+          "p": 64000000,
+          "rrp": 64000000
         }
       ],
       "stale": false
@@ -1099,19 +1089,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 709
+        "count": 712
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 73900000,
-      "avgPrice": 58176548,
+      "avgPrice": 58601065,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 54290000,
-          "rrp": 67073000
-        },
         {
           "t": "1405/08/17",
           "p": 54290000,
@@ -1258,6 +1243,11 @@
           "rrp": 71000000
         },
         {
+          "t": "1405/09/16",
+          "p": 67450000,
+          "rrp": 71000000
+        },
+        {
           "t": "اکنون",
           "p": 73900000,
           "rrp": 73900000
@@ -1285,19 +1275,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54056
+        "count": 54128
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 8684000,
-      "avgPrice": 6608920,
+      "avgPrice": 6572977,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 8077300,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/17",
           "p": 8077300,
@@ -1442,6 +1427,11 @@
           "t": "1405/09/15",
           "p": 6999000,
           "rrp": 14686000
+        },
+        {
+          "t": "1405/09/16",
+          "p": 6999000,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1466,19 +1456,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1354
+        "count": 1376
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 17770000,
-      "avgPrice": 16125806,
+      "avgPrice": 16209032,
       "history": [
-        {
-          "t": "1405/08/16",
-          "p": 14970000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/08/17",
           "p": 14970000,
@@ -1625,6 +1610,11 @@
           "rrp": 39000000
         },
         {
+          "t": "1405/09/16",
+          "p": 17550000,
+          "rrp": 39000000
+        },
+        {
           "t": "اکنون",
           "p": 15770000,
           "rrp": 45000000
@@ -1654,7 +1644,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3741
+        "count": 3745
       },
       "source": "digikala",
       "error": null
@@ -1679,7 +1669,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 891
+        "count": 931
       },
       "source": "digikala",
       "error": null
@@ -1704,7 +1694,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18079
+        "count": 18199
       },
       "source": "digikala",
       "error": null
@@ -1718,18 +1708,18 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 876900,
+      "price": 745000,
       "rrpPrice": 2574000,
-      "discountPercent": 66,
+      "discountPercent": 71,
       "currency": "IRR",
       "available": true,
-      "seller": "بهدارو رسان",
+      "seller": "مکس  مکمل",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18879
+        "count": 18955
       },
       "source": "digikala",
       "error": null
@@ -1743,18 +1733,18 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3188600,
+      "price": 3218100,
       "rrpPrice": 6420000,
       "discountPercent": 50,
       "currency": "IRR",
       "available": true,
-      "seller": "بهدارو رسان",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 24571
+        "count": 24729
       },
       "source": "digikala",
       "error": null
@@ -1779,7 +1769,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 22721
+        "count": 22733
       },
       "source": "digikala",
       "error": null
@@ -1804,7 +1794,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44947
+        "count": 44979
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8024139",
+      "dkp": "8024139",
+      "url": "https://www.digikala.com/product/dkp-8024139/",
+      "title": "ژل آبرسان ساین اسکین مدل aqua حجم 75 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "ساین اسکین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/cd0feaf2d348e933aa1024baf3dee6205a596198_1788862919.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 6028000,
+      "rrpPrice": 10393200,
+      "discountPercent": 42,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 6220
       },
       "source": "digikala",
       "error": null
@@ -1829,32 +1844,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.7,
-        "count": 25378
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3364307",
-      "dkp": "3364307",
-      "url": "https://www.digikala.com/product/dkp-3364307/",
-      "title": "اکتان بوستر کاسپین مدل 300 حجم 300 میلی لیتر",
-      "titleEn": "Caspian Super-MMT Fuel Supplement 300 ml",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4f5a2f7f80c54c7a29ed87a70501ea3d38140ca7_1761994878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 7812000,
-      "rrpPrice": 8700000,
-      "discountPercent": 10,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 12069
+        "count": 25393
       },
       "source": "digikala",
       "error": null
@@ -1868,8 +1858,8 @@
       "brand": "پارسس",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/71110e7637b52235490175253e4a1515df28fa64_1776754070.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5839800,
-      "rrpPrice": 6323500,
+      "price": 7299700,
+      "rrpPrice": 7904400,
       "discountPercent": 8,
       "currency": "IRR",
       "available": true,
@@ -1879,7 +1869,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 264
+        "count": 277
       },
       "source": "digikala",
       "error": null
@@ -1903,33 +1893,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.1,
-        "count": 55
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 48990000,
-      "rrpPrice": 52000000,
-      "discountPercent": 6,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 12487
+        "rate": 4,
+        "count": 60
       },
       "source": "digikala",
       "error": null
@@ -1943,18 +1908,68 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 429390000,
-      "rrpPrice": 429390000,
+      "price": 415377000,
+      "rrpPrice": 432684000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 2627
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 726802000,
+      "rrpPrice": 757085000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1548
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+      "titleEn": "",
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 45397000,
+      "rrpPrice": 45397000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سپاهان همراه یاقوت",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه ایستا",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2618
+        "count": 12514
       },
       "source": "digikala",
       "error": null
@@ -1979,7 +1994,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 14973
+        "count": 14985
       },
       "source": "digikala",
       "error": null
@@ -1993,43 +2008,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 644750000,
-      "rrpPrice": 644750000,
+      "price": 629000000,
+      "rrpPrice": 629000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پایاگستر شهر",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "seller": "سگالینو",
+      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1480
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 758870000,
-      "rrpPrice": 758870000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سپاهان همراه یاقوت",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1543
+        "count": 1495
       },
       "source": "digikala",
       "error": null
