@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T16:54:30.773Z",
+  "updatedAt": "2026-12-12T08:36:22.132Z",
   "usdRate": {
-    "usdToman": 295706,
-    "usdBestSellToman": 295966,
+    "usdToman": 292686,
+    "usdBestSellToman": 292404,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-11T16:54:03.138Z",
+    "updatedAt": "2026-12-12T08:35:59.967Z",
     "history": [
       {
         "date": "1405/08/04",
@@ -198,11 +198,6 @@
       "avgPrice": 22676500,
       "history": [
         {
-          "t": "1405/08/20",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
           "t": "1405/08/21",
           "p": 23100000,
           "rrp": 23100000
@@ -344,6 +339,11 @@
         },
         {
           "t": "1405/09/19",
+          "p": 23100000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/09/20",
           "p": 23100000,
           "rrp": 23100000
         }
@@ -376,73 +376,8 @@
       "error": null,
       "minPrice": 8167500,
       "maxPrice": 14850000,
-      "avgPrice": 13068000,
+      "avgPrice": 11756250,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/21",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/22",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/23",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/24",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/25",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/26",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/27",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/28",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/29",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/08/30",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/09/01",
-          "p": 14850000,
-          "rrp": 14850000
-        },
-        {
-          "t": "1405/09/02",
-          "p": 14850000,
-          "rrp": 14850000
-        },
         {
           "t": "1405/09/03",
           "p": 14850000,
@@ -527,6 +462,11 @@
           "t": "1405/09/19",
           "p": 12622500,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/09/20",
+          "p": 12622500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -551,19 +491,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4132
+        "count": 4133
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29500000,
       "maxPrice": 32150000,
-      "avgPrice": 30901200,
+      "avgPrice": 31000467,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 29901000,
-          "rrp": 50511000
-        },
         {
           "t": "1405/08/21",
           "p": 29500000,
@@ -581,7 +516,7 @@
         },
         {
           "t": "1405/08/24",
-          "p": 29901000,
+          "p": 30990000,
           "rrp": 50511000
         },
         {
@@ -708,6 +643,11 @@
           "t": "1405/09/19",
           "p": 31790000,
           "rrp": 37989000
+        },
+        {
+          "t": "1405/09/20",
+          "p": 31790000,
+          "rrp": 37989000
         }
       ],
       "stale": false
@@ -721,30 +661,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 36850000,
-      "rrpPrice": 46023000,
-      "discountPercent": 20,
+      "price": 38214000,
+      "rrpPrice": 44957000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44514
+        "count": 44532
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 39990000,
-      "avgPrice": 33269774,
+      "avgPrice": 33629806,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 30193000,
-          "rrp": 49034000
-        },
         {
           "t": "1405/08/21",
           "p": 31945000,
@@ -891,9 +826,14 @@
           "rrp": 47000000
         },
         {
+          "t": "1405/09/20",
+          "p": 39990000,
+          "rrp": 47000000
+        },
+        {
           "t": "اکنون",
-          "p": 36850000,
-          "rrp": 46023000
+          "p": 38214000,
+          "rrp": 44957000
         }
       ],
       "stale": false
@@ -924,13 +864,8 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 67000000,
-      "avgPrice": 65596774,
+      "avgPrice": 65500000,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 66000000,
-          "rrp": 66000000
-        },
         {
           "t": "1405/08/21",
           "p": 66000000,
@@ -1077,6 +1012,11 @@
           "rrp": 64000000
         },
         {
+          "t": "1405/09/20",
+          "p": 63000000,
+          "rrp": 63000000
+        },
+        {
           "t": "اکنون",
           "p": 60000000,
           "rrp": 60000000
@@ -1104,19 +1044,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 729
+        "count": 732
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 73500000,
-      "avgPrice": 59282839,
+      "avgPrice": 59777900,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 54490000,
-          "rrp": 74635000
-        },
         {
           "t": "1405/08/21",
           "p": 54490000,
@@ -1263,6 +1198,11 @@
           "rrp": 69200000
         },
         {
+          "t": "1405/09/20",
+          "p": 69836900,
+          "rrp": 69836900
+        },
+        {
           "t": "اکنون",
           "p": 73500000,
           "rrp": 73500000
@@ -1290,19 +1230,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54397
+        "count": 54439
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 8684000,
-      "avgPrice": 6450463,
+      "avgPrice": 6404730,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 8371000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/21",
           "p": 8371000,
@@ -1447,6 +1382,11 @@
           "t": "1405/09/19",
           "p": 6999000,
           "rrp": 14686000
+        },
+        {
+          "t": "1405/09/20",
+          "p": 6999000,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1471,19 +1411,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1486
+        "count": 1505
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 17770000,
-      "avgPrice": 16481667,
+      "avgPrice": 16567667,
       "history": [
-        {
-          "t": "1405/08/20",
-          "p": 14970000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/08/21",
           "p": 14970000,
@@ -1628,6 +1563,11 @@
           "t": "1405/09/19",
           "p": 17550000,
           "rrp": 39000000
+        },
+        {
+          "t": "1405/09/20",
+          "p": 17550000,
+          "rrp": 39000000
         }
       ],
       "stale": false
@@ -1644,42 +1584,42 @@
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
       "price": 300000,
-      "rrpPrice": 1500000,
-      "discountPercent": 80,
+      "rrpPrice": 1350000,
+      "discountPercent": 78,
       "currency": "IRR",
       "available": true,
-      "seller": "درمانپزشکی",
+      "seller": "نوید پاسارگاد",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1113
+        "count": 1139
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:3536523",
-      "dkp": "3536523",
-      "url": "https://www.digikala.com/product/dkp-3536523/",
-      "title": "قرص ویتامین د 3 Health اید بسته 30 عددی",
+      "id": "digikala:5113170",
+      "dkp": "5113170",
+      "url": "https://www.digikala.com/product/dkp-5113170/",
+      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
       "titleEn": "",
-      "brand": "هلث اید",
+      "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 679500,
-      "rrpPrice": 2574000,
-      "discountPercent": 74,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2823500,
+      "rrpPrice": 8320000,
+      "discountPercent": 66,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19247
+        "count": 5915
       },
       "source": "digikala",
       "error": null
@@ -1693,18 +1633,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1840000,
+      "price": 2000000,
       "rrpPrice": 5720000,
-      "discountPercent": 68,
+      "discountPercent": 65,
       "currency": "IRR",
       "available": true,
-      "seller": "بهفام دارو",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 18613
+        "count": 18674
       },
       "source": "digikala",
       "error": null
@@ -1729,7 +1669,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 7692
+        "count": 7714
       },
       "source": "digikala",
       "error": null
@@ -1754,7 +1694,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 25211
+        "count": 25301
       },
       "source": "digikala",
       "error": null
@@ -1768,43 +1708,43 @@
       "brand": "فولیکا",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2848000,
+      "price": 2700000,
       "rrpPrice": 4500000,
-      "discountPercent": 37,
+      "discountPercent": 40,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 34764
+        "count": 34782
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:20564567",
-      "dkp": "20564567",
-      "url": "https://www.digikala.com/product/dkp-20564567/",
-      "title": "خمیر دندان ضد زردی میسویک مدل 01 حجم 75 میلی لیتر",
+      "id": "digikala:12935579",
+      "dkp": "12935579",
+      "url": "https://www.digikala.com/product/dkp-12935579/",
+      "title": "فوم شست‌وشوی صورت ویتالیر مدل تایم ویت مناسب انواع پوست حجم 150 میلی‌لیتر",
       "titleEn": "",
-      "brand": "میسویک",
+      "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ac106cbd8419f935ed9374c945a0c53d2cee4117_1785337848.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3627000,
-      "rrpPrice": 5580000,
-      "discountPercent": 35,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d7fde74bad65ca5ff8d0f934670b72968b822ddd_1785509768.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2781400,
+      "rrpPrice": 4415000,
+      "discountPercent": 37,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
+      "seller": " کامک",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.3,
-        "count": 7114
+        "rate": 4.5,
+        "count": 4456
       },
       "source": "digikala",
       "error": null
@@ -1829,7 +1769,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.7,
-        "count": 25446
+        "count": 25458
       },
       "source": "digikala",
       "error": null
@@ -1854,7 +1794,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12628
+        "count": 12640
       },
       "source": "digikala",
       "error": null
@@ -1879,7 +1819,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 33912
+        "count": 33921
       },
       "source": "digikala",
       "error": null
@@ -1893,8 +1833,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 413876000,
-      "rrpPrice": 431121000,
+      "price": 411899000,
+      "rrpPrice": 429061000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1904,7 +1844,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2663
+        "count": 2668
       },
       "source": "digikala",
       "error": null
@@ -1929,7 +1869,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3628
+        "count": 3642
       },
       "source": "digikala",
       "error": null
@@ -1943,8 +1883,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 720878000,
-      "rrpPrice": 750915000,
+      "price": 718286000,
+      "rrpPrice": 748215000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1954,7 +1894,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1572
+        "count": 1574
       },
       "source": "digikala",
       "error": null
@@ -1968,18 +1908,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 620644000,
-      "rrpPrice": 646504000,
+      "price": 609758000,
+      "rrpPrice": 635164000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1526
+        "count": 1534
       },
       "source": "digikala",
       "error": null
@@ -2004,7 +1944,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25032
+        "count": 25050
       },
       "source": "digikala",
       "error": null
@@ -2018,18 +1958,18 @@
       "brand": "کیو سی وای",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 34600000,
-      "rrpPrice": 34600000,
+      "price": 34490000,
+      "rrpPrice": 34490000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "آریا همراه اورانوس",
-      "warranty": "گارانتی 18 ماهه آگرین ارتباطات ایرانیان",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15026
+        "count": 15037
       },
       "source": "digikala",
       "error": null
