@@ -1,169 +1,169 @@
 {
-  "updatedAt": "2026-12-15T13:00:19.622Z",
+  "updatedAt": "2026-12-15T16:56:14.593Z",
   "usdRate": {
-    "usdToman": 290431,
-    "usdBestSellToman": 290499,
+    "usdToman": 290820,
+    "usdBestSellToman": 290890,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-15T12:59:51.729Z",
+    "updatedAt": "2026-12-15T16:55:48.732Z",
     "history": [
       {
-        "date": "1405/08/07",
+        "date": "2026-10-29",
         "rateToman": 271060
       },
       {
-        "date": "1405/08/09",
+        "date": "2026-10-31",
         "rateToman": 270510
       },
       {
-        "date": "1405/08/10",
+        "date": "2026-11-01",
         "rateToman": 271500
       },
       {
-        "date": "1405/08/11",
+        "date": "2026-11-02",
         "rateToman": 271500
       },
       {
-        "date": "1405/08/12",
+        "date": "2026-11-03",
         "rateToman": 272500
       },
       {
-        "date": "1405/08/13",
+        "date": "2026-11-04",
         "rateToman": 268900
       },
       {
-        "date": "1405/08/14",
+        "date": "2026-11-05",
         "rateToman": 266900
       },
       {
-        "date": "1405/08/16",
+        "date": "2026-11-07",
         "rateToman": 266110
       },
       {
-        "date": "1405/08/17",
+        "date": "2026-11-08",
         "rateToman": 264900
       },
       {
-        "date": "1405/08/18",
+        "date": "2026-11-09",
         "rateToman": 263900
       },
       {
-        "date": "1405/08/19",
+        "date": "2026-11-10",
         "rateToman": 259900
       },
       {
-        "date": "1405/08/20",
+        "date": "2026-11-11",
         "rateToman": 264070
       },
       {
-        "date": "1405/08/21",
+        "date": "2026-11-12",
         "rateToman": 266900
       },
       {
-        "date": "1405/08/23",
+        "date": "2026-11-14",
         "rateToman": 269900
       },
       {
-        "date": "1405/08/24",
+        "date": "2026-11-15",
         "rateToman": 265805
       },
       {
-        "date": "1405/08/25",
+        "date": "2026-11-16",
         "rateToman": 268705
       },
       {
-        "date": "1405/08/26",
+        "date": "2026-11-17",
         "rateToman": 266710
       },
       {
-        "date": "1405/08/27",
+        "date": "2026-11-18",
         "rateToman": 266330
       },
       {
-        "date": "1405/08/28",
+        "date": "2026-11-19",
         "rateToman": 269970
       },
       {
-        "date": "1405/08/30",
+        "date": "2026-11-21",
         "rateToman": 268960
       },
       {
-        "date": "1405/09/01",
+        "date": "2026-11-22",
         "rateToman": 267375
       },
       {
-        "date": "1405/09/02",
+        "date": "2026-11-23",
         "rateToman": 270970
       },
       {
-        "date": "1405/09/03",
+        "date": "2026-11-24",
         "rateToman": 283890
       },
       {
-        "date": "1405/09/04",
+        "date": "2026-11-25",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/05",
+        "date": "2026-11-26",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/07",
+        "date": "2026-11-28",
         "rateToman": 298700
       },
       {
-        "date": "1405/09/08",
+        "date": "2026-11-29",
         "rateToman": 298970
       },
       {
-        "date": "1405/09/09",
+        "date": "2026-11-30",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/10",
+        "date": "2026-12-01",
         "rateToman": 295021
       },
       {
-        "date": "1405/09/11",
+        "date": "2026-12-02",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/12",
+        "date": "2026-12-03",
         "rateToman": 294050
       },
       {
-        "date": "1405/09/14",
+        "date": "2026-12-05",
         "rateToman": 294000
       },
       {
-        "date": "1405/09/15",
+        "date": "2026-12-06",
         "rateToman": 292500
       },
       {
-        "date": "1405/09/16",
+        "date": "2026-12-07",
         "rateToman": 290920
       },
       {
-        "date": "1405/09/17",
+        "date": "2026-12-08",
         "rateToman": 289500
       },
       {
-        "date": "1405/09/18",
+        "date": "2026-12-09",
         "rateToman": 291100
       },
       {
-        "date": "1405/09/19",
+        "date": "2026-12-10",
         "rateToman": 291000
       },
       {
-        "date": "1405/09/21",
+        "date": "2026-12-12",
         "rateToman": 287750
       },
       {
-        "date": "1405/09/22",
+        "date": "2026-12-13",
         "rateToman": 288500
       },
       {
-        "date": "1405/09/23",
+        "date": "2026-12-14",
         "rateToman": 285200
       }
     ]
@@ -370,7 +370,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7818
+        "count": 7819
       },
       "source": "digikala",
       "error": null,
@@ -511,7 +511,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4148
+        "count": 4150
       },
       "source": "digikala",
       "error": null,
@@ -686,24 +686,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 35690000,
+      "price": 35590000,
       "rrpPrice": 42370000,
       "discountPercent": 16,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": "گارانتی 18 ماهه ایستا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44668
+        "count": 44682
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 39990000,
-      "avgPrice": 34102194,
+      "avgPrice": 34098968,
       "history": [
         {
           "t": "1405/08/24",
@@ -857,7 +857,7 @@
         },
         {
           "t": "اکنون",
-          "p": 35690000,
+          "p": 35590000,
           "rrp": 42370000
         }
       ],
@@ -872,13 +872,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 62590000,
-      "rrpPrice": 62590000,
+      "price": 62000000,
+      "rrpPrice": 62000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سرای ایران",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "seller": "نکسوراشاپ",
+      "warranty": "گارانتی 18 ماهه همراه سرویس طلایی (LetMeRepair)",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -887,9 +887,9 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 62590000,
+      "minPrice": 62000000,
       "maxPrice": 67000000,
-      "avgPrice": 65293226,
+      "avgPrice": 65274194,
       "history": [
         {
           "t": "1405/08/24",
@@ -1043,8 +1043,8 @@
         },
         {
           "t": "اکنون",
-          "p": 62590000,
-          "rrp": 62590000
+          "p": 62000000,
+          "rrp": 62000000
         }
       ],
       "stale": false
@@ -1058,12 +1058,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 73400000,
-      "rrpPrice": 73400000,
+      "price": 71320000,
+      "rrpPrice": 71320000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پارسا سیستم همدان",
+      "seller": "کندیل",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1074,8 +1074,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 73400000,
-      "avgPrice": 61122739,
+      "maxPrice": 71320000,
+      "avgPrice": 61055642,
       "history": [
         {
           "t": "1405/08/24",
@@ -1229,8 +1229,8 @@
         },
         {
           "t": "اکنون",
-          "p": 73400000,
-          "rrp": 73400000
+          "p": 71320000,
+          "rrp": 71320000
         }
       ],
       "stale": false
@@ -1255,7 +1255,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54675
+        "count": 54681
       },
       "source": "digikala",
       "error": null,
@@ -1441,7 +1441,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1610
+        "count": 1611
       },
       "source": "digikala",
       "error": null,
@@ -1635,7 +1635,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1319
+        "count": 1327
       },
       "source": "digikala",
       "error": null
@@ -1660,7 +1660,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19053
+        "count": 19075
       },
       "source": "digikala",
       "error": null
@@ -1685,7 +1685,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19635
+        "count": 19656
       },
       "source": "digikala",
       "error": null
@@ -1710,7 +1710,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 20631
+        "count": 20640
       },
       "source": "digikala",
       "error": null
@@ -1724,7 +1724,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4050000,
+      "price": 4048000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1735,7 +1735,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8844
+        "count": 8852
       },
       "source": "digikala",
       "error": null
@@ -1760,7 +1760,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6027
+        "count": 6035
       },
       "source": "digikala",
       "error": null
@@ -1785,7 +1785,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 25826
+        "count": 25861
       },
       "source": "digikala",
       "error": null
@@ -1810,7 +1810,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5194
+        "count": 5197
       },
       "source": "digikala",
       "error": null
@@ -1824,9 +1824,9 @@
       "brand": "لافارر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1d5eeda0c64e4efa9cd555204e6e00a07496ddfa_1788861809.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 7932000,
+      "price": 7324000,
       "rrpPrice": 10295000,
-      "discountPercent": 23,
+      "discountPercent": 29,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1835,7 +1835,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 14736
+        "count": 14737
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:82098",
+      "dkp": "82098",
+      "url": "https://www.digikala.com/product/dkp-82098/",
+      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
+      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
+      "brand": "فولیکا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3300000,
+      "rrpPrice": 4500000,
+      "discountPercent": 27,
+      "currency": "IRR",
+      "available": true,
+      "seller": "جامبو",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 34928
       },
       "source": "digikala",
       "error": null
@@ -1874,8 +1899,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 714144000,
-      "rrpPrice": 743900000,
+      "price": 717378000,
+      "rrpPrice": 747269000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1885,7 +1910,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1607
+        "count": 1610
       },
       "source": "digikala",
       "error": null
@@ -1899,18 +1924,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 408102000,
-      "rrpPrice": 425106000,
+      "price": 407256000,
+      "rrpPrice": 424225000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه -شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2702
+        "count": 2705
       },
       "source": "digikala",
       "error": null
@@ -1935,32 +1960,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25118
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:82098",
-      "dkp": "82098",
-      "url": "https://www.digikala.com/product/dkp-82098/",
-      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
-      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
-      "brand": "فولیکا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2450000,
-      "rrpPrice": 2500000,
-      "discountPercent": 2,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 34920
+        "count": 25122
       },
       "source": "digikala",
       "error": null
@@ -1985,7 +1985,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12753
+        "count": 12761
       },
       "source": "digikala",
       "error": null
@@ -2010,7 +2010,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3739
+        "count": 3748
       },
       "source": "digikala",
       "error": null
