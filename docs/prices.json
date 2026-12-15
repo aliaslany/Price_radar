@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-15T12:58:21.138Z",
+  "updatedAt": "2026-12-15T13:00:19.622Z",
   "usdRate": {
-    "usdToman": 290405,
+    "usdToman": 290431,
     "usdBestSellToman": 290499,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-15T12:57:54.712Z",
+    "updatedAt": "2026-12-15T12:59:51.729Z",
     "history": [
       {
         "date": "1405/08/07",
@@ -1660,7 +1660,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19052
+        "count": 19053
       },
       "source": "digikala",
       "error": null
@@ -1910,7 +1910,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2701
+        "count": 2702
       },
       "source": "digikala",
       "error": null
