@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T13:59:06.421Z",
+  "updatedAt": "2026-12-17T18:55:56.760Z",
   "usdRate": {
-    "usdToman": 293875,
-    "usdBestSellToman": 294133,
+    "usdToman": 293935,
+    "usdBestSellToman": 293993,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-17T13:58:40.182Z",
+    "updatedAt": "2026-12-17T18:55:21.642Z",
     "history": [
       {
         "date": "1405/08/10",
@@ -516,7 +516,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4154
+        "count": 4159
       },
       "source": "digikala",
       "error": null,
@@ -697,7 +697,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44738
+        "count": 44739
       },
       "source": "digikala",
       "error": null,
@@ -938,12 +938,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 72400000,
-      "rrpPrice": 72400000,
+      "price": 72000000,
+      "rrpPrice": 72000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پارسا سیستم همدان",
+      "seller": "میس اسمایل",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -954,8 +954,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 72400000,
-      "avgPrice": 62099835,
+      "maxPrice": 72000000,
+      "avgPrice": 62086932,
       "history": [
         {
           "t": "1405/08/26",
@@ -1109,8 +1109,8 @@
         },
         {
           "t": "اکنون",
-          "p": 72400000,
-          "rrp": 72400000
+          "p": 72000000,
+          "rrp": 72000000
         }
       ],
       "stale": false
@@ -1135,7 +1135,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54773
+        "count": 54793
       },
       "source": "digikala",
       "error": null,
@@ -1321,7 +1321,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1639
+        "count": 1642
       },
       "source": "digikala",
       "error": null,
@@ -1515,32 +1515,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1390
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:5113170",
-      "dkp": "5113170",
-      "url": "https://www.digikala.com/product/dkp-5113170/",
-      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2183800,
-      "rrpPrice": 8320000,
-      "discountPercent": 74,
-      "currency": "IRR",
-      "available": true,
-      "seller": "مکس  مکمل",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 6088
+        "count": 1403
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19771
+        "count": 19794
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19225
+        "count": 19245
       },
       "source": "digikala",
       "error": null
@@ -1604,7 +1579,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4036000,
+      "price": 4025000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1615,7 +1590,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8942
+        "count": 8954
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:5113170",
+      "dkp": "5113170",
+      "url": "https://www.digikala.com/product/dkp-5113170/",
+      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
+      "titleEn": "",
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3231900,
+      "rrpPrice": 8320000,
+      "discountPercent": 61,
+      "currency": "IRR",
+      "available": true,
+      "seller": "بهدارو رسان",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 6095
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20770
+        "count": 20785
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26063
+        "count": 26090
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1690,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 29159
+        "count": 29162
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1715,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5216
+        "count": 5218
       },
       "source": "digikala",
       "error": null
@@ -1729,8 +1729,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 726998000,
-      "rrpPrice": 757290000,
+      "price": 726984000,
+      "rrpPrice": 757275000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1740,7 +1740,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1624
+        "count": 1625
       },
       "source": "digikala",
       "error": null
@@ -1765,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3790
+        "count": 3799
       },
       "source": "digikala",
       "error": null
@@ -1790,7 +1790,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2721
+        "count": 2723
       },
       "source": "digikala",
       "error": null
@@ -1815,7 +1815,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1566
+        "count": 1567
       },
       "source": "digikala",
       "error": null
@@ -1840,7 +1840,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25154
+        "count": 25160
       },
       "source": "digikala",
       "error": null
@@ -1865,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12804
+        "count": 12817
       },
       "source": "digikala",
       "error": null
@@ -1890,7 +1890,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 1671
+        "count": 1672
       },
       "source": "digikala",
       "error": null
