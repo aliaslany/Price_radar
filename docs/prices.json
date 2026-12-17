@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-17T18:55:56.760Z",
+  "updatedAt": "2026-12-17T22:40:27.886Z",
   "usdRate": {
-    "usdToman": 293935,
-    "usdBestSellToman": 293993,
+    "usdToman": 293784,
+    "usdBestSellToman": 293806,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-17T18:55:21.642Z",
+    "updatedAt": "2026-12-17T22:40:00.562Z",
     "history": [
-      {
-        "date": "1405/08/10",
-        "rateToman": 271500
-      },
       {
         "date": "1405/08/11",
         "rateToman": 271500
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/25",
         "rateToman": 287500
+      },
+      {
+        "date": "1405/09/26",
+        "rateToman": 286500
       }
     ]
   },
@@ -697,7 +697,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44739
+        "count": 44742
       },
       "source": "digikala",
       "error": null,
@@ -1135,7 +1135,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54793
+        "count": 54799
       },
       "source": "digikala",
       "error": null,
@@ -1515,7 +1515,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1403
+        "count": 1407
       },
       "source": "digikala",
       "error": null
@@ -1540,7 +1540,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19794
+        "count": 19796
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2613600,
+      "rrpPrice": 7920000,
+      "discountPercent": 67,
+      "currency": "IRR",
+      "available": true,
+      "seller": "افرادارو",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 20791
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19245
+        "count": 19252
       },
       "source": "digikala",
       "error": null
@@ -1579,7 +1604,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4025000,
+      "price": 4056000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1590,7 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8954
+        "count": 8959
       },
       "source": "digikala",
       "error": null
@@ -1615,32 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6095
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3050000,
-      "rrpPrice": 7920000,
-      "discountPercent": 61,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 20785
+        "count": 6100
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26090
+        "count": 26099
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1690,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 29162
+        "count": 29164
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1715,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5218
+        "count": 5219
       },
       "source": "digikala",
       "error": null
@@ -1729,18 +1729,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 726984000,
-      "rrpPrice": 757275000,
+      "price": 725961000,
+      "rrpPrice": 756209000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1625
+        "count": 1626
       },
       "source": "digikala",
       "error": null
@@ -1765,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3799
+        "count": 3805
       },
       "source": "digikala",
       "error": null
@@ -1779,18 +1779,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 413131000,
-      "rrpPrice": 430345000,
+      "price": 404020000,
+      "rrpPrice": 420854000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2723
+        "count": 2724
       },
       "source": "digikala",
       "error": null
@@ -1804,8 +1804,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 615356000,
-      "rrpPrice": 640996000,
+      "price": 611945000,
+      "rrpPrice": 637443000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1816,6 +1816,31 @@
       "rating": {
         "rate": 4.4,
         "count": 1567
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 465642000,
+      "rrpPrice": 485044000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1673
       },
       "source": "digikala",
       "error": null
@@ -1840,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25160
+        "count": 25163
       },
       "source": "digikala",
       "error": null
@@ -1866,31 +1891,6 @@
       "rating": {
         "rate": 4.4,
         "count": 12817
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 474999000,
-      "rrpPrice": 474999000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 1672
       },
       "source": "digikala",
       "error": null
