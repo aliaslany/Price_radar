@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T00:44:58.916Z",
+  "updatedAt": "2026-12-17T06:53:49.503Z",
   "usdRate": {
-    "usdToman": 296379,
-    "usdBestSellToman": 296414,
+    "usdToman": 296744,
+    "usdBestSellToman": 296767,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-17T00:44:34.189Z",
+    "updatedAt": "2026-12-17T06:53:12.196Z",
     "history": [
       {
         "date": "1405/08/10",
@@ -697,28 +697,23 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44724
+        "count": 44727
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 29990000,
+      "minPrice": 28990000,
       "maxPrice": 41800000,
-      "avgPrice": 34477000,
+      "avgPrice": 32667210,
       "history": [
         {
-          "t": "1405/08/25",
-          "p": 30192000,
-          "rrp": 49033000
-        },
-        {
           "t": "1405/08/26",
-          "p": 30192000,
-          "rrp": 49033000
+          "p": 30000000,
+          "rrp": 30000000
         },
         {
           "t": "1405/08/27",
-          "p": 32000000,
-          "rrp": 32000000
+          "p": 30000000,
+          "rrp": 30000000
         },
         {
           "t": "1405/08/28",
@@ -727,38 +722,38 @@
         },
         {
           "t": "1405/08/29",
-          "p": 31979000,
-          "rrp": 49033000
+          "p": 29090000,
+          "rrp": 29090000
         },
         {
           "t": "1405/08/30",
-          "p": 29990000,
-          "rrp": 36000000
+          "p": 28990000,
+          "rrp": 28990000
         },
         {
           "t": "1405/09/01",
-          "p": 29990000,
+          "p": 28990000,
           "rrp": 36000000
         },
         {
           "t": "1405/09/02",
-          "p": 29990000,
+          "p": 28990000,
           "rrp": 36000000
         },
         {
           "t": "1405/09/03",
-          "p": 29990000,
+          "p": 28990000,
           "rrp": 36000000
         },
         {
           "t": "1405/09/04",
-          "p": 30990000,
-          "rrp": 36000000
+          "p": 29980000,
+          "rrp": 29980000
         },
         {
           "t": "1405/09/05",
-          "p": 30990000,
-          "rrp": 36000000
+          "p": 29980000,
+          "rrp": 29980000
         },
         {
           "t": "1405/09/06",
@@ -767,93 +762,98 @@
         },
         {
           "t": "1405/09/07",
-          "p": 31793000,
-          "rrp": 38658000
+          "p": 31700000,
+          "rrp": 32900000
         },
         {
           "t": "1405/09/08",
-          "p": 32000000,
-          "rrp": 32000000
+          "p": 33950000,
+          "rrp": 33950000
         },
         {
           "t": "1405/09/09",
-          "p": 34990000,
-          "rrp": 42680000
+          "p": 33990000,
+          "rrp": 33990000
         },
         {
           "t": "1405/09/10",
-          "p": 34590000,
-          "rrp": 38440000
+          "p": 31000000,
+          "rrp": 31000000
         },
         {
           "t": "1405/09/11",
-          "p": 34590000,
-          "rrp": 38440000
+          "p": 33490000,
+          "rrp": 37220000
         },
         {
           "t": "1405/09/12",
-          "p": 38784000,
-          "rrp": 38784000
+          "p": 36700000,
+          "rrp": 36700000
         },
         {
           "t": "1405/09/13",
-          "p": 39000000,
-          "rrp": 39000000
+          "p": 38200000,
+          "rrp": 38200000
         },
         {
           "t": "1405/09/14",
-          "p": 39000000,
-          "rrp": 39000000
+          "p": 34000000,
+          "rrp": 34000000
         },
         {
           "t": "1405/09/15",
-          "p": 36990000,
-          "rrp": 38784000
+          "p": 34000000,
+          "rrp": 34000000
         },
         {
           "t": "1405/09/16",
-          "p": 36990000,
-          "rrp": 38784000
+          "p": 34500000,
+          "rrp": 34500000
         },
         {
           "t": "1405/09/17",
-          "p": 36990000,
-          "rrp": 38784000
+          "p": 31700000,
+          "rrp": 32900000
         },
         {
           "t": "1405/09/18",
-          "p": 36990000,
-          "rrp": 38784000
+          "p": 33390000,
+          "rrp": 33390000
         },
         {
           "t": "1405/09/19",
-          "p": 39990000,
-          "rrp": 47000000
+          "p": 34790000,
+          "rrp": 34790000
         },
         {
           "t": "1405/09/20",
-          "p": 39990000,
-          "rrp": 47000000
+          "p": 34790000,
+          "rrp": 34790000
         },
         {
           "t": "1405/09/21",
-          "p": 36882000,
-          "rrp": 43390000
+          "p": 34999000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/22",
-          "p": 36723000,
-          "rrp": 43204000
+          "p": 33999000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/23",
-          "p": 35701000,
-          "rrp": 42001000
+          "p": 29980000,
+          "rrp": 29980000
         },
         {
           "t": "1405/09/24",
-          "p": 35701000,
-          "rrp": 42001000
+          "p": 35690000,
+          "rrp": 35690000
+        },
+        {
+          "t": "1405/09/25",
+          "p": 32015500,
+          "rrp": 32015500
         },
         {
           "t": "اکنون",
@@ -1135,19 +1135,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54751
+        "count": 54755
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 8684000,
-      "avgPrice": 6276390,
+      "avgPrice": 6303535,
       "history": [
-        {
-          "t": "1405/08/25",
-          "p": 8224100,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/26",
           "p": 8617000,
@@ -1292,6 +1287,16 @@
           "t": "1405/09/24",
           "p": 7999000,
           "rrp": 14686000
+        },
+        {
+          "t": "1405/09/25",
+          "p": 7343000,
+          "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 7999000,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1316,7 +1321,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1625
+        "count": 1628
       },
       "source": "digikala",
       "error": null,
@@ -1491,6 +1496,31 @@
   ],
   "trending": [
     {
+      "id": "digikala:21942857",
+      "dkp": "21942857",
+      "url": "https://www.digikala.com/product/dkp-21942857/",
+      "title": "عطر جیبی زنانه و مردانه مدل کپسولی با رایحه خنک و طبیعت حجم 0.3 میلی‌لیتر مجموعه 3 عددی",
+      "titleEn": "",
+      "brand": "متفرقه",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 283500,
+      "rrpPrice": 1350000,
+      "discountPercent": 79,
+      "currency": "IRR",
+      "available": true,
+      "seller": "نوید پاسارگاد",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 3.1,
+        "count": 1372
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:7158804",
       "dkp": "7158804",
       "url": "https://www.digikala.com/product/dkp-7158804/",
@@ -1499,7 +1529,7 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1470000,
+      "price": 1495000,
       "rrpPrice": 5720000,
       "discountPercent": 74,
       "currency": "IRR",
@@ -1510,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19180
+        "count": 19196
       },
       "source": "digikala",
       "error": null
@@ -1535,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6077
+        "count": 6078
       },
       "source": "digikala",
       "error": null
@@ -1560,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19745
+        "count": 19753
       },
       "source": "digikala",
       "error": null
@@ -1574,43 +1604,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2900000,
+      "price": 3050000,
       "rrpPrice": 7920000,
-      "discountPercent": 63,
+      "discountPercent": 61,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20731
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4073000,
-      "rrpPrice": 10580000,
-      "discountPercent": 62,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 8912
+        "count": 20744
       },
       "source": "digikala",
       "error": null
@@ -1635,32 +1640,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26000
+        "count": 26016
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:708587",
-      "dkp": "708587",
-      "url": "https://www.digikala.com/product/dkp-708587/",
-      "title": "کرم مرطوب‌کننده و آبرسان دست و صورت لافارر مدل 03 مناسب پوست‌های خشک حجم 75 میلی‌لیتر",
+      "id": "digikala:715152",
+      "dkp": "715152",
+      "url": "https://www.digikala.com/product/dkp-715152/",
+      "title": "کرم ضدآفتاب و ضدلک بی‌رنگ لافارر مدل SPF50، مناسب پوست‌های چرب، حجم 40 میلی‌لیتر",
       "titleEn": "",
       "brand": "لافارر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/1d5eeda0c64e4efa9cd555204e6e00a07496ddfa_1788861809.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5147500,
-      "rrpPrice": 10295000,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b813c6c0f16731e400ee1362ce103accf246bfce_1669110838.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 12565000,
+      "rrpPrice": 25130000,
       "discountPercent": 50,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 14748
+        "count": 29155
       },
       "source": "digikala",
       "error": null
@@ -1691,31 +1696,6 @@
       "error": null
     },
     {
-      "id": "digikala:82098",
-      "dkp": "82098",
-      "url": "https://www.digikala.com/product/dkp-82098/",
-      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
-      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
-      "brand": "فولیکا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2625000,
-      "rrpPrice": 3500000,
-      "discountPercent": 25,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.3,
-        "count": 34963
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:16200986",
       "dkp": "16200986",
       "url": "https://www.digikala.com/product/dkp-16200986/",
@@ -1735,7 +1715,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12784
+        "count": 12790
       },
       "source": "digikala",
       "error": null
@@ -1749,8 +1729,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 716967000,
-      "rrpPrice": 746840000,
+      "price": 717682000,
+      "rrpPrice": 747585000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1760,7 +1740,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1623
+        "count": 1624
       },
       "source": "digikala",
       "error": null
@@ -1785,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3777
+        "count": 3780
       },
       "source": "digikala",
       "error": null
@@ -1799,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 405842000,
-      "rrpPrice": 422752000,
+      "price": 405657000,
+      "rrpPrice": 422560000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1824,8 +1804,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 608093000,
-      "rrpPrice": 633430000,
+      "price": 609019000,
+      "rrpPrice": 634395000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1885,7 +1865,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25147
+        "count": 25149
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "titleEn": "",
+      "brand": "کلامین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 8480000,
+      "rrpPrice": 8480000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 8918
       },
       "source": "digikala",
       "error": null
