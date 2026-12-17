@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T06:53:49.503Z",
+  "updatedAt": "2026-12-17T13:59:06.421Z",
   "usdRate": {
-    "usdToman": 296744,
-    "usdBestSellToman": 296767,
+    "usdToman": 293875,
+    "usdBestSellToman": 294133,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-17T06:53:12.196Z",
+    "updatedAt": "2026-12-17T13:58:40.182Z",
     "history": [
       {
         "date": "1405/08/10",
@@ -516,7 +516,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4153
+        "count": 4154
       },
       "source": "digikala",
       "error": null,
@@ -686,24 +686,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 41800000,
-      "rrpPrice": 41800000,
+      "price": 41900000,
+      "rrpPrice": 41900000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اورجینالت",
-      "warranty": "گارانتی 18 ماهه پدیده نو",
+      "seller": "آریا همراه اورانوس",
+      "warranty": "گارانتی 18 ماهه آگرین ارتباطات ایرانیان",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44727
+        "count": 44738
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28990000,
-      "maxPrice": 41800000,
-      "avgPrice": 32667210,
+      "maxPrice": 41900000,
+      "avgPrice": 32670435,
       "history": [
         {
           "t": "1405/08/26",
@@ -857,8 +857,8 @@
         },
         {
           "t": "اکنون",
-          "p": 41800000,
-          "rrp": 41800000
+          "p": 41900000,
+          "rrp": 41900000
         }
       ],
       "stale": false
@@ -949,7 +949,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 747
+        "count": 748
       },
       "source": "digikala",
       "error": null,
@@ -1135,7 +1135,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54755
+        "count": 54773
       },
       "source": "digikala",
       "error": null,
@@ -1321,7 +1321,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1628
+        "count": 1639
       },
       "source": "digikala",
       "error": null,
@@ -1515,32 +1515,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1372
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1495000,
-      "rrpPrice": 5720000,
-      "discountPercent": 74,
-      "currency": "IRR",
-      "available": true,
-      "seller": " دارو کاپ",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 19196
+        "count": 1390
       },
       "source": "digikala",
       "error": null
@@ -1554,7 +1529,7 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2193800,
+      "price": 2183800,
       "rrpPrice": 8320000,
       "discountPercent": 74,
       "currency": "IRR",
@@ -1565,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6078
+        "count": 6088
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1565,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19753
+        "count": 19771
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2000000,
+      "rrpPrice": 5720000,
+      "discountPercent": 65,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آریاکده طهران",
+      "warranty": "تاریخ انقضا بین سه تا شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 19225
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "titleEn": "",
+      "brand": "کلامین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4036000,
+      "rrpPrice": 10580000,
+      "discountPercent": 62,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 8942
       },
       "source": "digikala",
       "error": null
@@ -1615,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20744
+        "count": 20770
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26016
+        "count": 26063
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1690,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 29155
+        "count": 29159
       },
       "source": "digikala",
       "error": null
@@ -1690,32 +1715,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5211
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51956000,
-      "rrpPrice": 61124000,
-      "discountPercent": 15,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 12790
+        "count": 5216
       },
       "source": "digikala",
       "error": null
@@ -1729,13 +1729,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 717682000,
-      "rrpPrice": 747585000,
+      "price": 726998000,
+      "rrpPrice": 757290000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1765,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3780
+        "count": 3790
       },
       "source": "digikala",
       "error": null
@@ -1779,18 +1779,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 405657000,
-      "rrpPrice": 422560000,
+      "price": 413131000,
+      "rrpPrice": 430345000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2715
+        "count": 2721
       },
       "source": "digikala",
       "error": null
@@ -1804,33 +1804,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 609019000,
-      "rrpPrice": 634395000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1565
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 469850000,
-      "rrpPrice": 489428000,
+      "price": 615356000,
+      "rrpPrice": 640996000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1839,8 +1814,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.3,
-        "count": 1667
+        "rate": 4.4,
+        "count": 1566
       },
       "source": "digikala",
       "error": null
@@ -1865,32 +1840,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25149
+        "count": 25154
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
       "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8480000,
-      "rrpPrice": 8480000,
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 51900000,
+      "rrpPrice": 51900000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه آگرین همراه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8918
+        "count": 12804
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 474999000,
+      "rrpPrice": 474999000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1671
       },
       "source": "digikala",
       "error": null
