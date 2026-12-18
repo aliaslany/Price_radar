@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T14:41:52.069Z",
+  "updatedAt": "2026-12-18T19:29:49.477Z",
   "usdRate": {
-    "usdToman": 294137,
-    "usdBestSellToman": 294159,
+    "usdToman": 291476,
+    "usdBestSellToman": 291600,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-18T14:41:29.512Z",
+    "updatedAt": "2026-12-18T19:29:22.349Z",
     "history": [
       {
         "date": "1405/08/11",
@@ -521,7 +521,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4159
+        "count": 4160
       },
       "source": "digikala",
       "error": null,
@@ -702,7 +702,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44761
+        "count": 44770
       },
       "source": "digikala",
       "error": null,
@@ -953,13 +953,13 @@
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "هرمس شبکه",
+      "seller": "بارمان آی تی",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 749
+        "count": 751
       },
       "source": "digikala",
       "error": null,
@@ -1145,7 +1145,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54832
+        "count": 54843
       },
       "source": "digikala",
       "error": null,
@@ -1326,7 +1326,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1649
+        "count": 1653
       },
       "source": "digikala",
       "error": null,
@@ -1520,7 +1520,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1425
+        "count": 1435
       },
       "source": "digikala",
       "error": null
@@ -1545,32 +1545,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19826
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2613600,
-      "rrpPrice": 7920000,
-      "discountPercent": 67,
-      "currency": "IRR",
-      "available": true,
-      "seller": "افرادارو",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.5,
-        "count": 20821
+        "count": 19840
       },
       "source": "digikala",
       "error": null
@@ -1584,18 +1559,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1955000,
+      "price": 1950000,
       "rrpPrice": 5720000,
       "discountPercent": 66,
       "currency": "IRR",
       "available": true,
-      "seller": " دارو کاپ",
+      "seller": "بهفام دارو",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19292
+        "count": 19307
       },
       "source": "digikala",
       "error": null
@@ -1620,7 +1595,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8976
+        "count": 8988
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3050000,
+      "rrpPrice": 7920000,
+      "discountPercent": 61,
+      "currency": "IRR",
+      "available": true,
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 20831
       },
       "source": "digikala",
       "error": null
@@ -1645,7 +1645,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6111
+        "count": 6116
       },
       "source": "digikala",
       "error": null
@@ -1670,7 +1670,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26148
+        "count": 26171
       },
       "source": "digikala",
       "error": null
@@ -1695,7 +1695,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5225
+        "count": 5227
       },
       "source": "digikala",
       "error": null
@@ -1720,7 +1720,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3815
+        "count": 3824
       },
       "source": "digikala",
       "error": null
@@ -1734,8 +1734,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 402826000,
-      "rrpPrice": 419611000,
+      "price": 410304000,
+      "rrpPrice": 427400000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1745,7 +1745,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2731
+        "count": 2733
       },
       "source": "digikala",
       "error": null
@@ -1759,18 +1759,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 608555000,
-      "rrpPrice": 633911000,
+      "price": 610206000,
+      "rrpPrice": 635631000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1573
+        "count": 1576
       },
       "source": "digikala",
       "error": null
@@ -1784,8 +1784,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 464696000,
-      "rrpPrice": 484059000,
+      "price": 465611000,
+      "rrpPrice": 485011000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1795,7 +1795,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 1676
+        "count": 1678
       },
       "source": "digikala",
       "error": null
@@ -1820,7 +1820,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25171
+        "count": 25174
       },
       "source": "digikala",
       "error": null
@@ -1834,8 +1834,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 737000000,
-      "rrpPrice": 737000000,
+      "price": 744990000,
+      "rrpPrice": 744990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1845,7 +1845,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1629
+        "count": 1631
       },
       "source": "digikala",
       "error": null
@@ -1870,7 +1870,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12828
+        "count": 12835
       },
       "source": "digikala",
       "error": null
@@ -1884,18 +1884,18 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3456500,
-      "rrpPrice": 3456500,
+      "price": 3469900,
+      "rrpPrice": 3469900,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "لیانو شاپ",
+      "seller": "دنیز استار",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11181
+        "count": 11186
       },
       "source": "digikala",
       "error": null
