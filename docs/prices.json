@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T22:40:27.886Z",
+  "updatedAt": "2026-12-18T01:57:04.348Z",
   "usdRate": {
-    "usdToman": 293784,
-    "usdBestSellToman": 293806,
+    "usdToman": 293792,
+    "usdBestSellToman": 293807,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-17T22:40:00.562Z",
+    "updatedAt": "2026-12-18T01:56:40.048Z",
     "history": [
       {
         "date": "1405/08/11",
@@ -697,7 +697,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44742
+        "count": 44744
       },
       "source": "digikala",
       "error": null,
@@ -1135,7 +1135,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54799
+        "count": 54801
       },
       "source": "digikala",
       "error": null,
@@ -1327,13 +1327,8 @@
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 17770000,
-      "avgPrice": 16630000,
+      "avgPrice": 16685333,
       "history": [
-        {
-          "t": "1405/08/26",
-          "p": 14970000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/08/27",
           "p": 15970000,
@@ -1480,7 +1475,7 @@
           "rrp": 45000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/26",
           "p": 15300000,
           "rrp": 45000000
         }
@@ -1540,7 +1535,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19796
+        "count": 19798
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1560,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 20791
+        "count": 20792
       },
       "source": "digikala",
       "error": null
@@ -1579,18 +1574,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2000000,
+      "price": 1955000,
       "rrpPrice": 5720000,
-      "discountPercent": 65,
+      "discountPercent": 66,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
-      "warranty": "تاریخ انقضا بین سه تا شش ماه",
+      "seller": " دارو کاپ",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19252
+        "count": 19256
       },
       "source": "digikala",
       "error": null
@@ -1604,7 +1599,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4056000,
+      "price": 4055000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1615,7 +1610,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8959
+        "count": 8961
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1660,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26099
+        "count": 26104
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1685,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 29164
+        "count": 29165
       },
       "source": "digikala",
       "error": null
@@ -1715,32 +1710,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 5219
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 725961000,
-      "rrpPrice": 756209000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1626
+        "count": 5220
       },
       "source": "digikala",
       "error": null
@@ -1779,8 +1749,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 404020000,
-      "rrpPrice": 420854000,
+      "price": 401811000,
+      "rrpPrice": 418553000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1815,7 +1785,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1567
+        "count": 1569
       },
       "source": "digikala",
       "error": null
@@ -1829,8 +1799,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 465642000,
-      "rrpPrice": 485044000,
+      "price": 465680000,
+      "rrpPrice": 485084000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1865,7 +1835,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25163
+        "count": 25165
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 737000000,
+      "rrpPrice": 737000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1626
       },
       "source": "digikala",
       "error": null
