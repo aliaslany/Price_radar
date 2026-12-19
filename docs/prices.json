@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-19T18:41:56.243Z",
+  "updatedAt": "2026-12-19T21:54:05.315Z",
   "usdRate": {
-    "usdToman": 291451,
-    "usdBestSellToman": 291242,
+    "usdToman": 291137,
+    "usdBestSellToman": 291159,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-19T18:41:30.116Z",
+    "updatedAt": "2026-12-19T21:53:38.570Z",
     "history": [
-      {
-        "date": "1405/08/11",
-        "rateToman": 271500
-      },
       {
         "date": "1405/08/12",
         "rateToman": 272500
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/26",
         "rateToman": 286500
+      },
+      {
+        "date": "1405/09/28",
+        "rateToman": 287500
       }
     ]
   },
@@ -515,15 +515,15 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 30990000,
-      "rrpPrice": 36000000,
-      "discountPercent": 14,
+      "price": 36506000,
+      "rrpPrice": 36506000,
+      "discountPercent": 0,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 3.8,
         "count": 4167
@@ -531,14 +531,9 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 31990000,
-      "avgPrice": 31152387,
+      "maxPrice": 36506000,
+      "avgPrice": 31336452,
       "history": [
-        {
-          "t": "1405/08/28",
-          "p": 30800000,
-          "rrp": 30800000
-        },
         {
           "t": "1405/08/29",
           "p": 30800000,
@@ -677,7 +672,7 @@
         {
           "t": "1405/09/26",
           "p": 31690000,
-          "rrp": 31690000
+          "rrp": 37290000
         },
         {
           "t": "1405/09/27",
@@ -685,9 +680,14 @@
           "rrp": 37290000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/28",
           "p": 30990000,
           "rrp": 36000000
+        },
+        {
+          "t": "اکنون",
+          "p": 36506000,
+          "rrp": 36506000
         }
       ],
       "stale": false
@@ -701,24 +701,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 37990000,
-      "rrpPrice": 44700000,
+      "price": 35615000,
+      "rrpPrice": 41900000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44802
+        "count": 44807
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28990000,
       "maxPrice": 38200000,
-      "avgPrice": 32738855,
+      "avgPrice": 32662242,
       "history": [
         {
           "t": "1405/08/28",
@@ -872,8 +872,8 @@
         },
         {
           "t": "اکنون",
-          "p": 37990000,
-          "rrp": 44700000
+          "p": 35615000,
+          "rrp": 41900000
         }
       ],
       "stale": false
@@ -980,13 +980,8 @@
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 71980000,
-      "avgPrice": 62714094,
+      "avgPrice": 63103835,
       "history": [
-        {
-          "t": "1405/08/28",
-          "p": 58408000,
-          "rrp": 58408000
-        },
         {
           "t": "1405/08/29",
           "p": 60040000,
@@ -1133,6 +1128,11 @@
           "rrp": 70000000
         },
         {
+          "t": "1405/09/28",
+          "p": 70490000,
+          "rrp": 70490000
+        },
+        {
           "t": "اکنون",
           "p": 71980000,
           "rrp": 71980000
@@ -1160,7 +1160,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54879
+        "count": 54884
       },
       "source": "digikala",
       "error": null,
@@ -1346,7 +1346,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1672
+        "count": 1674
       },
       "source": "digikala",
       "error": null,
@@ -1540,32 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1462
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:5113170",
-      "dkp": "5113170",
-      "url": "https://www.digikala.com/product/dkp-5113170/",
-      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2144900,
-      "rrpPrice": 8320000,
-      "discountPercent": 74,
-      "currency": "IRR",
-      "available": true,
-      "seller": "مکس  مکمل",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 6144
+        "count": 1466
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19890
+        "count": 19894
       },
       "source": "digikala",
       "error": null
@@ -1615,7 +1590,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19369
+        "count": 19376
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:5113170",
+      "dkp": "5113170",
+      "url": "https://www.digikala.com/product/dkp-5113170/",
+      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
+      "titleEn": "",
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2761000,
+      "rrpPrice": 8320000,
+      "discountPercent": 67,
+      "currency": "IRR",
+      "available": true,
+      "seller": "بهدارو رسان",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 6147
       },
       "source": "digikala",
       "error": null
@@ -1629,9 +1629,9 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4044000,
+      "price": 4081000,
       "rrpPrice": 10580000,
-      "discountPercent": 62,
+      "discountPercent": 61,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1640,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 9031
+        "count": 9035
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26251
+        "count": 26261
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1690,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 5234
+        "count": 5235
       },
       "source": "digikala",
       "error": null
@@ -1704,68 +1704,18 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3013200,
-      "rrpPrice": 4860000,
-      "discountPercent": 38,
+      "price": 3272000,
+      "rrpPrice": 4168000,
+      "discountPercent": 21,
       "currency": "IRR",
       "available": true,
-      "seller": " کامک",
+      "seller": "دیجی‌کالا",
       "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 10087
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 49900000,
-      "rrpPrice": 58710000,
-      "discountPercent": 15,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.4,
-        "count": 12852
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 737000000,
-      "rrpPrice": 799600000,
-      "discountPercent": 8,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه -شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.4,
-        "count": 1639
+        "count": 10092
       },
       "source": "digikala",
       "error": null
@@ -1779,18 +1729,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 409819000,
-      "rrpPrice": 426895000,
+      "price": 401100000,
+      "rrpPrice": 417812000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
         "count": 2739
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 730993000,
+      "rrpPrice": 761451000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1640
       },
       "source": "digikala",
       "error": null
@@ -1804,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 607604000,
-      "rrpPrice": 632921000,
+      "price": 607467000,
+      "rrpPrice": 632779000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1840,7 +1815,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25191
+        "count": 25192
       },
       "source": "digikala",
       "error": null
@@ -1854,18 +1829,18 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59882000,
+      "price": 59819000,
       "rrpPrice": 61105000,
       "discountPercent": 2,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "فروش ویژه",
+      "seller": "تجهیزات روشنایی دنیای نور",
+      "warranty": "گارانتی 25 ماهه پارس خزر + 120 ماه ضمانت تامین قطعات",
+      "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2985
+        "count": 2986
       },
       "source": "digikala",
       "error": null
@@ -1896,6 +1871,31 @@
       "error": null
     },
     {
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+      "titleEn": "",
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 51900000,
+      "rrpPrice": 51900000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه آگرین همراه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 12858
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:487232",
       "dkp": "487232",
       "url": "https://www.digikala.com/product/dkp-487232/",
@@ -1915,7 +1915,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3851
+        "count": 3853
       },
       "source": "digikala",
       "error": null
