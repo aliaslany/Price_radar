@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T14:28:01.756Z",
+  "updatedAt": "2026-12-19T18:41:56.243Z",
   "usdRate": {
-    "usdToman": 291076,
-    "usdBestSellToman": 291010,
+    "usdToman": 291451,
+    "usdBestSellToman": 291242,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-19T14:27:33.127Z",
+    "updatedAt": "2026-12-19T18:41:30.116Z",
     "history": [
       {
         "date": "1405/08/11",
@@ -526,7 +526,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4163
+        "count": 4167
       },
       "source": "digikala",
       "error": null,
@@ -712,7 +712,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44792
+        "count": 44802
       },
       "source": "digikala",
       "error": null,
@@ -974,7 +974,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 752
+        "count": 753
       },
       "source": "digikala",
       "error": null,
@@ -1160,7 +1160,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54873
+        "count": 54879
       },
       "source": "digikala",
       "error": null,
@@ -1346,7 +1346,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1667
+        "count": 1672
       },
       "source": "digikala",
       "error": null,
@@ -1540,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1454
+        "count": 1462
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6139
+        "count": 6144
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19875
+        "count": 19890
       },
       "source": "digikala",
       "error": null
@@ -1604,18 +1604,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2000000,
+      "price": 1820000,
       "rrpPrice": 5720000,
-      "discountPercent": 65,
+      "discountPercent": 68,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
-      "warranty": "تاریخ انقضا بین سه تا شش ماه",
+      "seller": "بهفام دارو",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19356
+        "count": 19369
       },
       "source": "digikala",
       "error": null
@@ -1629,7 +1629,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4045000,
+      "price": 4044000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1640,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 9023
+        "count": 9031
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26230
+        "count": 26251
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1690,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 5232
+        "count": 5234
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1715,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10082
+        "count": 10087
       },
       "source": "digikala",
       "error": null
@@ -1735,12 +1735,12 @@
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12846
+        "count": 12852
       },
       "source": "digikala",
       "error": null
@@ -1765,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 1635
+        "count": 1639
       },
       "source": "digikala",
       "error": null
@@ -1779,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 410304000,
-      "rrpPrice": 427400000,
+      "price": 409819000,
+      "rrpPrice": 426895000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1790,7 +1790,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2738
+        "count": 2739
       },
       "source": "digikala",
       "error": null
@@ -1804,13 +1804,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 610206000,
-      "rrpPrice": 635631000,
+      "price": 607604000,
+      "rrpPrice": 632921000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1840,7 +1840,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25187
+        "count": 25191
       },
       "source": "digikala",
       "error": null
@@ -1854,7 +1854,7 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59792000,
+      "price": 59882000,
       "rrpPrice": 61105000,
       "discountPercent": 2,
       "currency": "IRR",
@@ -1865,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2980
+        "count": 2985
       },
       "source": "digikala",
       "error": null
@@ -1915,7 +1915,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3842
+        "count": 3851
       },
       "source": "digikala",
       "error": null
