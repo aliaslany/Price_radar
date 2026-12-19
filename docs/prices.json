@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T23:00:51.532Z",
+  "updatedAt": "2026-12-19T02:27:35.166Z",
   "usdRate": {
-    "usdToman": 291472,
-    "usdBestSellToman": 291478,
+    "usdToman": 291698,
+    "usdBestSellToman": 291996,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-18T23:00:21.863Z",
+    "updatedAt": "2026-12-19T02:27:09.771Z",
     "history": [
       {
         "date": "1405/08/11",
@@ -526,7 +526,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4160
+        "count": 4161
       },
       "source": "digikala",
       "error": null,
@@ -701,13 +701,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 37000000,
-      "rrpPrice": 37000000,
+      "price": 38900000,
+      "rrpPrice": 38900000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "جانبی سیزده",
-      "warranty": "گارانتی 18 ماهه شارسل",
+      "seller": "انتخابی مطمئن",
+      "warranty": "گارانتی 18 ماهه توسعه خدمات طلایی ایستا",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -717,8 +717,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 28990000,
-      "maxPrice": 38200000,
-      "avgPrice": 32609645,
+      "maxPrice": 38900000,
+      "avgPrice": 32670935,
       "history": [
         {
           "t": "1405/08/27",
@@ -872,8 +872,8 @@
         },
         {
           "t": "اکنون",
-          "p": 37000000,
-          "rrp": 37000000
+          "p": 38900000,
+          "rrp": 38900000
         }
       ],
       "stale": false
@@ -1160,7 +1160,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54847
+        "count": 54848
       },
       "source": "digikala",
       "error": null,
@@ -1540,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1441
+        "count": 1443
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19849
+        "count": 19850
       },
       "source": "digikala",
       "error": null
@@ -1604,7 +1604,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4062000,
+      "price": 4061000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1615,7 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 8997
+        "count": 8998
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20841
+        "count": 20842
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1715,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 5227
+        "count": 5228
       },
       "source": "digikala",
       "error": null
@@ -1754,8 +1754,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 401223000,
-      "rrpPrice": 417941000,
+      "price": 403177000,
+      "rrpPrice": 419976000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1779,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 612286000,
-      "rrpPrice": 637798000,
+      "price": 612178000,
+      "rrpPrice": 637685000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1804,8 +1804,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 465423000,
-      "rrpPrice": 484815000,
+      "price": 465246000,
+      "rrpPrice": 484632000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1840,7 +1840,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25177
+        "count": 25179
       },
       "source": "digikala",
       "error": null
@@ -1890,7 +1890,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12837
+        "count": 12838
       },
       "source": "digikala",
       "error": null
