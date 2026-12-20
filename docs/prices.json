@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-20T20:28:36.754Z",
+  "updatedAt": "2026-12-20T23:47:14.529Z",
   "usdRate": {
-    "usdToman": 290760,
-    "usdBestSellToman": 290969,
+    "usdToman": 290569,
+    "usdBestSellToman": 290627,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-20T20:28:10.032Z",
+    "updatedAt": "2026-12-20T23:46:50.007Z",
     "history": [
-      {
-        "date": "1405/08/12",
-        "rateToman": 272500
-      },
       {
         "date": "1405/08/13",
         "rateToman": 268900
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/28",
         "rateToman": 287500
+      },
+      {
+        "date": "1405/09/29",
+        "rateToman": 287290
       }
     ]
   },
@@ -370,7 +370,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7821
+        "count": 7822
       },
       "source": "digikala",
       "error": null,
@@ -537,13 +537,8 @@
       "error": null,
       "minPrice": 30065000,
       "maxPrice": 31990000,
-      "avgPrice": 31152065,
+      "avgPrice": 31163800,
       "history": [
-        {
-          "t": "1405/08/29",
-          "p": 30800000,
-          "rrp": 30800000
-        },
         {
           "t": "1405/08/30",
           "p": 30790000,
@@ -690,7 +685,7 @@
           "rrp": 36000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/29",
           "p": 30790000,
           "rrp": 36452000
         }
@@ -706,8 +701,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 38047000,
-      "rrpPrice": 44761000,
+      "price": 41871000,
+      "rrpPrice": 49207000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -717,13 +712,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44833
+        "count": 44835
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28990000,
-      "maxPrice": 38200000,
-      "avgPrice": 32505855,
+      "maxPrice": 41871000,
+      "avgPrice": 32629210,
       "history": [
         {
           "t": "1405/08/29",
@@ -877,8 +872,8 @@
         },
         {
           "t": "اکنون",
-          "p": 38047000,
-          "rrp": 44761000
+          "p": 41871000,
+          "rrp": 49207000
         }
       ],
       "stale": false
@@ -973,12 +968,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 71980000,
-      "rrpPrice": 71980000,
+      "price": 72000000,
+      "rrpPrice": 72000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "نارنج شاپ سنتر",
+      "seller": "میس اسمایل",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -989,14 +984,9 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 71980000,
-      "avgPrice": 63103835,
+      "maxPrice": 72000000,
+      "avgPrice": 63458029,
       "history": [
-        {
-          "t": "1405/08/29",
-          "p": 60040000,
-          "rrp": 83621000
-        },
         {
           "t": "1405/08/30",
           "p": 59642000,
@@ -1143,9 +1133,14 @@
           "rrp": 70490000
         },
         {
+          "t": "1405/09/29",
+          "p": 71000000,
+          "rrp": 71000000
+        },
+        {
           "t": "اکنون",
-          "p": 71980000,
-          "rrp": 71980000
+          "p": 72000000,
+          "rrp": 72000000
         }
       ],
       "stale": false
@@ -1159,30 +1154,25 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 6929100,
+      "price": 9645000,
       "rrpPrice": 14686000,
-      "discountPercent": 53,
+      "discountPercent": 34,
       "currency": "IRR",
       "available": true,
-      "seller": "گروه تجاری مویدی",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54911
+        "count": 54919
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 8684000,
-      "avgPrice": 6234565,
+      "maxPrice": 9645000,
+      "avgPrice": 6265565,
       "history": [
-        {
-          "t": "1405/08/29",
-          "p": 8684000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/30",
           "p": 4699000,
@@ -1329,8 +1319,13 @@
           "rrp": 14686000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/29",
           "p": 6929100,
+          "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 9645000,
           "rrp": 14686000
         }
       ],
@@ -1356,7 +1351,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1687
+        "count": 1688
       },
       "source": "digikala",
       "error": null,
@@ -1545,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6709
+        "count": 6710
       },
       "source": "digikala",
       "error": null
@@ -1570,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1494
+        "count": 1497
       },
       "source": "digikala",
       "error": null
@@ -1595,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19937
+        "count": 19947
       },
       "source": "digikala",
       "error": null
@@ -1620,32 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19435
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4038000,
-      "rrpPrice": 10580000,
-      "discountPercent": 62,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 9062
+        "count": 19442
       },
       "source": "digikala",
       "error": null
@@ -1670,7 +1640,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26346
+        "count": 26348
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "titleEn": "",
+      "brand": "کلامین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 6890000,
+      "rrpPrice": 10580000,
+      "discountPercent": 35,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 9070
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:16200986",
+      "dkp": "16200986",
+      "url": "https://www.digikala.com/product/dkp-16200986/",
+      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
+      "titleEn": "",
+      "brand": "انکر",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 51924000,
+      "rrpPrice": 61087000,
+      "discountPercent": 15,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 12892
       },
       "source": "digikala",
       "error": null
@@ -1684,13 +1704,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 411507000,
-      "rrpPrice": 428653000,
+      "price": 400010000,
+      "rrpPrice": 416678000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1726,31 +1746,6 @@
       "error": null
     },
     {
-      "id": "digikala:3839909",
-      "dkp": "3839909",
-      "url": "https://www.digikala.com/product/dkp-3839909/",
-      "title": "بخاری برقی پارس خزر مدل FH2000P",
-      "titleEn": "",
-      "brand": "پارس خزر",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 58747000,
-      "rrpPrice": 61105000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2998
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:20490714",
       "dkp": "20490714",
       "url": "https://www.digikala.com/product/dkp-20490714/",
@@ -1765,12 +1760,12 @@
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1646
+        "count": 1647
       },
       "source": "digikala",
       "error": null
@@ -1826,6 +1821,31 @@
       "error": null
     },
     {
+      "id": "digikala:3839909",
+      "dkp": "3839909",
+      "url": "https://www.digikala.com/product/dkp-3839909/",
+      "title": "بخاری برقی پارس خزر مدل FH2000P",
+      "titleEn": "",
+      "brand": "پارس خزر",
+      "category": "لوازم خانگی برقی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 59150000,
+      "rrpPrice": 61105000,
+      "discountPercent": 3,
+      "currency": "IRR",
+      "available": true,
+      "seller": " مدیا شاپ",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2998
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:27875",
       "dkp": "27875",
       "url": "https://www.digikala.com/product/dkp-27875/",
@@ -1845,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25204
+        "count": 25206
       },
       "source": "digikala",
       "error": null
@@ -1876,31 +1896,6 @@
       "error": null
     },
     {
-      "id": "digikala:16200986",
-      "dkp": "16200986",
-      "url": "https://www.digikala.com/product/dkp-16200986/",
-      "title": "هدفون بلوتوثی انکر مدل R50i NC با حذف نویز فعال (ANC)، درگاه شارژ USB Type-C، باتری قابل شارژ تا 45 ساعت، مقاوم در برابر پاشش آب و گرد و غبار",
-      "titleEn": "",
-      "brand": "انکر",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51900000,
-      "rrpPrice": 51900000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه آگرین همراه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 12890
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:4531896",
       "dkp": "4531896",
       "url": "https://www.digikala.com/product/dkp-4531896/",
@@ -1920,7 +1915,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11225
+        "count": 11229
       },
       "source": "digikala",
       "error": null
