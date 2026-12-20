@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T21:54:05.315Z",
+  "updatedAt": "2026-12-20T00:29:45.219Z",
   "usdRate": {
-    "usdToman": 291137,
-    "usdBestSellToman": 291159,
+    "usdToman": 291126,
+    "usdBestSellToman": 291141,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-19T21:53:38.570Z",
+    "updatedAt": "2026-12-20T00:29:22.643Z",
     "history": [
       {
         "date": "1405/08/12",
@@ -515,14 +515,14 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 36506000,
-      "rrpPrice": 36506000,
-      "discountPercent": 0,
+      "price": 30985000,
+      "rrpPrice": 36452000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
@@ -531,8 +531,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 36506000,
-      "avgPrice": 31336452,
+      "maxPrice": 31990000,
+      "avgPrice": 31158355,
       "history": [
         {
           "t": "1405/08/29",
@@ -686,8 +686,8 @@
         },
         {
           "t": "اکنون",
-          "p": 36506000,
-          "rrp": 36506000
+          "p": 30985000,
+          "rrp": 36452000
         }
       ],
       "stale": false
@@ -707,12 +707,12 @@
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": "گارانتی 18 ماهه ایستا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44807
+        "count": 44808
       },
       "source": "digikala",
       "error": null,
@@ -1149,9 +1149,9 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 9546000,
+      "price": 9645000,
       "rrpPrice": 14686000,
-      "discountPercent": 35,
+      "discountPercent": 34,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1160,13 +1160,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54884
+        "count": 54887
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 9546000,
-      "avgPrice": 6326242,
+      "maxPrice": 9645000,
+      "avgPrice": 6329435,
       "history": [
         {
           "t": "1405/08/28",
@@ -1320,7 +1320,7 @@
         },
         {
           "t": "اکنون",
-          "p": 9546000,
+          "p": 9645000,
           "rrp": 14686000
         }
       ],
@@ -1540,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1466
+        "count": 1470
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19894
+        "count": 19897
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19376
+        "count": 19378
       },
       "source": "digikala",
       "error": null
@@ -1604,9 +1604,9 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2761000,
+      "price": 2792400,
       "rrpPrice": 8320000,
-      "discountPercent": 67,
+      "discountPercent": 66,
       "currency": "IRR",
       "available": true,
       "seller": "بهدارو رسان",
@@ -1616,31 +1616,6 @@
       "rating": {
         "rate": 4.4,
         "count": 6147
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4081000,
-      "rrpPrice": 10580000,
-      "discountPercent": 61,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 9035
       },
       "source": "digikala",
       "error": null
@@ -1665,7 +1640,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26261
+        "count": 26263
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "titleEn": "",
+      "brand": "کلامین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4080000,
+      "rrpPrice": 8480000,
+      "discountPercent": 52,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 9035
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1715,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 10092
+        "count": 10095
       },
       "source": "digikala",
       "error": null
@@ -1729,8 +1729,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 401100000,
-      "rrpPrice": 417812000,
+      "price": 401127000,
+      "rrpPrice": 417841000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1754,8 +1754,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 730993000,
-      "rrpPrice": 761451000,
+      "price": 731249000,
+      "rrpPrice": 761718000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1779,13 +1779,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 607467000,
-      "rrpPrice": 632779000,
+      "price": 612840000,
+      "rrpPrice": 638375000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1815,7 +1815,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25192
+        "count": 25193
       },
       "source": "digikala",
       "error": null
@@ -1829,14 +1829,14 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59819000,
+      "price": 59788000,
       "rrpPrice": 61105000,
       "discountPercent": 2,
       "currency": "IRR",
       "available": true,
-      "seller": "تجهیزات روشنایی دنیای نور",
-      "warranty": "گارانتی 25 ماهه پارس خزر + 120 ماه ضمانت تامین قطعات",
-      "badge": "",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
