@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T16:51:59.967Z",
+  "updatedAt": "2026-12-20T20:28:36.754Z",
   "usdRate": {
-    "usdToman": 291050,
-    "usdBestSellToman": 291052,
+    "usdToman": 290760,
+    "usdBestSellToman": 290969,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-20T16:51:33.552Z",
+    "updatedAt": "2026-12-20T20:28:10.032Z",
     "history": [
       {
         "date": "1405/08/12",
@@ -520,15 +520,15 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 30900000,
-      "rrpPrice": 30900000,
-      "discountPercent": 0,
+      "price": 30790000,
+      "rrpPrice": 36452000,
+      "discountPercent": 16,
       "currency": "IRR",
       "available": true,
-      "seller": "بانی نو",
-      "warranty": "گارانتی 18 ماهه همراه تجارت خاورمیانه",
-      "badge": "",
-      "isIncredible": false,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.8,
         "count": 4173
@@ -537,7 +537,7 @@
       "error": null,
       "minPrice": 30065000,
       "maxPrice": 31990000,
-      "avgPrice": 31155613,
+      "avgPrice": 31152065,
       "history": [
         {
           "t": "1405/08/29",
@@ -691,8 +691,8 @@
         },
         {
           "t": "اکنون",
-          "p": 30900000,
-          "rrp": 30900000
+          "p": 30790000,
+          "rrp": 36452000
         }
       ],
       "stale": false
@@ -717,7 +717,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44830
+        "count": 44833
       },
       "source": "digikala",
       "error": null,
@@ -973,24 +973,24 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 73090000,
-      "rrpPrice": 73090000,
+      "price": 71980000,
+      "rrpPrice": 71980000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "داده پردازان نور",
+      "seller": "نارنج شاپ سنتر",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 753
+        "count": 754
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 73090000,
-      "avgPrice": 63139642,
+      "maxPrice": 71980000,
+      "avgPrice": 63103835,
       "history": [
         {
           "t": "1405/08/29",
@@ -1144,8 +1144,8 @@
         },
         {
           "t": "اکنون",
-          "p": 73090000,
-          "rrp": 73090000
+          "p": 71980000,
+          "rrp": 71980000
         }
       ],
       "stale": false
@@ -1159,24 +1159,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 9645000,
+      "price": 6929100,
       "rrpPrice": 14686000,
-      "discountPercent": 34,
+      "discountPercent": 53,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "seller": "گروه تجاری مویدی",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54903
+        "count": 54911
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 9645000,
-      "avgPrice": 6322174,
+      "maxPrice": 8684000,
+      "avgPrice": 6234565,
       "history": [
         {
           "t": "1405/08/29",
@@ -1330,7 +1330,7 @@
         },
         {
           "t": "اکنون",
-          "p": 9645000,
+          "p": 6929100,
           "rrp": 14686000
         }
       ],
@@ -1356,7 +1356,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1684
+        "count": 1687
       },
       "source": "digikala",
       "error": null,
@@ -1545,7 +1545,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6707
+        "count": 6709
       },
       "source": "digikala",
       "error": null
@@ -1570,7 +1570,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1488
+        "count": 1494
       },
       "source": "digikala",
       "error": null
@@ -1595,7 +1595,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19926
+        "count": 19937
       },
       "source": "digikala",
       "error": null
@@ -1620,7 +1620,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19419
+        "count": 19435
       },
       "source": "digikala",
       "error": null
@@ -1634,7 +1634,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4039000,
+      "price": 4038000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1645,7 +1645,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 9055
+        "count": 9062
       },
       "source": "digikala",
       "error": null
@@ -1670,7 +1670,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26322
+        "count": 26346
       },
       "source": "digikala",
       "error": null
@@ -1684,8 +1684,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 409819000,
-      "rrpPrice": 426895000,
+      "price": 411507000,
+      "rrpPrice": 428653000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1695,7 +1695,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2744
+        "count": 2748
       },
       "source": "digikala",
       "error": null
@@ -1720,32 +1720,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3867
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 734271000,
-      "rrpPrice": 764866000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1644
+        "count": 3871
       },
       "source": "digikala",
       "error": null
@@ -1759,9 +1734,9 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59264000,
+      "price": 58747000,
       "rrpPrice": 61105000,
-      "discountPercent": 3,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1770,7 +1745,82 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2994
+        "count": 2998
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 736296000,
+      "rrpPrice": 766975000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1646
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 608787000,
+      "rrpPrice": 634153000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1585
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 462701000,
+      "rrpPrice": 481980000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1686
       },
       "source": "digikala",
       "error": null
@@ -1795,7 +1845,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25202
+        "count": 25204
       },
       "source": "digikala",
       "error": null
@@ -1845,7 +1895,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12881
+        "count": 12890
       },
       "source": "digikala",
       "error": null
@@ -1870,57 +1920,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11222
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 619000000,
-      "rrpPrice": 619000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1583
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 478000000,
-      "rrpPrice": 478000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "پایاگستر شهر",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 1685
+        "count": 11225
       },
       "source": "digikala",
       "error": null
