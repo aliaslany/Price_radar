@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T05:33:20.076Z",
+  "updatedAt": "2026-12-20T11:40:31.201Z",
   "usdRate": {
-    "usdToman": 291132,
-    "usdBestSellToman": 291164,
+    "usdToman": 291231,
+    "usdBestSellToman": 291397,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-20T05:32:52.583Z",
+    "updatedAt": "2026-12-20T11:40:07.225Z",
     "history": [
       {
         "date": "1405/08/12",
@@ -706,39 +706,34 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 35615000,
-      "rrpPrice": 41900000,
+      "price": 37013000,
+      "rrpPrice": 43544000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44809
+        "count": 44821
       },
       "source": "digikala",
       "error": null,
       "minPrice": 28990000,
       "maxPrice": 38200000,
-      "avgPrice": 32662242,
+      "avgPrice": 32472500,
       "history": [
-        {
-          "t": "1405/08/28",
-          "p": 32000000,
-          "rrp": 32000000
-        },
         {
           "t": "1405/08/29",
           "p": 29090000,
-          "rrp": 29090000
+          "rrp": 53306000
         },
         {
           "t": "1405/08/30",
           "p": 28990000,
-          "rrp": 28990000
+          "rrp": 53306000
         },
         {
           "t": "1405/09/01",
@@ -783,7 +778,7 @@
         {
           "t": "1405/09/09",
           "p": 33990000,
-          "rrp": 33990000
+          "rrp": 41460000
         },
         {
           "t": "1405/09/10",
@@ -792,8 +787,8 @@
         },
         {
           "t": "1405/09/11",
-          "p": 33490000,
-          "rrp": 37220000
+          "p": 31000000,
+          "rrp": 31000000
         },
         {
           "t": "1405/09/12",
@@ -837,8 +832,8 @@
         },
         {
           "t": "1405/09/20",
-          "p": 34790000,
-          "rrp": 34790000
+          "p": 31000000,
+          "rrp": 31000000
         },
         {
           "t": "1405/09/21",
@@ -876,9 +871,14 @@
           "rrp": 33015500
         },
         {
+          "t": "1405/09/28",
+          "p": 31000000,
+          "rrp": 31000000
+        },
+        {
           "t": "اکنون",
-          "p": 35615000,
-          "rrp": 41900000
+          "p": 37013000,
+          "rrp": 43544000
         }
       ],
       "stale": false
@@ -973,12 +973,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 71980000,
-      "rrpPrice": 71980000,
+      "price": 73090000,
+      "rrpPrice": 73090000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "نارنج شاپ سنتر",
+      "seller": "داده پردازان نور",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -989,8 +989,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 71980000,
-      "avgPrice": 63103835,
+      "maxPrice": 73090000,
+      "avgPrice": 63139642,
       "history": [
         {
           "t": "1405/08/29",
@@ -1144,8 +1144,8 @@
         },
         {
           "t": "اکنون",
-          "p": 71980000,
-          "rrp": 71980000
+          "p": 73090000,
+          "rrp": 73090000
         }
       ],
       "stale": false
@@ -1170,19 +1170,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54888
+        "count": 54900
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 9645000,
-      "avgPrice": 6329435,
+      "avgPrice": 6322174,
       "history": [
-        {
-          "t": "1405/08/28",
-          "p": 8224100,
-          "rrp": 14686000
-        },
         {
           "t": "1405/08/29",
           "p": 8684000,
@@ -1329,6 +1324,11 @@
           "rrp": 14686000
         },
         {
+          "t": "1405/09/28",
+          "p": 7999000,
+          "rrp": 14686000
+        },
+        {
           "t": "اکنون",
           "p": 9645000,
           "rrp": 14686000
@@ -1356,7 +1356,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1677
+        "count": 1680
       },
       "source": "digikala",
       "error": null,
@@ -1526,6 +1526,31 @@
   ],
   "trending": [
     {
+      "id": "digikala:11294389",
+      "dkp": "11294389",
+      "url": "https://www.digikala.com/product/dkp-11294389/",
+      "title": "ویال خوراکی ال-کارنیتین عصاره قهوه سبز با طعم پرتقال یوروویتال  بسته 6 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/fc58549f249907e312f1efb77cbd207506c2343b_1683632029.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1200000,
+      "rrpPrice": 6600000,
+      "discountPercent": 82,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آریاکده طهران",
+      "warranty": "تاریخ انقضا بین دو تا سه ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 6699
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:21942857",
       "dkp": "21942857",
       "url": "https://www.digikala.com/product/dkp-21942857/",
@@ -1545,7 +1570,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1472
+        "count": 1481
       },
       "source": "digikala",
       "error": null
@@ -1570,7 +1595,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19900
+        "count": 19915
       },
       "source": "digikala",
       "error": null
@@ -1595,57 +1620,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19381
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:5113170",
-      "dkp": "5113170",
-      "url": "https://www.digikala.com/product/dkp-5113170/",
-      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2792400,
-      "rrpPrice": 8320000,
-      "discountPercent": 66,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهدارو رسان",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 6153
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4068000,
-      "rrpPrice": 10580000,
-      "discountPercent": 62,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 9036
+        "count": 19403
       },
       "source": "digikala",
       "error": null
@@ -1670,57 +1645,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26275
+        "count": 26305
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:11103167",
-      "dkp": "11103167",
-      "url": "https://www.digikala.com/product/dkp-11103167/",
-      "title": "کرم مرطوب‌کننده ویتالیر مدل امونیوم لاکتات حجم 100 میلی‌لیتر",
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
       "titleEn": "",
-      "brand": "ویتالیر",
+      "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/4ea887d5f3537d9678edf0719b7b599dfdcb128c_1754243039.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4190600,
-      "rrpPrice": 6759000,
-      "discountPercent": 38,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4033000,
+      "rrpPrice": 8480000,
+      "discountPercent": 52,
       "currency": "IRR",
       "available": true,
-      "seller": " کامک",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.3,
-        "count": 5236
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:11062252",
-      "dkp": "11062252",
-      "url": "https://www.digikala.com/product/dkp-11062252/",
-      "title": "ژل شست‌وشوی صورت ویتالیر مدل اکتیویت مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "ویتالیر",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3272000,
-      "rrpPrice": 4168000,
-      "discountPercent": 21,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 10096
+        "rate": 4.4,
+        "count": 9046
       },
       "source": "digikala",
       "error": null
@@ -1734,18 +1684,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 400296000,
-      "rrpPrice": 416975000,
+      "price": 409819000,
+      "rrpPrice": 426895000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2740
+        "count": 2743
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:487232",
+      "dkp": "487232",
+      "url": "https://www.digikala.com/product/dkp-487232/",
+      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
+      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 34900000,
+      "rrpPrice": 36376000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.3,
+        "count": 3864
       },
       "source": "digikala",
       "error": null
@@ -1759,18 +1734,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 729280000,
-      "rrpPrice": 759666000,
+      "price": 731026000,
+      "rrpPrice": 761485000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1640
+        "count": 1641
       },
       "source": "digikala",
       "error": null
@@ -1784,8 +1759,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 607208000,
-      "rrpPrice": 632509000,
+      "price": 612840000,
+      "rrpPrice": 638375000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1795,7 +1770,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1579
+        "count": 1583
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:3839909",
+      "dkp": "3839909",
+      "url": "https://www.digikala.com/product/dkp-3839909/",
+      "title": "بخاری برقی پارس خزر مدل FH2000P",
+      "titleEn": "",
+      "brand": "پارس خزر",
+      "category": "لوازم خانگی برقی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 59335000,
+      "rrpPrice": 61105000,
+      "discountPercent": 3,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2993
       },
       "source": "digikala",
       "error": null
@@ -1820,32 +1820,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25194
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3839909",
-      "dkp": "3839909",
-      "url": "https://www.digikala.com/product/dkp-3839909/",
-      "title": "بخاری برقی پارس خزر مدل FH2000P",
-      "titleEn": "",
-      "brand": "پارس خزر",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59788000,
-      "rrpPrice": 61105000,
-      "discountPercent": 2,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2988
+        "count": 25200
       },
       "source": "digikala",
       "error": null
@@ -1895,32 +1870,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12858
+        "count": 12872
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:487232",
-      "dkp": "487232",
-      "url": "https://www.digikala.com/product/dkp-487232/",
-      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
-      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 36376000,
-      "rrpPrice": 36376000,
+      "id": "digikala:4531896",
+      "dkp": "4531896",
+      "url": "https://www.digikala.com/product/dkp-4531896/",
+      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
+      "titleEn": "",
+      "brand": "آیلت",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3470000,
+      "rrpPrice": 3470000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
+      "seller": "سایت سرای کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
+        "rate": 4.2,
+        "count": 11217
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 474999000,
+      "rrpPrice": 474999000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
         "rate": 4.3,
-        "count": 3854
+        "count": 1684
       },
       "source": "digikala",
       "error": null
