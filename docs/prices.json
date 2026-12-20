@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T00:29:45.219Z",
+  "updatedAt": "2026-12-20T05:33:20.076Z",
   "usdRate": {
-    "usdToman": 291126,
-    "usdBestSellToman": 291141,
+    "usdToman": 291132,
+    "usdBestSellToman": 291164,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-20T00:29:22.643Z",
+    "updatedAt": "2026-12-20T05:32:52.583Z",
     "history": [
       {
         "date": "1405/08/12",
@@ -198,11 +198,6 @@
       "avgPrice": 22676500,
       "history": [
         {
-          "t": "1405/08/28",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
           "t": "1405/08/29",
           "p": 23100000,
           "rrp": 23100000
@@ -346,6 +341,11 @@
           "t": "1405/09/27",
           "p": 23100000,
           "rrp": 23100000
+        },
+        {
+          "t": "1405/09/28",
+          "p": 23100000,
+          "rrp": 23100000
         }
       ],
       "stale": false
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12037140,
+      "avgPrice": 12059654,
       "history": [
         {
           "t": "1405/09/03",
@@ -500,6 +500,11 @@
         },
         {
           "t": "1405/09/27",
+          "p": 12622500,
+          "rrp": 22950000
+        },
+        {
+          "t": "1405/09/28",
           "p": 12622500,
           "rrp": 22950000
         }
@@ -712,7 +717,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44808
+        "count": 44809
       },
       "source": "digikala",
       "error": null,
@@ -904,7 +909,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61295556,
+      "avgPrice": 61425000,
       "history": [
         {
           "t": "1405/09/20",
@@ -943,6 +948,11 @@
         },
         {
           "t": "1405/09/27",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
+          "t": "1405/09/28",
           "p": 62590000,
           "rrp": 62590000
         },
@@ -1160,7 +1170,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54887
+        "count": 54888
       },
       "source": "digikala",
       "error": null,
@@ -1346,33 +1356,28 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1674
+        "count": 1677
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 18880000,
-      "avgPrice": 16734516,
+      "avgPrice": 16992667,
       "history": [
         {
-          "t": "1405/08/28",
-          "p": 15970000,
-          "rrp": 45000000
-        },
-        {
           "t": "1405/08/29",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17770000,
+          "rrp": 39000000
         },
         {
           "t": "1405/08/30",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17770000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/01",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17770000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/02",
@@ -1426,13 +1431,13 @@
         },
         {
           "t": "1405/09/12",
-          "p": 15970000,
-          "rrp": 45000000
+          "p": 17550000,
+          "rrp": 39000000
         },
         {
           "t": "1405/09/13",
           "p": 17550000,
-          "rrp": 45000000
+          "rrp": 39000000
         },
         {
           "t": "1405/09/14",
@@ -1505,7 +1510,7 @@
           "rrp": 45000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/09/28",
           "p": 18880000,
           "rrp": 39000000
         }
@@ -1540,7 +1545,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1470
+        "count": 1472
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1570,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19897
+        "count": 19900
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1595,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19378
+        "count": 19381
       },
       "source": "digikala",
       "error": null
@@ -1615,7 +1620,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 6147
+        "count": 6153
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20270158",
+      "dkp": "20270158",
+      "url": "https://www.digikala.com/product/dkp-20270158/",
+      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "titleEn": "",
+      "brand": "کلامین",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4068000,
+      "rrpPrice": 10580000,
+      "discountPercent": 62,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 9036
       },
       "source": "digikala",
       "error": null
@@ -1640,32 +1670,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26263
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
-      "titleEn": "",
-      "brand": "کلامین",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4080000,
-      "rrpPrice": 8480000,
-      "discountPercent": 52,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 9035
+        "count": 26275
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1695,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 5235
+        "count": 5236
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1720,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 10095
+        "count": 10096
       },
       "source": "digikala",
       "error": null
@@ -1729,8 +1734,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 401127000,
-      "rrpPrice": 417841000,
+      "price": 400296000,
+      "rrpPrice": 416975000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1740,7 +1745,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2739
+        "count": 2740
       },
       "source": "digikala",
       "error": null
@@ -1754,8 +1759,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 731249000,
-      "rrpPrice": 761718000,
+      "price": 729280000,
+      "rrpPrice": 759666000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1779,8 +1784,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 612840000,
-      "rrpPrice": 638375000,
+      "price": 607208000,
+      "rrpPrice": 632509000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1790,7 +1795,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1578
+        "count": 1579
       },
       "source": "digikala",
       "error": null
@@ -1815,7 +1820,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25193
+        "count": 25194
       },
       "source": "digikala",
       "error": null
@@ -1840,7 +1845,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2986
+        "count": 2988
       },
       "source": "digikala",
       "error": null
@@ -1915,7 +1920,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3853
+        "count": 3854
       },
       "source": "digikala",
       "error": null
