@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T12:11:16.779Z",
+  "updatedAt": "2026-12-21T21:13:50.755Z",
   "usdRate": {
-    "usdToman": 290281,
-    "usdBestSellToman": 290399,
+    "usdToman": 291247,
+    "usdBestSellToman": 291729,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-21T12:10:44.081Z",
+    "updatedAt": "2026-12-21T21:13:27.177Z",
     "history": [
       {
         "date": "1405/08/13",
@@ -370,7 +370,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7823
+        "count": 7824
       },
       "source": "digikala",
       "error": null,
@@ -536,7 +536,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4174
+        "count": 4175
       },
       "source": "digikala",
       "error": null,
@@ -706,24 +706,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 41216000,
-      "rrpPrice": 48490000,
+      "price": 37900000,
+      "rrpPrice": 44590000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44850
+        "count": 44862
       },
       "source": "digikala",
       "error": null,
       "minPrice": 24999000,
-      "maxPrice": 41216000,
-      "avgPrice": 32476113,
+      "maxPrice": 38200000,
+      "avgPrice": 32369145,
       "history": [
         {
           "t": "1405/08/30",
@@ -877,8 +877,8 @@
         },
         {
           "t": "اکنون",
-          "p": 41216000,
-          "rrp": 48490000
+          "p": 37900000,
+          "rrp": 44590000
         }
       ],
       "stale": false
@@ -989,7 +989,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 755
+        "count": 756
       },
       "source": "digikala",
       "error": null,
@@ -1164,24 +1164,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 9546000,
+      "price": 7343000,
       "rrpPrice": 14686000,
-      "discountPercent": 35,
+      "discountPercent": 50,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54935
+        "count": 54941
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 9546000,
-      "avgPrice": 6262371,
+      "maxPrice": 8500000,
+      "avgPrice": 6191306,
       "history": [
         {
           "t": "1405/08/30",
@@ -1335,7 +1335,7 @@
         },
         {
           "t": "اکنون",
-          "p": 9546000,
+          "p": 7343000,
           "rrp": 14686000
         }
       ],
@@ -1361,19 +1361,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1689
+        "count": 1690
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 18880000,
-      "avgPrice": 16973871,
+      "avgPrice": 16932903,
       "history": [
-        {
-          "t": "1405/08/30",
-          "p": 17770000,
-          "rrp": 39000000
-        },
         {
           "t": "1405/09/01",
           "p": 17770000,
@@ -1520,6 +1515,11 @@
           "rrp": 45000000
         },
         {
+          "t": "1405/09/30",
+          "p": 16500000,
+          "rrp": 45000000
+        },
+        {
           "t": "اکنون",
           "p": 18880000,
           "rrp": 39000000
@@ -1555,7 +1555,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6721
+        "count": 6729
       },
       "source": "digikala",
       "error": null
@@ -1569,18 +1569,43 @@
       "brand": "متفرقه",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 300000,
+      "price": 283500,
       "rrpPrice": 1350000,
-      "discountPercent": 78,
+      "discountPercent": 79,
       "currency": "IRR",
       "available": true,
       "seller": "نوید پاسارگاد",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1512
+        "count": 1520
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1500000,
+      "rrpPrice": 5720000,
+      "discountPercent": 74,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آریاکده طهران",
+      "warranty": "تاریخ انقضا بین سه تا شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 19493
       },
       "source": "digikala",
       "error": null
@@ -1605,32 +1630,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19966
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1810000,
-      "rrpPrice": 5720000,
-      "discountPercent": 68,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 19469
+        "count": 19983
       },
       "source": "digikala",
       "error": null
@@ -1655,7 +1655,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26383
+        "count": 26417
       },
       "source": "digikala",
       "error": null
@@ -1669,18 +1669,43 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3013200,
+      "price": 3273000,
       "rrpPrice": 4860000,
-      "discountPercent": 38,
+      "discountPercent": 33,
       "currency": "IRR",
       "available": true,
-      "seller": " کامک",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 10145
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:27875",
+      "dkp": "27875",
+      "url": "https://www.digikala.com/product/dkp-27875/",
+      "title": "فن هیتر پارس خزر مدل FH2000P",
+      "titleEn": "",
+      "brand": "پارس خزر",
+      "category": "لوازم خانگی برقی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 50940000,
+      "rrpPrice": 61105000,
+      "discountPercent": 17,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.5,
-        "count": 10139
+        "rate": 4.3,
+        "count": 25221
       },
       "source": "digikala",
       "error": null
@@ -1694,18 +1719,18 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51216000,
-      "rrpPrice": 60254000,
+      "price": 48590000,
+      "rrpPrice": 57170000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "گارانتی 18 ماهه ایستا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12902
+        "count": 12914
       },
       "source": "digikala",
       "error": null
@@ -1730,7 +1755,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2750
+        "count": 2755
       },
       "source": "digikala",
       "error": null
@@ -1755,7 +1780,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3884
+        "count": 3893
       },
       "source": "digikala",
       "error": null
@@ -1769,8 +1794,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 733743000,
-      "rrpPrice": 764316000,
+      "price": 732853000,
+      "rrpPrice": 763388000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1780,57 +1805,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1647
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 607441000,
-      "rrpPrice": 632751000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1587
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 461260000,
-      "rrpPrice": 480479000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 1686
+        "count": 1649
       },
       "source": "digikala",
       "error": null
@@ -1844,34 +1819,9 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/968cb96844d3eafa2d3706a86ab33331d1eb8a1a_1786910170.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59150000,
+      "price": 59118000,
       "rrpPrice": 61105000,
       "discountPercent": 3,
-      "currency": "IRR",
-      "available": true,
-      "seller": " مدیا شاپ",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 3002
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:27875",
-      "dkp": "27875",
-      "url": "https://www.digikala.com/product/dkp-27875/",
-      "title": "فن هیتر پارس خزر مدل FH2000P",
-      "titleEn": "",
-      "brand": "پارس خزر",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59882000,
-      "rrpPrice": 61105000,
-      "discountPercent": 2,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1880,7 +1830,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25213
+        "count": 3006
       },
       "source": "digikala",
       "error": null
@@ -1911,6 +1861,31 @@
       "error": null
     },
     {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 635000000,
+      "rrpPrice": 635000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "پرشیا همراه پایتخت",
+      "warranty": "گارانتی 18 ماهه کسری پارس",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1590
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:4531896",
       "dkp": "4531896",
       "url": "https://www.digikala.com/product/dkp-4531896/",
@@ -1930,7 +1905,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11242
+        "count": 11250
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 482000000,
+      "rrpPrice": 482000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1689
       },
       "source": "digikala",
       "error": null
