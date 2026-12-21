@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T04:03:29.899Z",
+  "updatedAt": "2026-12-21T12:11:16.779Z",
   "usdRate": {
-    "usdToman": 290560,
-    "usdBestSellToman": 290607,
+    "usdToman": 290281,
+    "usdBestSellToman": 290399,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-21T04:03:03.757Z",
+    "updatedAt": "2026-12-21T12:10:44.081Z",
     "history": [
       {
         "date": "1405/08/13",
@@ -198,11 +198,6 @@
       "avgPrice": 22676500,
       "history": [
         {
-          "t": "1405/08/29",
-          "p": 23100000,
-          "rrp": 23100000
-        },
-        {
           "t": "1405/08/30",
           "p": 23100000,
           "rrp": 23100000
@@ -346,6 +341,11 @@
           "t": "1405/09/28",
           "p": 23100000,
           "rrp": 23100000
+        },
+        {
+          "t": "1405/09/29",
+          "p": 23100000,
+          "rrp": 23100000
         }
       ],
       "stale": false
@@ -370,13 +370,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7822
+        "count": 7823
       },
       "source": "digikala",
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12059654,
+      "avgPrice": 12080500,
       "history": [
         {
           "t": "1405/09/03",
@@ -507,6 +507,11 @@
           "t": "1405/09/28",
           "p": 12622500,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/09/29",
+          "p": 12622500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -531,7 +536,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4173
+        "count": 4174
       },
       "source": "digikala",
       "error": null,
@@ -701,30 +706,25 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 41871000,
-      "rrpPrice": 49207000,
+      "price": 41216000,
+      "rrpPrice": 48490000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": "گارانتی 18 ماهه ایستا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44837
+        "count": 44850
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 28990000,
-      "maxPrice": 41871000,
-      "avgPrice": 32629210,
+      "minPrice": 24999000,
+      "maxPrice": 41216000,
+      "avgPrice": 32476113,
       "history": [
-        {
-          "t": "1405/08/29",
-          "p": 29090000,
-          "rrp": 53306000
-        },
         {
           "t": "1405/08/30",
           "p": 28990000,
@@ -773,7 +773,7 @@
         {
           "t": "1405/09/09",
           "p": 33990000,
-          "rrp": 41460000
+          "rrp": 33990000
         },
         {
           "t": "1405/09/10",
@@ -871,9 +871,14 @@
           "rrp": 31000000
         },
         {
+          "t": "1405/09/29",
+          "p": 24999000,
+          "rrp": 45000000
+        },
+        {
           "t": "اکنون",
-          "p": 41871000,
-          "rrp": 49207000
+          "p": 41216000,
+          "rrp": 48490000
         }
       ],
       "stale": false
@@ -904,7 +909,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61425000,
+      "avgPrice": 61530909,
       "history": [
         {
           "t": "1405/09/20",
@@ -952,6 +957,11 @@
           "rrp": 62590000
         },
         {
+          "t": "1405/09/29",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
           "t": "اکنون",
           "p": 61300000,
           "rrp": 61300000
@@ -968,24 +978,24 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 75000000,
-      "rrpPrice": 75000000,
+      "price": 73000000,
+      "rrpPrice": 73000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "بارمان آی تی",
+      "seller": "میس اسمایل",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 754
+        "count": 755
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 75000000,
-      "avgPrice": 63554803,
+      "maxPrice": 73000000,
+      "avgPrice": 63490287,
       "history": [
         {
           "t": "1405/08/30",
@@ -1139,8 +1149,8 @@
         },
         {
           "t": "اکنون",
-          "p": 75000000,
-          "rrp": 75000000
+          "p": 73000000,
+          "rrp": 73000000
         }
       ],
       "stale": false
@@ -1154,9 +1164,9 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 9645000,
+      "price": 9546000,
       "rrpPrice": 14686000,
-      "discountPercent": 34,
+      "discountPercent": 35,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1165,13 +1175,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54920
+        "count": 54935
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
-      "maxPrice": 9645000,
-      "avgPrice": 6265565,
+      "maxPrice": 9546000,
+      "avgPrice": 6262371,
       "history": [
         {
           "t": "1405/08/30",
@@ -1325,7 +1335,7 @@
         },
         {
           "t": "اکنون",
-          "p": 9645000,
+          "p": 9546000,
           "rrp": 14686000
         }
       ],
@@ -1357,13 +1367,8 @@
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 18880000,
-      "avgPrice": 16992667,
+      "avgPrice": 16973871,
       "history": [
-        {
-          "t": "1405/08/29",
-          "p": 17770000,
-          "rrp": 39000000
-        },
         {
           "t": "1405/08/30",
           "p": 17770000,
@@ -1508,6 +1513,16 @@
           "t": "1405/09/28",
           "p": 18880000,
           "rrp": 39000000
+        },
+        {
+          "t": "1405/09/29",
+          "p": 15300000,
+          "rrp": 45000000
+        },
+        {
+          "t": "اکنون",
+          "p": 18880000,
+          "rrp": 39000000
         }
       ],
       "stale": false
@@ -1540,7 +1555,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6711
+        "count": 6721
       },
       "source": "digikala",
       "error": null
@@ -1565,7 +1580,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1497
+        "count": 1512
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1605,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19950
+        "count": 19966
       },
       "source": "digikala",
       "error": null
@@ -1604,9 +1619,9 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1950000,
+      "price": 1810000,
       "rrpPrice": 5720000,
-      "discountPercent": 66,
+      "discountPercent": 68,
       "currency": "IRR",
       "available": true,
       "seller": "داروخانه مکمل کده",
@@ -1615,7 +1630,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19444
+        "count": 19469
       },
       "source": "digikala",
       "error": null
@@ -1640,32 +1655,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26349
+        "count": 26383
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:20270158",
-      "dkp": "20270158",
-      "url": "https://www.digikala.com/product/dkp-20270158/",
-      "title": "کرم مرطوب کننده صورت و گردن کلامین مدل collagen bank مناسب انواع پوست حجم 125 میلی لیتر",
+      "id": "digikala:11062252",
+      "dkp": "11062252",
+      "url": "https://www.digikala.com/product/dkp-11062252/",
+      "title": "ژل شست‌وشوی صورت ویتالیر مدل اکتیویت مناسب برای پوست چرب و مختلط حجم 200 میلی‌لیتر",
       "titleEn": "",
-      "brand": "کلامین",
+      "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6890000,
-      "rrpPrice": 10580000,
-      "discountPercent": 35,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3013200,
+      "rrpPrice": 4860000,
+      "discountPercent": 38,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "seller": " کامک",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
-        "rate": 4.3,
-        "count": 9070
+        "rate": 4.5,
+        "count": 10139
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1705,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12893
+        "count": 12902
       },
       "source": "digikala",
       "error": null
@@ -1704,18 +1719,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 399655000,
-      "rrpPrice": 416308000,
+      "price": 411192000,
+      "rrpPrice": 428325000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2748
+        "count": 2750
       },
       "source": "digikala",
       "error": null
@@ -1740,7 +1755,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3872
+        "count": 3884
       },
       "source": "digikala",
       "error": null
@@ -1754,8 +1769,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 735263000,
-      "rrpPrice": 765899000,
+      "price": 733743000,
+      "rrpPrice": 764316000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1779,18 +1794,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 608581000,
-      "rrpPrice": 633939000,
+      "price": 607441000,
+      "rrpPrice": 632751000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1585
+        "count": 1587
       },
       "source": "digikala",
       "error": null
@@ -1804,8 +1819,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 462471000,
-      "rrpPrice": 481740000,
+      "price": 461260000,
+      "rrpPrice": 480479000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1840,7 +1855,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2998
+        "count": 3002
       },
       "source": "digikala",
       "error": null
@@ -1865,7 +1880,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25207
+        "count": 25213
       },
       "source": "digikala",
       "error": null
@@ -1904,18 +1919,18 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3390000,
-      "rrpPrice": 3390000,
+      "price": 3350000,
+      "rrpPrice": 3350000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "کیلین استور",
+      "seller": "مرن کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11229
+        "count": 11242
       },
       "source": "digikala",
       "error": null
