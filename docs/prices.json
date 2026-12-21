@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T23:47:14.529Z",
+  "updatedAt": "2026-12-21T04:03:29.899Z",
   "usdRate": {
-    "usdToman": 290569,
-    "usdBestSellToman": 290627,
+    "usdToman": 290560,
+    "usdBestSellToman": 290607,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-20T23:46:50.007Z",
+    "updatedAt": "2026-12-21T04:03:03.757Z",
     "history": [
       {
         "date": "1405/08/13",
@@ -712,7 +712,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44835
+        "count": 44837
       },
       "source": "digikala",
       "error": null,
@@ -968,12 +968,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 72000000,
-      "rrpPrice": 72000000,
+      "price": 75000000,
+      "rrpPrice": 75000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "میس اسمایل",
+      "seller": "بارمان آی تی",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -984,8 +984,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 72000000,
-      "avgPrice": 63458029,
+      "maxPrice": 75000000,
+      "avgPrice": 63554803,
       "history": [
         {
           "t": "1405/08/30",
@@ -1139,8 +1139,8 @@
         },
         {
           "t": "اکنون",
-          "p": 72000000,
-          "rrp": 72000000
+          "p": 75000000,
+          "rrp": 75000000
         }
       ],
       "stale": false
@@ -1165,7 +1165,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 54919
+        "count": 54920
       },
       "source": "digikala",
       "error": null,
@@ -1351,7 +1351,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1688
+        "count": 1689
       },
       "source": "digikala",
       "error": null,
@@ -1540,7 +1540,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6710
+        "count": 6711
       },
       "source": "digikala",
       "error": null
@@ -1590,7 +1590,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19947
+        "count": 19950
       },
       "source": "digikala",
       "error": null
@@ -1615,7 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19442
+        "count": 19444
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26348
+        "count": 26349
       },
       "source": "digikala",
       "error": null
@@ -1679,8 +1679,8 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51924000,
-      "rrpPrice": 61087000,
+      "price": 51216000,
+      "rrpPrice": 60254000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1690,7 +1690,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12892
+        "count": 12893
       },
       "source": "digikala",
       "error": null
@@ -1704,8 +1704,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 400010000,
-      "rrpPrice": 416678000,
+      "price": 399655000,
+      "rrpPrice": 416308000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1740,7 +1740,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3871
+        "count": 3872
       },
       "source": "digikala",
       "error": null
@@ -1754,8 +1754,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 736296000,
-      "rrpPrice": 766975000,
+      "price": 735263000,
+      "rrpPrice": 765899000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1779,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 608787000,
-      "rrpPrice": 634153000,
+      "price": 608581000,
+      "rrpPrice": 633939000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1804,8 +1804,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 462701000,
-      "rrpPrice": 481980000,
+      "price": 462471000,
+      "rrpPrice": 481740000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1865,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25206
+        "count": 25207
       },
       "source": "digikala",
       "error": null
@@ -1904,12 +1904,12 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3470000,
-      "rrpPrice": 3470000,
+      "price": 3390000,
+      "rrpPrice": 3390000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سایت سرای کالا",
+      "seller": "کیلین استور",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
