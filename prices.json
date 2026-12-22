@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T17:24:20.396Z",
+  "updatedAt": "2026-12-22T22:17:56.187Z",
   "usdRate": {
-    "usdToman": 293829,
-    "usdBestSellToman": 293793,
+    "usdToman": 293253,
+    "usdBestSellToman": 293293,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-22T17:23:52.331Z",
+    "updatedAt": "2026-12-22T22:17:35.476Z",
     "history": [
       {
         "date": "1405/08/14",
@@ -530,24 +530,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 30790000,
-      "rrpPrice": 36452000,
-      "discountPercent": 16,
+      "price": 32666000,
+      "rrpPrice": 36039000,
+      "discountPercent": 9,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "warranty": "گارانتی 18 ماهه ایستا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4180
+        "count": 4183
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 31990000,
-      "avgPrice": 31163800,
+      "maxPrice": 32666000,
+      "avgPrice": 31212258,
       "history": [
         {
           "t": "1405/09/01",
@@ -698,6 +698,11 @@
           "t": "1405/09/30",
           "p": 30790000,
           "rrp": 36452000
+        },
+        {
+          "t": "اکنون",
+          "p": 32666000,
+          "rrp": 36039000
         }
       ],
       "stale": false
@@ -711,24 +716,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 37900000,
-      "rrpPrice": 44590000,
+      "price": 41216000,
+      "rrpPrice": 48490000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44891
+        "count": 44900
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 44900000,
-      "avgPrice": 35949258,
+      "avgPrice": 36056226,
       "history": [
         {
           "t": "1405/09/01",
@@ -882,8 +887,8 @@
         },
         {
           "t": "اکنون",
-          "p": 37900000,
-          "rrp": 44590000
+          "p": 41216000,
+          "rrp": 48490000
         }
       ],
       "stale": false
@@ -1185,7 +1190,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54964
+        "count": 54970
       },
       "source": "digikala",
       "error": null,
@@ -1371,19 +1376,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1696
+        "count": 1697
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 18880000,
-      "avgPrice": 16839677,
+      "avgPrice": 16808667,
       "history": [
-        {
-          "t": "1405/09/01",
-          "p": 17770000,
-          "rrp": 39000000
-        },
         {
           "t": "1405/09/02",
           "p": 17770000,
@@ -1530,7 +1530,7 @@
           "rrp": 45000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/01",
           "p": 15990000,
           "rrp": 39000000
         }
@@ -1554,43 +1554,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/fc58549f249907e312f1efb77cbd207506c2343b_1683632029.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1200000,
+      "price": 778400,
       "rrpPrice": 6600000,
-      "discountPercent": 82,
+      "discountPercent": 88,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
+      "seller": "فارماکده طهران",
       "warranty": "تاریخ انقضا بین دو تا سه ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 6746
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:21942857",
-      "dkp": "21942857",
-      "url": "https://www.digikala.com/product/dkp-21942857/",
-      "title": "عطر جیبی زنانه و مردانه مدل کپسولی با رایحه خنک و طبیعت حجم 0.3 میلی‌لیتر مجموعه 3 عددی",
-      "titleEn": "",
-      "brand": "متفرقه",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 283500,
-      "rrpPrice": 1350000,
-      "discountPercent": 79,
-      "currency": "IRR",
-      "available": true,
-      "seller": "نوید پاسارگاد",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 3.1,
-        "count": 1551
+        "rate": 4.3,
+        "count": 6750
       },
       "source": "digikala",
       "error": null
@@ -1604,18 +1579,43 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1482000,
+      "price": 1270000,
       "rrpPrice": 5720000,
-      "discountPercent": 74,
+      "discountPercent": 78,
       "currency": "IRR",
       "available": true,
-      "seller": "افرادارو",
+      "seller": "فارماکده طهران",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
+      "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19543
+        "count": 19554
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:21942857",
+      "dkp": "21942857",
+      "url": "https://www.digikala.com/product/dkp-21942857/",
+      "title": "عطر جیبی زنانه و مردانه مدل کپسولی با رایحه خنک و طبیعت حجم 0.3 میلی‌لیتر مجموعه 3 عددی",
+      "titleEn": "",
+      "brand": "متفرقه",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 300000,
+      "rrpPrice": 1350000,
+      "discountPercent": 78,
+      "currency": "IRR",
+      "available": true,
+      "seller": "نوید پاسارگاد",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 3.1,
+        "count": 1560
       },
       "source": "digikala",
       "error": null
@@ -1640,32 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20024
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:3516245",
-      "dkp": "3516245",
-      "url": "https://www.digikala.com/product/dkp-3516245/",
-      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
-      "titleEn": "",
-      "brand": "هولیستیکا",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2950000,
-      "rrpPrice": 6420000,
-      "discountPercent": 54,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 26484
+        "count": 20034
       },
       "source": "digikala",
       "error": null
@@ -1679,18 +1654,43 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6790000,
+      "price": 4054000,
       "rrpPrice": 10580000,
-      "discountPercent": 36,
+      "discountPercent": 62,
       "currency": "IRR",
       "available": true,
-      "seller": "گلد آفر",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 9130
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:3516245",
+      "dkp": "3516245",
+      "url": "https://www.digikala.com/product/dkp-3516245/",
+      "title": "کپسول مگنیفورت هولیستیکا بسته 32 عددی",
+      "titleEn": "",
+      "brand": "هولیستیکا",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2590000,
+      "rrpPrice": 6420000,
+      "discountPercent": 60,
+      "currency": "IRR",
+      "available": true,
+      "seller": "رها فارما تهران",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.3,
-        "count": 9125
+        "rate": 4.6,
+        "count": 26497
       },
       "source": "digikala",
       "error": null
@@ -1704,18 +1704,18 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3041000,
-      "rrpPrice": 4168000,
-      "discountPercent": 27,
+      "price": 3013200,
+      "rrpPrice": 4860000,
+      "discountPercent": 38,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
+      "seller": " کامک",
       "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10170
+        "count": 10175
       },
       "source": "digikala",
       "error": null
@@ -1729,18 +1729,18 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 48590000,
-      "rrpPrice": 61136000,
-      "discountPercent": 21,
+      "price": 51113000,
+      "rrpPrice": 60132000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12932
+        "count": 12936
       },
       "source": "digikala",
       "error": null
@@ -1815,7 +1815,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2763
+        "count": 2766
       },
       "source": "digikala",
       "error": null
@@ -1829,8 +1829,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 758593000,
-      "rrpPrice": 790201000,
+      "price": 764559000,
+      "rrpPrice": 796416000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1840,7 +1840,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1656
+        "count": 1657
       },
       "source": "digikala",
       "error": null
@@ -1865,7 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1590
+        "count": 1591
       },
       "source": "digikala",
       "error": null
