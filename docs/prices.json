@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-21T21:13:50.755Z",
+  "updatedAt": "2026-12-22T02:48:31.405Z",
   "usdRate": {
-    "usdToman": 291247,
-    "usdBestSellToman": 291729,
+    "usdToman": 290932,
+    "usdBestSellToman": 291098,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-21T21:13:27.177Z",
+    "updatedAt": "2026-12-22T02:48:07.887Z",
     "history": [
-      {
-        "date": "1405/08/13",
-        "rateToman": 268900
-      },
       {
         "date": "1405/08/14",
         "rateToman": 266900
@@ -165,6 +161,10 @@
       {
         "date": "1405/09/29",
         "rateToman": 287290
+      },
+      {
+        "date": "1405/09/30",
+        "rateToman": 290090
       }
     ]
   },
@@ -197,11 +197,6 @@
       "maxPrice": 23100000,
       "avgPrice": 22676500,
       "history": [
-        {
-          "t": "1405/08/30",
-          "p": 23100000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/01",
           "p": 21945000,
@@ -346,6 +341,11 @@
           "t": "1405/09/29",
           "p": 23100000,
           "rrp": 23100000
+        },
+        {
+          "t": "1405/09/30",
+          "p": 23100000,
+          "rrp": 23100000
         }
       ],
       "stale": false
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12080500,
+      "avgPrice": 12099857,
       "history": [
         {
           "t": "1405/09/03",
@@ -512,6 +512,11 @@
           "t": "1405/09/29",
           "p": 12622500,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/09/30",
+          "p": 12622500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -536,7 +541,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4175
+        "count": 4178
       },
       "source": "digikala",
       "error": null,
@@ -544,11 +549,6 @@
       "maxPrice": 31990000,
       "avgPrice": 31163800,
       "history": [
-        {
-          "t": "1405/08/30",
-          "p": 30790000,
-          "rrp": 30790000
-        },
         {
           "t": "1405/09/01",
           "p": 30790000,
@@ -693,6 +693,11 @@
           "t": "1405/09/29",
           "p": 30790000,
           "rrp": 36452000
+        },
+        {
+          "t": "1405/09/30",
+          "p": 30790000,
+          "rrp": 36452000
         }
       ],
       "stale": false
@@ -717,7 +722,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 44862
+        "count": 44866
       },
       "source": "digikala",
       "error": null,
@@ -909,7 +914,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61530909,
+      "avgPrice": 61619167,
       "history": [
         {
           "t": "1405/09/20",
@@ -962,6 +967,11 @@
           "rrp": 62590000
         },
         {
+          "t": "1405/09/30",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
           "t": "اکنون",
           "p": 61300000,
           "rrp": 61300000
@@ -978,12 +988,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 73000000,
-      "rrpPrice": 73000000,
+      "price": 75000000,
+      "rrpPrice": 75000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "میس اسمایل",
+      "seller": "بارمان آی تی",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -994,14 +1004,9 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 73000000,
-      "avgPrice": 63490287,
+      "maxPrice": 75000000,
+      "avgPrice": 63884739,
       "history": [
-        {
-          "t": "1405/08/30",
-          "p": 59642000,
-          "rrp": 83621000
-        },
         {
           "t": "1405/09/01",
           "p": 61870000,
@@ -1148,9 +1153,14 @@
           "rrp": 71000000
         },
         {
+          "t": "1405/09/30",
+          "p": 69870000,
+          "rrp": 69870000
+        },
+        {
           "t": "اکنون",
-          "p": 73000000,
-          "rrp": 73000000
+          "p": 75000000,
+          "rrp": 75000000
         }
       ],
       "stale": false
@@ -1175,19 +1185,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54941
+        "count": 54943
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 8500000,
-      "avgPrice": 6191306,
+      "avgPrice": 6263245,
       "history": [
-        {
-          "t": "1405/08/30",
-          "p": 4699000,
-          "rrp": 11749100
-        },
         {
           "t": "1405/09/01",
           "p": 469900,
@@ -1334,6 +1339,11 @@
           "rrp": 14686000
         },
         {
+          "t": "1405/09/30",
+          "p": 6929100,
+          "rrp": 14686000
+        },
+        {
           "t": "اکنون",
           "p": 7343000,
           "rrp": 14686000
@@ -1350,9 +1360,9 @@
       "brand": "متفرقه",
       "category": "کفش ورزشی زنانه و مردانه",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 18880000,
+      "price": 15990000,
       "rrpPrice": 39000000,
-      "discountPercent": 52,
+      "discountPercent": 59,
       "currency": "IRR",
       "available": true,
       "seller": "دبلیو کالای سرگل",
@@ -1361,13 +1371,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1690
+        "count": 1693
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12600000,
       "maxPrice": 18880000,
-      "avgPrice": 16932903,
+      "avgPrice": 16839677,
       "history": [
         {
           "t": "1405/09/01",
@@ -1521,7 +1531,7 @@
         },
         {
           "t": "اکنون",
-          "p": 18880000,
+          "p": 15990000,
           "rrp": 39000000
         }
       ],
@@ -1555,7 +1565,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6729
+        "count": 6730
       },
       "source": "digikala",
       "error": null
@@ -1580,7 +1590,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.1,
-        "count": 1520
+        "count": 1524
       },
       "source": "digikala",
       "error": null
@@ -1605,7 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19493
+        "count": 19498
       },
       "source": "digikala",
       "error": null
@@ -1630,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 19983
+        "count": 19988
       },
       "source": "digikala",
       "error": null
@@ -1655,7 +1665,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26417
+        "count": 26425
       },
       "source": "digikala",
       "error": null
@@ -1680,7 +1690,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 10145
+        "count": 10147
       },
       "source": "digikala",
       "error": null
@@ -1730,7 +1740,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 12914
+        "count": 12916
       },
       "source": "digikala",
       "error": null
@@ -1744,8 +1754,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 411192000,
-      "rrpPrice": 428325000,
+      "price": 401965000,
+      "rrpPrice": 418713000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1761,31 +1771,6 @@
       "error": null
     },
     {
-      "id": "digikala:487232",
-      "dkp": "487232",
-      "url": "https://www.digikala.com/product/dkp-487232/",
-      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
-      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 34900000,
-      "rrpPrice": 36376000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.3,
-        "count": 3893
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:20490714",
       "dkp": "20490714",
       "url": "https://www.digikala.com/product/dkp-20490714/",
@@ -1794,8 +1779,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 732853000,
-      "rrpPrice": 763388000,
+      "price": 736151000,
+      "rrpPrice": 766824000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1805,7 +1790,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1649
+        "count": 1650
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 612978000,
+      "rrpPrice": 638519000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1590
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:487232",
+      "dkp": "487232",
+      "url": "https://www.digikala.com/product/dkp-487232/",
+      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
+      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 35274000,
+      "rrpPrice": 36376000,
+      "discountPercent": 3,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 3896
       },
       "source": "digikala",
       "error": null
@@ -1861,31 +1896,6 @@
       "error": null
     },
     {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 635000000,
-      "rrpPrice": 635000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "پرشیا همراه پایتخت",
-      "warranty": "گارانتی 18 ماهه کسری پارس",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1590
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:4531896",
       "dkp": "4531896",
       "url": "https://www.digikala.com/product/dkp-4531896/",
@@ -1905,7 +1915,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11250
+        "count": 11253
       },
       "source": "digikala",
       "error": null
@@ -1919,8 +1929,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 482000000,
-      "rrpPrice": 482000000,
+      "price": 474999000,
+      "rrpPrice": 474999000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
