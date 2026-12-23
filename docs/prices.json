@@ -1,170 +1,170 @@
 {
-  "updatedAt": "2026-12-22T22:17:56.187Z",
+  "updatedAt": "2026-12-23T02:43:53.900Z",
   "usdRate": {
-    "usdToman": 293253,
-    "usdBestSellToman": 293293,
+    "usdToman": 293174,
+    "usdBestSellToman": 293254,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-22T22:17:35.476Z",
+    "updatedAt": "2026-12-23T02:43:25.934Z",
     "history": [
       {
-        "date": "1405/08/14",
-        "rateToman": 266900
-      },
-      {
-        "date": "1405/08/16",
+        "date": "2026-11-07",
         "rateToman": 266110
       },
       {
-        "date": "1405/08/17",
+        "date": "2026-11-08",
         "rateToman": 264900
       },
       {
-        "date": "1405/08/18",
+        "date": "2026-11-09",
         "rateToman": 263900
       },
       {
-        "date": "1405/08/19",
+        "date": "2026-11-10",
         "rateToman": 259900
       },
       {
-        "date": "1405/08/20",
+        "date": "2026-11-11",
         "rateToman": 264070
       },
       {
-        "date": "1405/08/21",
+        "date": "2026-11-12",
         "rateToman": 266900
       },
       {
-        "date": "1405/08/23",
+        "date": "2026-11-14",
         "rateToman": 269900
       },
       {
-        "date": "1405/08/24",
+        "date": "2026-11-15",
         "rateToman": 265805
       },
       {
-        "date": "1405/08/25",
+        "date": "2026-11-16",
         "rateToman": 268705
       },
       {
-        "date": "1405/08/26",
+        "date": "2026-11-17",
         "rateToman": 266710
       },
       {
-        "date": "1405/08/27",
+        "date": "2026-11-18",
         "rateToman": 266330
       },
       {
-        "date": "1405/08/28",
+        "date": "2026-11-19",
         "rateToman": 269970
       },
       {
-        "date": "1405/08/30",
+        "date": "2026-11-21",
         "rateToman": 268960
       },
       {
-        "date": "1405/09/01",
+        "date": "2026-11-22",
         "rateToman": 267375
       },
       {
-        "date": "1405/09/02",
+        "date": "2026-11-23",
         "rateToman": 270970
       },
       {
-        "date": "1405/09/03",
+        "date": "2026-11-24",
         "rateToman": 283890
       },
       {
-        "date": "1405/09/04",
+        "date": "2026-11-25",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/05",
+        "date": "2026-11-26",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/07",
+        "date": "2026-11-28",
         "rateToman": 298700
       },
       {
-        "date": "1405/09/08",
+        "date": "2026-11-29",
         "rateToman": 298970
       },
       {
-        "date": "1405/09/09",
+        "date": "2026-11-30",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/10",
+        "date": "2026-12-01",
         "rateToman": 295021
       },
       {
-        "date": "1405/09/11",
+        "date": "2026-12-02",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/12",
+        "date": "2026-12-03",
         "rateToman": 294050
       },
       {
-        "date": "1405/09/14",
+        "date": "2026-12-05",
         "rateToman": 294000
       },
       {
-        "date": "1405/09/15",
+        "date": "2026-12-06",
         "rateToman": 292500
       },
       {
-        "date": "1405/09/16",
+        "date": "2026-12-07",
         "rateToman": 290920
       },
       {
-        "date": "1405/09/17",
+        "date": "2026-12-08",
         "rateToman": 289500
       },
       {
-        "date": "1405/09/18",
+        "date": "2026-12-09",
         "rateToman": 291100
       },
       {
-        "date": "1405/09/19",
+        "date": "2026-12-10",
         "rateToman": 291000
       },
       {
-        "date": "1405/09/21",
+        "date": "2026-12-12",
         "rateToman": 287750
       },
       {
-        "date": "1405/09/22",
+        "date": "2026-12-13",
         "rateToman": 288500
       },
       {
-        "date": "1405/09/23",
+        "date": "2026-12-14",
         "rateToman": 285200
       },
       {
-        "date": "1405/09/24",
+        "date": "2026-12-15",
         "rateToman": 285500
       },
       {
-        "date": "1405/09/25",
+        "date": "2026-12-16",
         "rateToman": 287500
       },
       {
-        "date": "1405/09/26",
+        "date": "2026-12-17",
         "rateToman": 286500
       },
       {
-        "date": "1405/09/28",
+        "date": "2026-12-19",
         "rateToman": 287500
       },
       {
-        "date": "1405/09/29",
+        "date": "2026-12-20",
         "rateToman": 287290
       },
       {
-        "date": "1405/09/30",
+        "date": "2026-12-21",
         "rateToman": 290090
+      },
+      {
+        "date": "2026-12-22",
+        "rateToman": 289500
       }
     ]
   },
@@ -530,7 +530,7 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32666000,
+      "price": 32699000,
       "rrpPrice": 36039000,
       "discountPercent": 9,
       "currency": "IRR",
@@ -546,8 +546,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32666000,
-      "avgPrice": 31212258,
+      "maxPrice": 32699000,
+      "avgPrice": 31213323,
       "history": [
         {
           "t": "1405/09/01",
@@ -701,7 +701,7 @@
         },
         {
           "t": "اکنون",
-          "p": 32666000,
+          "p": 32699000,
           "rrp": 36039000
         }
       ],
@@ -727,7 +727,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44900
+        "count": 44901
       },
       "source": "digikala",
       "error": null,
@@ -1190,19 +1190,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54970
+        "count": 54972
       },
       "source": "digikala",
       "error": null,
       "minPrice": 469900,
       "maxPrice": 8500000,
-      "avgPrice": 6263245,
+      "avgPrice": 6456357,
       "history": [
-        {
-          "t": "1405/09/01",
-          "p": 469900,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/02",
           "p": 469900,
@@ -1349,7 +1344,7 @@
           "rrp": 14686000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/01",
           "p": 7343000,
           "rrp": 14686000
         }
@@ -1590,7 +1585,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19554
+        "count": 19557
       },
       "source": "digikala",
       "error": null
@@ -1615,7 +1610,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.1,
-        "count": 1560
+        "count": 1564
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1635,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20034
+        "count": 20036
       },
       "source": "digikala",
       "error": null
@@ -1654,7 +1649,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4054000,
+      "price": 4051000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1690,7 +1685,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 26497
+        "count": 26500
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1710,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10175
+        "count": 10178
       },
       "source": "digikala",
       "error": null
@@ -1740,7 +1735,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12936
+        "count": 12938
       },
       "source": "digikala",
       "error": null
@@ -1804,13 +1799,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 410869000,
-      "rrpPrice": 427989000,
+      "price": 403830000,
+      "rrpPrice": 420657000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1829,8 +1824,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 764559000,
-      "rrpPrice": 796416000,
+      "price": 768304000,
+      "rrpPrice": 800317000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
