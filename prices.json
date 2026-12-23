@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T17:02:13.814Z",
+  "updatedAt": "2026-12-23T22:02:14.170Z",
   "usdRate": {
-    "usdToman": 291707,
-    "usdBestSellToman": 291899,
+    "usdToman": 291354,
+    "usdBestSellToman": 291404,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-23T17:01:44.186Z",
+    "updatedAt": "2026-12-23T22:01:51.891Z",
     "history": [
       {
         "date": "1405/08/16",
@@ -370,13 +370,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7824
+        "count": 7825
       },
       "source": "digikala",
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12117879,
+      "avgPrice": 12134700,
       "history": [
         {
           "t": "1405/09/03",
@@ -522,6 +522,11 @@
           "t": "1405/10/01",
           "p": 12622500,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/10/02",
+          "p": 12622500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -546,7 +551,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4186
+        "count": 4187
       },
       "source": "digikala",
       "error": null,
@@ -721,24 +726,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 41216000,
-      "rrpPrice": 48490000,
+      "price": 41451000,
+      "rrpPrice": 48765000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44928
+        "count": 44933
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 44900000,
-      "avgPrice": 36433548,
+      "avgPrice": 36441129,
       "history": [
         {
           "t": "1405/09/02",
@@ -892,8 +897,8 @@
         },
         {
           "t": "اکنون",
-          "p": 41216000,
-          "rrp": 48490000
+          "p": 41451000,
+          "rrp": 48765000
         }
       ],
       "stale": false
@@ -907,12 +912,12 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 62000000,
-      "rrpPrice": 62000000,
+      "price": 62590000,
+      "rrpPrice": 62590000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "نکسوراشاپ",
+      "seller": "سرای ایران",
       "warranty": "گارانتی 18 ماهه همراه سرویس طلایی (LetMeRepair)",
       "badge": "",
       "isIncredible": false,
@@ -924,7 +929,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61747692,
+      "avgPrice": 61726667,
       "history": [
         {
           "t": "1405/09/20",
@@ -985,11 +990,6 @@
           "t": "1405/10/01",
           "p": 62590000,
           "rrp": 62590000
-        },
-        {
-          "t": "اکنون",
-          "p": 62000000,
-          "rrp": 62000000
         }
       ],
       "stale": false
@@ -1003,30 +1003,25 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 71000000,
-      "rrpPrice": 71000000,
+      "price": 76990000,
+      "rrpPrice": 76990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "آیرا پرو",
+      "seller": "داده پردازان نور",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 757
+        "count": 758
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 71000000,
-      "avgPrice": 63818563,
+      "maxPrice": 76990000,
+      "avgPrice": 64849900,
       "history": [
-        {
-          "t": "1405/09/02",
-          "p": 52200000,
-          "rrp": 65000000
-        },
         {
           "t": "1405/09/03",
           "p": 52200000,
@@ -1171,6 +1166,16 @@
           "t": "1405/10/01",
           "p": 71000000,
           "rrp": 71000000
+        },
+        {
+          "t": "1405/10/02",
+          "p": 71000000,
+          "rrp": 71000000
+        },
+        {
+          "t": "اکنون",
+          "p": 76990000,
+          "rrp": 76990000
         }
       ],
       "stale": false
@@ -1195,7 +1200,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 54983
+        "count": 54991
       },
       "source": "digikala",
       "error": null,
@@ -1376,7 +1381,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1704
+        "count": 1707
       },
       "source": "digikala",
       "error": null,
@@ -1554,18 +1559,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/fc58549f249907e312f1efb77cbd207506c2343b_1683632029.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 778400,
+      "price": 1000000,
       "rrpPrice": 6600000,
-      "discountPercent": 88,
+      "discountPercent": 85,
       "currency": "IRR",
       "available": true,
-      "seller": "فارماکده طهران",
+      "seller": "محور سلامتی",
       "warranty": "تاریخ انقضا بین دو تا سه ماه",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 6754
+        "count": 6758
       },
       "source": "digikala",
       "error": null
@@ -1589,33 +1594,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 3.1,
-        "count": 1582
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1270000,
-      "rrpPrice": 5720000,
-      "discountPercent": 78,
-      "currency": "IRR",
-      "available": true,
-      "seller": "فارماکده طهران",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.5,
-        "count": 19591
+        "rate": 3.2,
+        "count": 1590
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1620,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20064
+        "count": 20069
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1790000,
+      "rrpPrice": 5720000,
+      "discountPercent": 69,
+      "currency": "IRR",
+      "available": true,
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 19609
       },
       "source": "digikala",
       "error": null
@@ -1654,18 +1659,43 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2590000,
+      "price": 2950000,
       "rrpPrice": 6420000,
-      "discountPercent": 60,
+      "discountPercent": 54,
       "currency": "IRR",
       "available": true,
-      "seller": "رها فارما تهران",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.6,
+        "count": 26557
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13862382",
+      "dkp": "13862382",
+      "url": "https://www.digikala.com/product/dkp-13862382/",
+      "title": "اسپری آبرسان صورت و بدن ویتالیر مدل Hydravit مناسب برای انواع پوست حجم 75 میلی لیتر",
+      "titleEn": "",
+      "brand": "ویتالیر",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/bbde703b381162c8471c8bcb47bf77553d379045_1754252367.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3480000,
+      "rrpPrice": 5800000,
+      "discountPercent": 40,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.6,
-        "count": 26542
+        "rate": 4.3,
+        "count": 8582
       },
       "source": "digikala",
       "error": null
@@ -1690,32 +1720,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10203
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13862382",
-      "dkp": "13862382",
-      "url": "https://www.digikala.com/product/dkp-13862382/",
-      "title": "اسپری آبرسان صورت و بدن ویتالیر مدل Hydravit مناسب برای انواع پوست حجم 75 میلی لیتر",
-      "titleEn": "",
-      "brand": "ویتالیر",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/bbde703b381162c8471c8bcb47bf77553d379045_1754252367.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4120000,
-      "rrpPrice": 5800000,
-      "discountPercent": 29,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 8574
+        "count": 10209
       },
       "source": "digikala",
       "error": null
@@ -1729,8 +1734,8 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 50642000,
-      "rrpPrice": 59578000,
+      "price": 51160000,
+      "rrpPrice": 60188000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1740,7 +1745,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12957
+        "count": 12962
       },
       "source": "digikala",
       "error": null
@@ -1814,8 +1819,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 2770
+        "rate": 4.3,
+        "count": 2772
       },
       "source": "digikala",
       "error": null
@@ -1829,8 +1834,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 762131000,
-      "rrpPrice": 793887000,
+      "price": 769031000,
+      "rrpPrice": 801074000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1840,7 +1845,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1662
+        "count": 1664
       },
       "source": "digikala",
       "error": null
@@ -1865,7 +1870,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25251
+        "count": 25254
       },
       "source": "digikala",
       "error": null
@@ -1884,13 +1889,13 @@
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پرشیا همراه پایتخت",
-      "warranty": "گارانتی 18 ماهه کسری پارس",
+      "seller": "سپاهان همراه یاقوت",
+      "warranty": "گارانتی 18 ماهه پیشتازان فناوری سیب طلایی (سی تلکام)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1593
+        "count": 1595
       },
       "source": "digikala",
       "error": null
