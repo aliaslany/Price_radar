@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T17:02:16.451Z",
+  "updatedAt": "2026-12-24T22:06:51.397Z",
   "usdRate": {
-    "usdToman": 291840,
-    "usdBestSellToman": 291985,
+    "usdToman": 291759,
+    "usdBestSellToman": 291947,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-24T17:01:53.497Z",
+    "updatedAt": "2026-12-24T22:06:27.836Z",
     "history": [
       {
         "date": "1405/08/16",
@@ -359,15 +359,15 @@
       "brand": "لافارر",
       "category": "تقویت کننده مو",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f31c87996cb8fe8f02b4f69734e3dd568a7d4af3_1785508981.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 12622500,
+      "price": 12163500,
       "rrpPrice": 22950000,
-      "discountPercent": 45,
+      "discountPercent": 47,
       "currency": "IRR",
       "available": true,
       "seller": "تجارت الکترونیک امید",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.1,
         "count": 7826
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12134700,
+      "avgPrice": 12135629,
       "history": [
         {
           "t": "1405/09/03",
@@ -527,6 +527,11 @@
           "t": "1405/10/02",
           "p": 12622500,
           "rrp": 22950000
+        },
+        {
+          "t": "اکنون",
+          "p": 12163500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -540,13 +545,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32239000,
-      "rrpPrice": 35983000,
-      "discountPercent": 10,
+      "price": 32154000,
+      "rrpPrice": 37828000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -556,14 +561,9 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32239000,
-      "avgPrice": 31198484,
+      "maxPrice": 32154000,
+      "avgPrice": 31218871,
       "history": [
-        {
-          "t": "1405/09/03",
-          "p": 30183000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/04",
           "p": 30183000,
@@ -710,9 +710,14 @@
           "rrp": 36452000
         },
         {
+          "t": "1405/10/03",
+          "p": 30900000,
+          "rrp": 30900000
+        },
+        {
           "t": "اکنون",
-          "p": 32239000,
-          "rrp": 35983000
+          "p": 32154000,
+          "rrp": 37828000
         }
       ],
       "stale": false
@@ -726,24 +731,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 35393900,
-      "rrpPrice": 35393900,
-      "discountPercent": 0,
+      "price": 38932000,
+      "rrpPrice": 45802000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
-      "seller": "پخش امرتات",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44951
+        "count": 44958
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 44900000,
-      "avgPrice": 36645126,
+      "avgPrice": 36759258,
       "history": [
         {
           "t": "1405/09/03",
@@ -897,8 +902,8 @@
         },
         {
           "t": "اکنون",
-          "p": 35393900,
-          "rrp": 35393900
+          "p": 38932000,
+          "rrp": 45802000
         }
       ],
       "stale": false
@@ -1008,12 +1013,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 75000000,
-      "rrpPrice": 75000000,
+      "price": 78000000,
+      "rrpPrice": 78000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "میس اسمایل",
+      "seller": "هرمس شبکه",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1024,8 +1029,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 75000000,
-      "avgPrice": 64785706,
+      "maxPrice": 78000000,
+      "avgPrice": 64882481,
       "history": [
         {
           "t": "1405/09/03",
@@ -1179,8 +1184,8 @@
         },
         {
           "t": "اکنون",
-          "p": 75000000,
-          "rrp": 75000000
+          "p": 78000000,
+          "rrp": 78000000
         }
       ],
       "stale": false
@@ -1194,9 +1199,9 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 7343000,
+      "price": 7196100,
       "rrpPrice": 14686000,
-      "discountPercent": 50,
+      "discountPercent": 51,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1205,13 +1210,13 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55007
+        "count": 55010
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4699000,
       "maxPrice": 8500000,
-      "avgPrice": 6685460,
+      "avgPrice": 6701932,
       "history": [
         {
           "t": "1405/09/03",
@@ -1361,6 +1366,11 @@
         {
           "t": "1405/10/02",
           "p": 7343000,
+          "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 7196100,
           "rrp": 14686000
         }
       ],
@@ -1564,43 +1574,18 @@
       "brand": "متفرقه",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a417b2a92eb4c7b0f2b6a45e94d071090c156cc3_1788951102.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 300000,
+      "price": 283500,
       "rrpPrice": 1350000,
-      "discountPercent": 78,
+      "discountPercent": 79,
       "currency": "IRR",
       "available": true,
       "seller": "نوید پاسارگاد",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 3.1,
-        "count": 1611
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1384500,
-      "rrpPrice": 5720000,
-      "discountPercent": 76,
-      "currency": "IRR",
-      "available": true,
-      "seller": "افرادارو",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
+      "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.5,
-        "count": 19657
+        "rate": 3.2,
+        "count": 1616
       },
       "source": "digikala",
       "error": null
@@ -1625,7 +1610,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20103
+        "count": 20119
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1790000,
+      "rrpPrice": 5720000,
+      "discountPercent": 69,
+      "currency": "IRR",
+      "available": true,
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 19680
       },
       "source": "digikala",
       "error": null
@@ -1650,7 +1660,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 21080
+        "count": 21093
       },
       "source": "digikala",
       "error": null
@@ -1675,7 +1685,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26632
+        "count": 26650
       },
       "source": "digikala",
       "error": null
@@ -1689,43 +1699,18 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3274000,
+      "price": 3013200,
       "rrpPrice": 4860000,
-      "discountPercent": 33,
+      "discountPercent": 38,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 10233
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:82098",
-      "dkp": "82098",
-      "url": "https://www.digikala.com/product/dkp-82098/",
-      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
-      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
-      "brand": "فولیکا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2620000,
-      "rrpPrice": 3500000,
-      "discountPercent": 25,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "seller": " کامک",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.3,
-        "count": 35115
+        "rate": 4.5,
+        "count": 10237
       },
       "source": "digikala",
       "error": null
@@ -1739,8 +1724,8 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51160000,
-      "rrpPrice": 60188000,
+      "price": 47446000,
+      "rrpPrice": 55818000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1750,32 +1735,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12977
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 775239000,
-      "rrpPrice": 807541000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1669
+        "count": 12983
       },
       "source": "digikala",
       "error": null
@@ -1800,7 +1760,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 2780
+        "count": 2783
       },
       "source": "digikala",
       "error": null
@@ -1825,7 +1785,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 129
+        "count": 131
       },
       "source": "digikala",
       "error": null
@@ -1850,7 +1810,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25262
+        "count": 25268
       },
       "source": "digikala",
       "error": null
@@ -1875,7 +1835,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 10358
+        "count": 10362
       },
       "source": "digikala",
       "error": null
@@ -1914,8 +1874,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 647000000,
-      "rrpPrice": 647000000,
+      "price": 649000000,
+      "rrpPrice": 649000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1925,7 +1885,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1601
+        "count": 1606
       },
       "source": "digikala",
       "error": null
@@ -1950,7 +1910,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2350
+        "count": 2352
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 783947000,
+      "rrpPrice": 783947000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1671
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:82098",
+      "dkp": "82098",
+      "url": "https://www.digikala.com/product/dkp-82098/",
+      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
+      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
+      "brand": "فولیکا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3299000,
+      "rrpPrice": 3299000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "بهامین مارکت",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 35120
       },
       "source": "digikala",
       "error": null
