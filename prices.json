@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T09:52:47.881Z",
+  "updatedAt": "2026-12-24T17:02:16.451Z",
   "usdRate": {
-    "usdToman": 293201,
-    "usdBestSellToman": 293365,
+    "usdToman": 291840,
+    "usdBestSellToman": 291985,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-24T09:52:26.782Z",
+    "updatedAt": "2026-12-24T17:01:53.497Z",
     "history": [
       {
         "date": "1405/08/16",
@@ -195,13 +195,8 @@
       "error": null,
       "minPrice": 21945000,
       "maxPrice": 23100000,
-      "avgPrice": 22715000,
+      "avgPrice": 22753500,
       "history": [
-        {
-          "t": "1405/09/02",
-          "p": 21945000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/03",
           "p": 21945000,
@@ -344,6 +339,11 @@
         },
         {
           "t": "1405/10/01",
+          "p": 23100000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/10/02",
           "p": 23100000,
           "rrp": 23100000
         }
@@ -551,7 +551,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4188
+        "count": 4192
       },
       "source": "digikala",
       "error": null,
@@ -726,24 +726,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 39030000,
-      "rrpPrice": 45918000,
-      "discountPercent": 15,
+      "price": 35393900,
+      "rrpPrice": 35393900,
+      "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
+      "seller": "پخش امرتات",
       "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "فروش ویژه",
+      "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44941
+        "count": 44951
       },
       "source": "digikala",
       "error": null,
       "minPrice": 29990000,
       "maxPrice": 44900000,
-      "avgPrice": 36762419,
+      "avgPrice": 36645126,
       "history": [
         {
           "t": "1405/09/03",
@@ -897,8 +897,8 @@
         },
         {
           "t": "اکنون",
-          "p": 39030000,
-          "rrp": 45918000
+          "p": 35393900,
+          "rrp": 35393900
         }
       ],
       "stale": false
@@ -929,7 +929,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61726667,
+      "avgPrice": 61793077,
       "history": [
         {
           "t": "1405/09/20",
@@ -988,6 +988,11 @@
         },
         {
           "t": "1405/10/01",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
+          "t": "1405/10/02",
           "p": 62590000,
           "rrp": 62590000
         }
@@ -1200,7 +1205,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55001
+        "count": 55007
       },
       "source": "digikala",
       "error": null,
@@ -1381,7 +1386,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1711
+        "count": 1716
       },
       "source": "digikala",
       "error": null,
@@ -1569,8 +1574,33 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 3.2,
-        "count": 1604
+        "rate": 3.1,
+        "count": 1611
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1384500,
+      "rrpPrice": 5720000,
+      "discountPercent": 76,
+      "currency": "IRR",
+      "available": true,
+      "seller": "افرادارو",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 19657
       },
       "source": "digikala",
       "error": null
@@ -1595,32 +1625,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20078
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1790000,
-      "rrpPrice": 5720000,
-      "discountPercent": 69,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 19629
+        "count": 20103
       },
       "source": "digikala",
       "error": null
@@ -1645,7 +1650,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 21067
+        "count": 21080
       },
       "source": "digikala",
       "error": null
@@ -1670,7 +1675,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26589
+        "count": 26632
       },
       "source": "digikala",
       "error": null
@@ -1684,18 +1689,18 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/08acaea3517670639a05726a408765a885d02a3c_1785509482.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3013200,
+      "price": 3274000,
       "rrpPrice": 4860000,
-      "discountPercent": 38,
+      "discountPercent": 33,
       "currency": "IRR",
       "available": true,
-      "seller": " کامک",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 10222
+        "count": 10233
       },
       "source": "digikala",
       "error": null
@@ -1720,7 +1725,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 35108
+        "count": 35115
       },
       "source": "digikala",
       "error": null
@@ -1745,7 +1750,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12968
+        "count": 12977
       },
       "source": "digikala",
       "error": null
@@ -1759,8 +1764,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 764960000,
-      "rrpPrice": 796834000,
+      "price": 775239000,
+      "rrpPrice": 807541000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1770,7 +1775,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1666
+        "count": 1669
       },
       "source": "digikala",
       "error": null
@@ -1794,8 +1799,33 @@
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.4,
-        "count": 2776
+        "rate": 4.3,
+        "count": 2780
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:22624841",
+      "dkp": "22624841",
+      "url": "https://www.digikala.com/product/dkp-22624841/",
+      "title": "گوشی موبایل شیائومی مدل Redmi Note 17 4G دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+      "titleEn": "Xiaomi Redmi Note 17 4G Dual SIM Storage 256GB and RAM 8 GB Mobile Phone",
+      "brand": "شیائومی",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e6f10bb94774a632e48f85821b0398142f69c099_1793782797.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 874990000,
+      "rrpPrice": 905200000,
+      "discountPercent": 3,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 129
       },
       "source": "digikala",
       "error": null
@@ -1820,7 +1850,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25257
+        "count": 25262
       },
       "source": "digikala",
       "error": null
@@ -1834,8 +1864,8 @@
       "brand": "زردیس",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5966700,
-      "rrpPrice": 6029900,
+      "price": 5944600,
+      "rrpPrice": 6007700,
       "discountPercent": 1,
       "currency": "IRR",
       "available": true,
@@ -1845,7 +1875,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 10353
+        "count": 10358
       },
       "source": "digikala",
       "error": null
@@ -1884,8 +1914,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 643000000,
-      "rrpPrice": 643000000,
+      "price": 647000000,
+      "rrpPrice": 647000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1895,7 +1925,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1599
+        "count": 1601
       },
       "source": "digikala",
       "error": null
@@ -1909,8 +1939,8 @@
       "brand": "پارسیان پایتخت",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a17104a8fbab3f0847e78445f0087a5496747e29_1713357979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 17863200,
-      "rrpPrice": 17863200,
+      "price": 17795900,
+      "rrpPrice": 17795900,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1920,32 +1950,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2345
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:22624841",
-      "dkp": "22624841",
-      "url": "https://www.digikala.com/product/dkp-22624841/",
-      "title": "گوشی موبایل شیائومی مدل Redmi Note 17 4G دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
-      "titleEn": "Xiaomi Redmi Note 17 4G Dual SIM Storage 256GB and RAM 8 GB Mobile Phone",
-      "brand": "شیائومی",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e6f10bb94774a632e48f85821b0398142f69c099_1793782797.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 875490000,
-      "rrpPrice": 875490000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 121
+        "count": 2350
       },
       "source": "digikala",
       "error": null
