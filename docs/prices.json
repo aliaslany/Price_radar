@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T09:55:11.458Z",
+  "updatedAt": "2026-12-25T17:04:53.871Z",
   "usdRate": {
-    "usdToman": 290975,
-    "usdBestSellToman": 291471,
+    "usdToman": 291311,
+    "usdBestSellToman": 291068,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-25T09:54:48.827Z",
+    "updatedAt": "2026-12-25T17:04:24.256Z",
     "history": [
       {
         "date": "1405/08/17",
@@ -540,8 +540,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32141000,
-      "rrpPrice": 37813000,
+      "price": 32162000,
+      "rrpPrice": 37838000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -551,13 +551,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4192
+        "count": 4194
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32141000,
-      "avgPrice": 31218452,
+      "maxPrice": 32162000,
+      "avgPrice": 31219129,
       "history": [
         {
           "t": "1405/09/04",
@@ -711,8 +711,8 @@
         },
         {
           "t": "اکنون",
-          "p": 32141000,
-          "rrp": 37813000
+          "p": 32162000,
+          "rrp": 37838000
         }
       ],
       "stale": false
@@ -726,8 +726,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 38053000,
-      "rrpPrice": 44768000,
+      "price": 38026000,
+      "rrpPrice": 44736000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -737,13 +737,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44968
+        "count": 44981
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30990000,
       "maxPrice": 44900000,
-      "avgPrice": 37134903,
+      "avgPrice": 37134032,
       "history": [
         {
           "t": "1405/09/04",
@@ -897,8 +897,8 @@
         },
         {
           "t": "اکنون",
-          "p": 38053000,
-          "rrp": 44768000
+          "p": 38026000,
+          "rrp": 44736000
         }
       ],
       "stale": false
@@ -922,8 +922,8 @@
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 227
+        "rate": 4.5,
+        "count": 228
       },
       "source": "digikala",
       "error": null,
@@ -1210,7 +1210,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55018
+        "count": 55027
       },
       "source": "digikala",
       "error": null,
@@ -1391,7 +1391,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1720
+        "count": 1723
       },
       "source": "digikala",
       "error": null,
@@ -1561,6 +1561,31 @@
   ],
   "trending": [
     {
+      "id": "digikala:7158804",
+      "dkp": "7158804",
+      "url": "https://www.digikala.com/product/dkp-7158804/",
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 1384500,
+      "rrpPrice": 5720000,
+      "discountPercent": 76,
+      "currency": "IRR",
+      "available": true,
+      "seller": "افرادارو",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "شگفت‌انگیز سفارشی",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 19729
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:3536523",
       "dkp": "3536523",
       "url": "https://www.digikala.com/product/dkp-3536523/",
@@ -1580,32 +1605,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20131
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:7158804",
-      "dkp": "7158804",
-      "url": "https://www.digikala.com/product/dkp-7158804/",
-      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1720000,
-      "rrpPrice": 5720000,
-      "discountPercent": 70,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 19701
+        "count": 20153
       },
       "source": "digikala",
       "error": null
@@ -1630,7 +1630,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 21103
+        "count": 21122
       },
       "source": "digikala",
       "error": null
@@ -1655,7 +1655,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.7,
-        "count": 870
+        "count": 879
       },
       "source": "digikala",
       "error": null
@@ -1680,7 +1680,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26668
+        "count": 26702
       },
       "source": "digikala",
       "error": null
@@ -1705,7 +1705,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10240
+        "count": 10245
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:82098",
+      "dkp": "82098",
+      "url": "https://www.digikala.com/product/dkp-82098/",
+      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
+      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
+      "brand": "فولیکا",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3300000,
+      "rrpPrice": 4500000,
+      "discountPercent": 27,
+      "currency": "IRR",
+      "available": true,
+      "seller": "جامبو",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 35130
       },
       "source": "digikala",
       "error": null
@@ -1730,32 +1755,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12991
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 404934000,
-      "rrpPrice": 421806000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2786
+        "count": 12994
       },
       "source": "digikala",
       "error": null
@@ -1780,7 +1780,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3943
+        "count": 3949
       },
       "source": "digikala",
       "error": null
@@ -1805,32 +1805,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25271
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490714",
-      "dkp": "20490714",
-      "url": "https://www.digikala.com/product/dkp-20490714/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 776020000,
-      "rrpPrice": 791573000,
-      "discountPercent": 2,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1671
+        "count": 25282
       },
       "source": "digikala",
       "error": null
@@ -1844,8 +1819,8 @@
       "brand": "زردیس",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5928500,
-      "rrpPrice": 5991500,
+      "price": 5933900,
+      "rrpPrice": 5997100,
       "discountPercent": 1,
       "currency": "IRR",
       "available": true,
@@ -1855,7 +1830,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 10364
+        "count": 10368
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490714",
+      "dkp": "20490714",
+      "url": "https://www.digikala.com/product/dkp-20490714/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 781236000,
+      "rrpPrice": 791573000,
+      "discountPercent": 1,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1674
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 420000000,
+      "rrpPrice": 420000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "سگالینو",
+      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2788
       },
       "source": "digikala",
       "error": null
@@ -1894,8 +1919,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 649000000,
-      "rrpPrice": 649000000,
+      "price": 654000000,
+      "rrpPrice": 654000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1905,32 +1930,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1607
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:82098",
-      "dkp": "82098",
-      "url": "https://www.digikala.com/product/dkp-82098/",
-      "title": "شامپو تقویت‌کننده ضد ریزش مو فولیکا مخصوص موهای نازک و آسیب‌دیده، حجم 200 میلی‌لیتر، حاوی ویتامین‌های B7 و B6، کافئین و زینک سولفات، افزایش جریان خون مویرگی پوست سر و تقویت پیاز مو با عصاره آرنیکا",
-      "titleEn": "Fulica Anti Hair Loss Shampoo 200ml",
-      "brand": "فولیکا",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/90a1548c73b4a513bbcc0af5d39430013cf52c60_1794489214.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3299000,
-      "rrpPrice": 3299000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهامین مارکت",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 35123
+        "count": 1610
       },
       "source": "digikala",
       "error": null
@@ -1944,8 +1944,8 @@
       "brand": "پارسیان پایتخت",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a17104a8fbab3f0847e78445f0087a5496747e29_1713357979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 17746600,
-      "rrpPrice": 17746600,
+      "price": 17764500,
+      "rrpPrice": 17764500,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1955,7 +1955,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2355
+        "count": 2356
       },
       "source": "digikala",
       "error": null
