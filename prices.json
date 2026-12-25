@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T17:04:53.871Z",
+  "updatedAt": "2026-12-25T22:03:22.600Z",
   "usdRate": {
-    "usdToman": 291311,
-    "usdBestSellToman": 291068,
+    "usdToman": 291027,
+    "usdBestSellToman": 291034,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-25T17:04:24.256Z",
+    "updatedAt": "2026-12-25T22:02:55.075Z",
     "history": [
       {
         "date": "1405/08/17",
@@ -370,19 +370,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.1,
-        "count": 7826
+        "count": 7827
       },
       "source": "digikala",
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 12045150,
+      "avgPrice": 11955600,
       "history": [
-        {
-          "t": "1405/09/04",
-          "p": 14850000,
-          "rrp": 14850000
-        },
         {
           "t": "1405/09/05",
           "p": 14850000,
@@ -527,6 +522,11 @@
           "t": "1405/10/03",
           "p": 12163500,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/10/04",
+          "p": 12163500,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -540,8 +540,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32162000,
-      "rrpPrice": 37838000,
+      "price": 32265000,
+      "rrpPrice": 37959000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -551,19 +551,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4194
+        "count": 4195
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32162000,
-      "avgPrice": 31219129,
+      "maxPrice": 32265000,
+      "avgPrice": 31297194,
       "history": [
-        {
-          "t": "1405/09/04",
-          "p": 30183000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/05",
           "p": 30790000,
@@ -611,8 +606,8 @@
         },
         {
           "t": "1405/09/14",
-          "p": 30390000,
-          "rrp": 30390000
+          "p": 31990000,
+          "rrp": 33330000
         },
         {
           "t": "1405/09/15",
@@ -710,9 +705,14 @@
           "rrp": 30900000
         },
         {
+          "t": "1405/10/04",
+          "p": 30900000,
+          "rrp": 30900000
+        },
+        {
           "t": "اکنون",
-          "p": 32162000,
-          "rrp": 37838000
+          "p": 32265000,
+          "rrp": 37959000
         }
       ],
       "stale": false
@@ -726,8 +726,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 38026000,
-      "rrpPrice": 44736000,
+      "price": 40652000,
+      "rrpPrice": 47825000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -737,13 +737,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44981
+        "count": 44984
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30990000,
       "maxPrice": 44900000,
-      "avgPrice": 37134032,
+      "avgPrice": 37218742,
       "history": [
         {
           "t": "1405/09/04",
@@ -897,8 +897,8 @@
         },
         {
           "t": "اکنون",
-          "p": 38026000,
-          "rrp": 44736000
+          "p": 40652000,
+          "rrp": 47825000
         }
       ],
       "stale": false
@@ -912,12 +912,12 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 62590000,
-      "rrpPrice": 62590000,
+      "price": 62000000,
+      "rrpPrice": 62000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سرای ایران",
+      "seller": "نکسوراشاپ",
       "warranty": "گارانتی 18 ماهه همراه سرویس طلایی (LetMeRepair)",
       "badge": "",
       "isIncredible": false,
@@ -929,7 +929,7 @@
       "error": null,
       "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61850000,
+      "avgPrice": 61905625,
       "history": [
         {
           "t": "1405/09/20",
@@ -1000,6 +1000,16 @@
           "t": "1405/10/03",
           "p": 62590000,
           "rrp": 62590000
+        },
+        {
+          "t": "1405/10/04",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
+          "t": "اکنون",
+          "p": 62000000,
+          "rrp": 62000000
         }
       ],
       "stale": false
@@ -1030,13 +1040,8 @@
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 78000000,
-      "avgPrice": 65585706,
+      "avgPrice": 66280223,
       "history": [
-        {
-          "t": "1405/09/04",
-          "p": 53190000,
-          "rrp": 82759000
-        },
         {
           "t": "1405/09/05",
           "p": 62300000,
@@ -1084,8 +1089,8 @@
         },
         {
           "t": "1405/09/14",
-          "p": 62080000,
-          "rrp": 64000000
+          "p": 62300000,
+          "rrp": 62300000
         },
         {
           "t": "1405/09/15",
@@ -1183,6 +1188,11 @@
           "rrp": 74000000
         },
         {
+          "t": "1405/10/04",
+          "p": 74500000,
+          "rrp": 74500000
+        },
+        {
           "t": "اکنون",
           "p": 78000000,
           "rrp": 78000000
@@ -1210,7 +1220,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55027
+        "count": 55031
       },
       "source": "digikala",
       "error": null,
@@ -1391,19 +1401,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1723
+        "count": 1724
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 12600000,
+      "minPrice": 13990000,
       "maxPrice": 18880000,
-      "avgPrice": 16556667,
+      "avgPrice": 16603000,
       "history": [
-        {
-          "t": "1405/09/04",
-          "p": 12600000,
-          "rrp": 39000000
-        },
         {
           "t": "1405/09/05",
           "p": 17550000,
@@ -1548,6 +1553,11 @@
           "t": "1405/10/03",
           "p": 13990000,
           "rrp": 45000000
+        },
+        {
+          "t": "1405/10/04",
+          "p": 13990000,
+          "rrp": 45000000
         }
       ],
       "stale": false
@@ -1576,11 +1586,11 @@
       "available": true,
       "seller": "افرادارو",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
+      "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19729
+        "count": 19739
       },
       "source": "digikala",
       "error": null
@@ -1605,7 +1615,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20153
+        "count": 20160
       },
       "source": "digikala",
       "error": null
@@ -1619,18 +1629,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2534400,
+      "price": 3000000,
       "rrpPrice": 7920000,
-      "discountPercent": 68,
+      "discountPercent": 62,
       "currency": "IRR",
       "available": true,
-      "seller": "مکمل فارماسی",
+      "seller": "آریاکده طهران",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 21122
+        "count": 21135
       },
       "source": "digikala",
       "error": null
@@ -1644,18 +1654,18 @@
       "brand": "زدفون",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/ae3f7460dee48d66c7c78a456b0fb4b041667797_1788949633.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 10490000,
+      "price": 10990000,
       "rrpPrice": 24800000,
-      "discountPercent": 58,
+      "discountPercent": 56,
       "currency": "IRR",
       "available": true,
       "seller": "گالاردیا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 3.7,
-        "count": 879
+        "count": 885
       },
       "source": "digikala",
       "error": null
@@ -1680,7 +1690,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26702
+        "count": 26717
       },
       "source": "digikala",
       "error": null
@@ -1705,7 +1715,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10245
+        "count": 10252
       },
       "source": "digikala",
       "error": null
@@ -1730,7 +1740,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 35130
+        "count": 35135
       },
       "source": "digikala",
       "error": null
@@ -1744,8 +1754,8 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51273000,
-      "rrpPrice": 60321000,
+      "price": 51229000,
+      "rrpPrice": 60270000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1755,7 +1765,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 12994
+        "count": 13000
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 405295000,
+      "rrpPrice": 422182000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2790
       },
       "source": "digikala",
       "error": null
@@ -1780,7 +1815,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 3949
+        "count": 3953
       },
       "source": "digikala",
       "error": null
@@ -1805,32 +1840,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25282
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:9713997",
-      "dkp": "9713997",
-      "url": "https://www.digikala.com/product/dkp-9713997/",
-      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
-      "titleEn": "",
-      "brand": "زردیس",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5933900,
-      "rrpPrice": 5997100,
-      "discountPercent": 1,
-      "currency": "IRR",
-      "available": true,
-      "seller": "شهر طلای حجت",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 10368
+        "count": 25287
       },
       "source": "digikala",
       "error": null
@@ -1844,9 +1854,9 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 781236000,
+      "price": 777617000,
       "rrpPrice": 791573000,
-      "discountPercent": 1,
+      "discountPercent": 2,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1855,32 +1865,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1674
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 420000000,
-      "rrpPrice": 420000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سگالینو",
-      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2788
+        "count": 1676
       },
       "source": "digikala",
       "error": null
@@ -1906,6 +1891,31 @@
       "rating": {
         "rate": 3.9,
         "count": 92
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:9713997",
+      "dkp": "9713997",
+      "url": "https://www.digikala.com/product/dkp-9713997/",
+      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
+      "titleEn": "",
+      "brand": "زردیس",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5990300,
+      "rrpPrice": 5990300,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "شهر طلای حجت",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 10372
       },
       "source": "digikala",
       "error": null
@@ -1944,8 +1954,8 @@
       "brand": "پارسیان پایتخت",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a17104a8fbab3f0847e78445f0087a5496747e29_1713357979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 17764500,
-      "rrpPrice": 17764500,
+      "price": 17743000,
+      "rrpPrice": 17743000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
