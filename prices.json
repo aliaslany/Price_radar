@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T08:58:54.887Z",
+  "updatedAt": "2026-12-26T15:37:13.650Z",
   "usdRate": {
-    "usdToman": 290845,
-    "usdBestSellToman": 290845,
+    "usdToman": 290260,
+    "usdBestSellToman": 290298,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-26T08:58:15.520Z",
+    "updatedAt": "2026-12-26T15:36:44.108Z",
     "history": [
       {
         "date": "1405/08/17",
@@ -195,13 +195,8 @@
       "error": null,
       "minPrice": 21945000,
       "maxPrice": 23210000,
-      "avgPrice": 22805484,
+      "avgPrice": 22842742,
       "history": [
-        {
-          "t": "1405/09/04",
-          "p": 21945000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/05",
           "p": 21945000,
@@ -344,6 +339,11 @@
         },
         {
           "t": "1405/10/03",
+          "p": 23100000,
+          "rrp": 23100000
+        },
+        {
+          "t": "1405/10/04",
           "p": 23100000,
           "rrp": 23100000
         },
@@ -545,8 +545,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32176000,
-      "rrpPrice": 37854000,
+      "price": 31895000,
+      "rrpPrice": 37524000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -561,8 +561,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32176000,
-      "avgPrice": 31294323,
+      "maxPrice": 31990000,
+      "avgPrice": 31285258,
       "history": [
         {
           "t": "1405/09/05",
@@ -716,8 +716,8 @@
         },
         {
           "t": "اکنون",
-          "p": 32176000,
-          "rrp": 37854000
+          "p": 31895000,
+          "rrp": 37524000
         }
       ],
       "stale": false
@@ -731,8 +731,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 39026000,
-      "rrpPrice": 45912000,
+      "price": 37935000,
+      "rrpPrice": 44629000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -742,13 +742,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 44987
+        "count": 45000
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30990000,
       "maxPrice": 44900000,
-      "avgPrice": 37533774,
+      "avgPrice": 37498581,
       "history": [
         {
           "t": "1405/09/05",
@@ -902,8 +902,8 @@
         },
         {
           "t": "اکنون",
-          "p": 39026000,
-          "rrp": 45912000
+          "p": 37935000,
+          "rrp": 44629000
         }
       ],
       "stale": false
@@ -917,13 +917,13 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 49528100,
-      "rrpPrice": 49528100,
+      "price": 62000000,
+      "rrpPrice": 62000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "فروشگاه کالامان",
-      "warranty": "گارانتی 12 ماهه بازار تدبیر آسیا",
+      "seller": "نکسوراشاپ",
+      "warranty": "گارانتی 18 ماهه همراه سرویس طلایی (LetMeRepair)",
       "badge": "",
       "isIncredible": false,
       "rating": {
@@ -932,9 +932,9 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 49528100,
+      "minPrice": 60000000,
       "maxPrice": 62590000,
-      "avgPrice": 61126131,
+      "avgPrice": 61905625,
       "history": [
         {
           "t": "1405/09/20",
@@ -1013,8 +1013,8 @@
         },
         {
           "t": "اکنون",
-          "p": 49528100,
-          "rrp": 49528100
+          "p": 62000000,
+          "rrp": 62000000
         }
       ],
       "stale": false
@@ -1039,7 +1039,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 758
+        "count": 760
       },
       "source": "digikala",
       "error": null,
@@ -1225,7 +1225,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55037
+        "count": 55046
       },
       "source": "digikala",
       "error": null,
@@ -1406,7 +1406,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1727
+        "count": 1729
       },
       "source": "digikala",
       "error": null,
@@ -1600,7 +1600,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19761
+        "count": 19787
       },
       "source": "digikala",
       "error": null
@@ -1625,7 +1625,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20172
+        "count": 20194
       },
       "source": "digikala",
       "error": null
@@ -1639,7 +1639,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4039000,
+      "price": 4027000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1649,8 +1649,8 @@
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 9225
+        "rate": 4.3,
+        "count": 9240
       },
       "source": "digikala",
       "error": null
@@ -1675,7 +1675,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.7,
-        "count": 890
+        "count": 894
       },
       "source": "digikala",
       "error": null
@@ -1700,7 +1700,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26732
+        "count": 26779
       },
       "source": "digikala",
       "error": null
@@ -1725,7 +1725,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.7,
-        "count": 25656
+        "count": 25661
       },
       "source": "digikala",
       "error": null
@@ -1750,7 +1750,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 13009
+        "count": 13019
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13287099",
+      "dkp": "13287099",
+      "url": "https://www.digikala.com/product/dkp-13287099/",
+      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
+      "titleEn": "",
+      "brand": "کیو سی وای",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 31988000,
+      "rrpPrice": 37632000,
+      "discountPercent": 15,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 15202
       },
       "source": "digikala",
       "error": null
@@ -1775,32 +1800,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 2726
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:487232",
-      "dkp": "487232",
-      "url": "https://www.digikala.com/product/dkp-487232/",
-      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
-      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 34900000,
-      "rrpPrice": 36376000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.3,
-        "count": 3958
+        "count": 2737
       },
       "source": "digikala",
       "error": null
@@ -1825,32 +1825,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25292
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:9713997",
-      "dkp": "9713997",
-      "url": "https://www.digikala.com/product/dkp-9713997/",
-      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
-      "titleEn": "",
-      "brand": "زردیس",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8832200,
-      "rrpPrice": 9017300,
-      "discountPercent": 2,
-      "currency": "IRR",
-      "available": true,
-      "seller": "شهر طلای حجت",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 10376
+        "count": 25304
       },
       "source": "digikala",
       "error": null
@@ -1864,43 +1839,68 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 419583000,
-      "rrpPrice": 419583000,
+      "price": 420000000,
+      "rrpPrice": 420000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "seller": "سگالینو",
+      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2792
+        "count": 2795
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:13287099",
-      "dkp": "13287099",
-      "url": "https://www.digikala.com/product/dkp-13287099/",
-      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
-      "titleEn": "",
-      "brand": "کیو سی وای",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 31920000,
-      "rrpPrice": 31920000,
+      "id": "digikala:487232",
+      "dkp": "487232",
+      "url": "https://www.digikala.com/product/dkp-487232/",
+      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
+      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 36376000,
+      "rrpPrice": 36376000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 15194
+        "rate": 4.3,
+        "count": 3966
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:9713997",
+      "dkp": "9713997",
+      "url": "https://www.digikala.com/product/dkp-9713997/",
+      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
+      "titleEn": "",
+      "brand": "زردیس",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 10136500,
+      "rrpPrice": 10136500,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "گلدیکا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 10382
       },
       "source": "digikala",
       "error": null
@@ -1914,8 +1914,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 654000000,
-      "rrpPrice": 654000000,
+      "price": 662500000,
+      "rrpPrice": 662500000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1925,7 +1925,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1614
+        "count": 1619
       },
       "source": "digikala",
       "error": null
@@ -1939,8 +1939,8 @@
       "brand": "پارسیان پایتخت",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/a17104a8fbab3f0847e78445f0087a5496747e29_1713357979.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 17807400,
-      "rrpPrice": 17807400,
+      "price": 17639400,
+      "rrpPrice": 17639400,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -1950,7 +1950,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 2357
+        "count": 2363
       },
       "source": "digikala",
       "error": null
@@ -1964,18 +1964,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 490000000,
-      "rrpPrice": 490000000,
+      "price": 482685000,
+      "rrpPrice": 482685000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سگالینو",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه صدرتل",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 1710
+        "count": 1714
       },
       "source": "digikala",
       "error": null
