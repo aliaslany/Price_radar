@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T23:25:23.468Z",
+  "updatedAt": "2026-12-27T02:43:55.786Z",
   "usdRate": {
     "usdToman": 290879,
     "usdBestSellToman": 290900,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-26T23:25:00.334Z",
+    "updatedAt": "2026-12-27T02:43:31.052Z",
     "history": [
       {
         "date": "1405/08/18",
@@ -550,8 +550,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 31432000,
-      "rrpPrice": 36978000,
+      "price": 32288000,
+      "rrpPrice": 37986000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -566,14 +566,9 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 31990000,
-      "avgPrice": 31270323,
+      "maxPrice": 32288000,
+      "avgPrice": 31301484,
       "history": [
-        {
-          "t": "1405/09/05",
-          "p": 30790000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/06",
           "p": 30790000,
@@ -720,9 +715,14 @@
           "rrp": 30900000
         },
         {
+          "t": "1405/10/05",
+          "p": 30900000,
+          "rrp": 30900000
+        },
+        {
           "t": "اکنون",
-          "p": 31432000,
-          "rrp": 36978000
+          "p": 32288000,
+          "rrp": 37986000
         }
       ],
       "stale": false
@@ -747,7 +747,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45010
+        "count": 45013
       },
       "source": "digikala",
       "error": null,
@@ -1236,13 +1236,8 @@
       "error": null,
       "minPrice": 4999000,
       "maxPrice": 8500000,
-      "avgPrice": 6841933,
+      "avgPrice": 6915170,
       "history": [
-        {
-          "t": "1405/09/05",
-          "p": 4999000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/06",
           "p": 4999000,
@@ -1387,6 +1382,11 @@
           "t": "1405/10/04",
           "p": 7196100,
           "rrp": 14686000
+        },
+        {
+          "t": "1405/10/05",
+          "p": 7196100,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1415,94 +1415,89 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 13990000,
-      "maxPrice": 18880000,
-      "avgPrice": 16570323,
+      "minPrice": 12590000,
+      "maxPrice": 17970000,
+      "avgPrice": 15443987,
       "history": [
         {
-          "t": "1405/09/05",
-          "p": 17550000,
-          "rrp": 39000000
-        },
-        {
           "t": "1405/09/06",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 12590000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/07",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 12590000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/08",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 12590000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/09",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/10",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/11",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/12",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/13",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/14",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/15",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/16",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15770000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/17",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15749900,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/18",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15749900,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/19",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15749900,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/20",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15749900,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/21",
-          "p": 17550000,
-          "rrp": 39000000
+          "p": 15970000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/22",
@@ -1536,8 +1531,8 @@
         },
         {
           "t": "1405/09/28",
-          "p": 18880000,
-          "rrp": 39000000
+          "p": 17970000,
+          "rrp": 45000000
         },
         {
           "t": "1405/09/29",
@@ -1556,21 +1551,21 @@
         },
         {
           "t": "1405/10/02",
-          "p": 13990000,
-          "rrp": 45000000
+          "p": 15990000,
+          "rrp": 39000000
         },
         {
           "t": "1405/10/03",
-          "p": 13990000,
-          "rrp": 45000000
+          "p": 15990000,
+          "rrp": 39000000
         },
         {
           "t": "1405/10/04",
-          "p": 13990000,
-          "rrp": 45000000
+          "p": 15990000,
+          "rrp": 39000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/05",
           "p": 15590000,
           "rrp": 45000000
         }
@@ -1644,7 +1639,7 @@
       "brand": "کلامین",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e50c784329c3786a59c1e0a0914e43c2695b3aed_1760871822.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4063000,
+      "price": 4060000,
       "rrpPrice": 10580000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1705,7 +1700,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26805
+        "count": 26806
       },
       "source": "digikala",
       "error": null
@@ -1720,7 +1715,7 @@
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
       "price": 51389000,
-      "rrpPrice": 60457000,
+      "rrpPrice": 60458000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1769,8 +1764,8 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/637981ee1358330327489f7b3a02e8b6e9582f7b_1786571911.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 75760000,
-      "rrpPrice": 89129000,
+      "price": 75742000,
+      "rrpPrice": 89108000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -1805,32 +1800,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 10385
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 411413000,
-      "rrpPrice": 428555000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2799
+        "count": 10387
       },
       "source": "digikala",
       "error": null
@@ -1886,6 +1856,31 @@
       "error": null
     },
     {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 423170000,
+      "rrpPrice": 423170000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "سپاهان همراه یاقوت",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2799
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
       "id": "digikala:487232",
       "dkp": "487232",
       "url": "https://www.digikala.com/product/dkp-487232/",
@@ -1905,7 +1900,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3977
+        "count": 3979
       },
       "source": "digikala",
       "error": null
