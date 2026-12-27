@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-27T16:48:19.871Z",
+  "updatedAt": "2026-12-27T21:15:16.516Z",
   "usdRate": {
-    "usdToman": 290478,
-    "usdBestSellToman": 290549,
+    "usdToman": 290253,
+    "usdBestSellToman": 290304,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-27T16:47:54.629Z",
+    "updatedAt": "2026-12-27T21:14:51.266Z",
     "history": [
-      {
-        "date": "1405/08/18",
-        "rateToman": 263900
-      },
       {
         "date": "1405/08/19",
         "rateToman": 259900
@@ -165,6 +161,10 @@
       {
         "date": "1405/10/05",
         "rateToman": 286200
+      },
+      {
+        "date": "1405/10/06",
+        "rateToman": 285770
       }
     ]
   },
@@ -550,15 +550,15 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 32239000,
-      "rrpPrice": 35985000,
-      "discountPercent": 10,
+      "price": 31990000,
+      "rrpPrice": 37640000,
+      "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.8,
         "count": 4200
@@ -566,8 +566,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 30065000,
-      "maxPrice": 32239000,
-      "avgPrice": 31299903,
+      "maxPrice": 31990000,
+      "avgPrice": 31291871,
       "history": [
         {
           "t": "1405/09/06",
@@ -721,8 +721,8 @@
         },
         {
           "t": "اکنون",
-          "p": 32239000,
-          "rrp": 35985000
+          "p": 31990000,
+          "rrp": 37640000
         }
       ],
       "stale": false
@@ -747,19 +747,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45043
+        "count": 45049
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 30990000,
+      "minPrice": 31793000,
       "maxPrice": 44900000,
-      "avgPrice": 37715533,
+      "avgPrice": 37947033,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 30990000,
-          "rrp": 36000000
-        },
         {
           "t": "1405/09/07",
           "p": 31793000,
@@ -904,6 +899,11 @@
           "t": "1405/10/05",
           "p": 37935000,
           "rrp": 44630000
+        },
+        {
+          "t": "1405/10/06",
+          "p": 37935000,
+          "rrp": 44629000
         }
       ],
       "stale": false
@@ -1219,24 +1219,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 7196100,
+      "price": 9546000,
       "rrpPrice": 14686000,
-      "discountPercent": 51,
+      "discountPercent": 35,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 55069
+        "count": 55076
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
-      "maxPrice": 8500000,
-      "avgPrice": 6915170,
+      "maxPrice": 9546000,
+      "avgPrice": 7000035,
       "history": [
         {
           "t": "1405/09/06",
@@ -1387,6 +1387,11 @@
           "t": "1405/10/05",
           "p": 7196100,
           "rrp": 14686000
+        },
+        {
+          "t": "اکنون",
+          "p": 9546000,
+          "rrp": 14686000
         }
       ],
       "stale": false
@@ -1400,24 +1405,24 @@
       "brand": "متفرقه",
       "category": "کفش ورزشی زنانه و مردانه",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 15590000,
-      "rrpPrice": 45000000,
-      "discountPercent": 65,
+      "price": 15990000,
+      "rrpPrice": 39000000,
+      "discountPercent": 59,
       "currency": "IRR",
       "available": true,
-      "seller": "گنگول",
+      "seller": "دبلیو کالای سرگل",
       "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1742
+        "count": 1745
       },
       "source": "digikala",
       "error": null,
       "minPrice": 12590000,
       "maxPrice": 17970000,
-      "avgPrice": 15443987,
+      "avgPrice": 15461600,
       "history": [
         {
           "t": "1405/09/06",
@@ -1568,6 +1573,11 @@
           "t": "1405/10/05",
           "p": 15590000,
           "rrp": 45000000
+        },
+        {
+          "t": "اکنون",
+          "p": 15990000,
+          "rrp": 39000000
         }
       ],
       "stale": false
@@ -1580,31 +1590,6 @@
     }
   ],
   "trending": [
-    {
-      "id": "digikala:3536523",
-      "dkp": "3536523",
-      "url": "https://www.digikala.com/product/dkp-3536523/",
-      "title": "قرص ویتامین د 3 Health اید بسته 30 عددی",
-      "titleEn": "",
-      "brand": "هلث اید",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 740800,
-      "rrpPrice": 2574000,
-      "discountPercent": 71,
-      "currency": "IRR",
-      "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 20251
-      },
-      "source": "digikala",
-      "error": null
-    },
     {
       "id": "digikala:7158804",
       "dkp": "7158804",
@@ -1625,32 +1610,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19866
+        "count": 19878
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:22699972",
-      "dkp": "22699972",
-      "url": "https://www.digikala.com/product/dkp-22699972/",
-      "title": "ادو پرفیوم مردانه زدفون مدل دیور ساواج با رایحه خنک حجم 50 میلی لیتر",
-      "titleEn": " Zodfon Dior SAUVAGE Eau De Parfum For Men Volume 50ml",
-      "brand": "زدفون",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ae3f7460dee48d66c7c78a456b0fb4b041667797_1788949633.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 10490000,
-      "rrpPrice": 24800000,
-      "discountPercent": 58,
+      "id": "digikala:3536523",
+      "dkp": "3536523",
+      "url": "https://www.digikala.com/product/dkp-3536523/",
+      "title": "قرص ویتامین د 3 Health اید بسته 30 عددی",
+      "titleEn": "",
+      "brand": "هلث اید",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 982900,
+      "rrpPrice": 2574000,
+      "discountPercent": 62,
       "currency": "IRR",
       "available": true,
-      "seller": "گالاردیا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "بهدارو رسان",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
       "rating": {
-        "rate": 3.7,
-        "count": 919
+        "rate": 4.4,
+        "count": 20271
       },
       "source": "digikala",
       "error": null
@@ -1675,7 +1660,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26867
+        "count": 26892
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:22699972",
+      "dkp": "22699972",
+      "url": "https://www.digikala.com/product/dkp-22699972/",
+      "title": "ادو پرفیوم مردانه زدفون مدل دیور ساواج با رایحه خنک حجم 50 میلی لیتر",
+      "titleEn": " Zodfon Dior SAUVAGE Eau De Parfum For Men Volume 50ml",
+      "brand": "زدفون",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/ae3f7460dee48d66c7c78a456b0fb4b041667797_1788949633.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 10990000,
+      "rrpPrice": 24800000,
+      "discountPercent": 56,
+      "currency": "IRR",
+      "available": true,
+      "seller": "گالاردیا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 3.7,
+        "count": 928
       },
       "source": "digikala",
       "error": null
@@ -1700,7 +1710,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8662
+        "count": 8667
       },
       "source": "digikala",
       "error": null
@@ -1714,18 +1724,18 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 51389000,
-      "rrpPrice": 60457000,
+      "price": 48990000,
+      "rrpPrice": 57640000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13060
+        "count": 13065
       },
       "source": "digikala",
       "error": null
@@ -1750,7 +1760,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 3095
+        "count": 3097
       },
       "source": "digikala",
       "error": null
@@ -1764,43 +1774,18 @@
       "brand": "ماربر",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 18969400,
-      "rrpPrice": 20845500,
-      "discountPercent": 9,
+      "price": 8936500,
+      "rrpPrice": 9500100,
+      "discountPercent": 6,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
+      "seller": "سکه شیخ",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "badge": "فروش ویژه",
+      "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 6250
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:9713997",
-      "dkp": "9713997",
-      "url": "https://www.digikala.com/product/dkp-9713997/",
-      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
-      "titleEn": "",
-      "brand": "زردیس",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 19386000,
-      "rrpPrice": 20845500,
-      "discountPercent": 7,
-      "currency": "IRR",
-      "available": true,
-      "seller": "شهر طلای حجت",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.4,
-        "count": 10404
+        "count": 6254
       },
       "source": "digikala",
       "error": null
@@ -1814,13 +1799,13 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 412896000,
-      "rrpPrice": 430100000,
+      "price": 413247000,
+      "rrpPrice": 430465000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
@@ -1831,26 +1816,26 @@
       "error": null
     },
     {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 679749000,
-      "rrpPrice": 708072000,
+      "id": "digikala:487232",
+      "dkp": "487232",
+      "url": "https://www.digikala.com/product/dkp-487232/",
+      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
+      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 34900000,
+      "rrpPrice": 36376000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
-        "rate": 4.4,
-        "count": 1629
+        "rate": 4.3,
+        "count": 4013
       },
       "source": "digikala",
       "error": null
@@ -1875,7 +1860,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.7,
-        "count": 25683
+        "count": 25689
       },
       "source": "digikala",
       "error": null
@@ -1900,32 +1885,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25326
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:487232",
-      "dkp": "487232",
-      "url": "https://www.digikala.com/product/dkp-487232/",
-      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
-      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 36376000,
-      "rrpPrice": 36376000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 4007
+        "count": 25331
       },
       "source": "digikala",
       "error": null
@@ -1939,18 +1899,18 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3540000,
-      "rrpPrice": 3540000,
+      "price": 3550000,
+      "rrpPrice": 3550000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "سایت سرای کالا",
+      "seller": "مرن کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11387
+        "count": 11388
       },
       "source": "digikala",
       "error": null
@@ -1975,7 +1935,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15220
+        "count": 15222
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 704990000,
+      "rrpPrice": 704990000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1630
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:9713997",
+      "dkp": "9713997",
+      "url": "https://www.digikala.com/product/dkp-9713997/",
+      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
+      "titleEn": "",
+      "brand": "زردیس",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 10090100,
+      "rrpPrice": 10090100,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "گلدیکا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 10407
       },
       "source": "digikala",
       "error": null
