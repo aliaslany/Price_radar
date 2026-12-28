@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T01:28:55.759Z",
+  "updatedAt": "2026-12-28T08:45:02.793Z",
   "usdRate": {
-    "usdToman": 290260,
-    "usdBestSellToman": 290278,
+    "usdToman": 292860,
+    "usdBestSellToman": 293197,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-28T01:28:26.286Z",
+    "updatedAt": "2026-12-28T08:44:36.924Z",
     "history": [
       {
         "date": "1405/08/19",
@@ -562,13 +562,8 @@
       "error": null,
       "minPrice": 30065000,
       "maxPrice": 31990000,
-      "avgPrice": 31291871,
+      "avgPrice": 31310935,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 30790000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/07",
           "p": 30065000,
@@ -715,6 +710,11 @@
           "rrp": 30900000
         },
         {
+          "t": "1405/10/06",
+          "p": 31381000,
+          "rrp": 36919000
+        },
+        {
           "t": "اکنون",
           "p": 31990000,
           "rrp": 37640000
@@ -742,7 +742,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45051
+        "count": 45059
       },
       "source": "digikala",
       "error": null,
@@ -1033,30 +1033,25 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 77990000,
-      "rrpPrice": 77990000,
+      "price": 77000000,
+      "rrpPrice": 77000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "داده پردازان نور",
+      "seller": "میس اسمایل",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 762
+        "count": 763
       },
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 77990000,
-      "avgPrice": 66705706,
+      "maxPrice": 77000000,
+      "avgPrice": 67106029,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 55500000,
-          "rrp": 83621000
-        },
         {
           "t": "1405/09/07",
           "p": 55500000,
@@ -1203,9 +1198,14 @@
           "rrp": 89699000
         },
         {
+          "t": "1405/10/06",
+          "p": 68900000,
+          "rrp": 89699000
+        },
+        {
           "t": "اکنون",
-          "p": 77990000,
-          "rrp": 77990000
+          "p": 77000000,
+          "rrp": 77000000
         }
       ],
       "stale": false
@@ -1219,24 +1219,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 11004000,
+      "price": 6902400,
       "rrpPrice": 14686000,
-      "discountPercent": 25,
+      "discountPercent": 53,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55077
+        "count": 55081
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
-      "maxPrice": 11004000,
-      "avgPrice": 7117942,
+      "maxPrice": 8500000,
+      "avgPrice": 6985632,
       "history": [
         {
           "t": "1405/09/07",
@@ -1390,7 +1390,7 @@
         },
         {
           "t": "اکنون",
-          "p": 11004000,
+          "p": 6902400,
           "rrp": 14686000
         }
       ],
@@ -1416,27 +1416,22 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1747
+        "count": 1750
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 12590000,
+      "minPrice": 15000000,
       "maxPrice": 17970000,
-      "avgPrice": 15461600,
+      "avgPrice": 15763535,
       "history": [
         {
-          "t": "1405/09/06",
-          "p": 12590000,
-          "rrp": 45000000
-        },
-        {
           "t": "1405/09/07",
-          "p": 12590000,
+          "p": 15770000,
           "rrp": 45000000
         },
         {
           "t": "1405/09/08",
-          "p": 12590000,
+          "p": 15770000,
           "rrp": 45000000
         },
         {
@@ -1575,6 +1570,11 @@
           "rrp": 45000000
         },
         {
+          "t": "1405/10/06",
+          "p": 15590000,
+          "rrp": 45000000
+        },
+        {
           "t": "اکنون",
           "p": 15990000,
           "rrp": 39000000
@@ -1610,7 +1610,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19882
+        "count": 19892
       },
       "source": "digikala",
       "error": null
@@ -1635,7 +1635,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20274
+        "count": 20289
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3000000,
+      "rrpPrice": 7920000,
+      "discountPercent": 62,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آریاکده طهران",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 21237
       },
       "source": "digikala",
       "error": null
@@ -1660,32 +1685,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26897
+        "count": 26923
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:22699972",
-      "dkp": "22699972",
-      "url": "https://www.digikala.com/product/dkp-22699972/",
-      "title": "ادو پرفیوم مردانه زدفون مدل دیور ساواج با رایحه خنک حجم 50 میلی لیتر",
-      "titleEn": " Zodfon Dior SAUVAGE Eau De Parfum For Men Volume 50ml",
-      "brand": "زدفون",
+      "id": "digikala:708421",
+      "dkp": "708421",
+      "url": "https://www.digikala.com/product/dkp-708421/",
+      "title": "کرم مرطوب‌کننده و آبرسان دست و صورت لافارر مدل 02 مناسب پوست‌های معمولی و مختلط حجم 75 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "لافارر",
       "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/ae3f7460dee48d66c7c78a456b0fb4b041667797_1788949633.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 10990000,
-      "rrpPrice": 24800000,
-      "discountPercent": 56,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d31d8b8394f536921d9116d7dd91ba9de3430614_1754485434.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5972000,
+      "rrpPrice": 10295000,
+      "discountPercent": 42,
       "currency": "IRR",
       "available": true,
-      "seller": "گالاردیا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "seller": "دیجی‌کالا",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 3.7,
-        "count": 929
+        "rate": 4.4,
+        "count": 22357
       },
       "source": "digikala",
       "error": null
@@ -1710,7 +1735,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8671
+        "count": 8676
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4545846",
+      "dkp": "4545846",
+      "url": "https://www.digikala.com/product/dkp-4545846/",
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "راکوتن",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5347000,
+      "rrpPrice": 7573000,
+      "discountPercent": 29,
+      "currency": "IRR",
+      "available": true,
+      "seller": "نوژانه",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 31786
       },
       "source": "digikala",
       "error": null
@@ -1735,32 +1785,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13067
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:17361639",
-      "dkp": "17361639",
-      "url": "https://www.digikala.com/product/dkp-17361639/",
-      "title": "هدفون بلوتوثی شیائومی مدل Redmi Buds 6 Play با نویز کنسلینگ میکروفون (ENC)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، دارای تکنولوژی صدای 360، دارای قابلیت شارژ سریع، مقاوم در برابر پاشش آب (IPX4)",
-      "titleEn": "",
-      "brand": "شیائومی",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/136c80ee8c3938e81d5554a95388058fdb399303_1786571886.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 29420000,
-      "rrpPrice": 34611000,
-      "discountPercent": 15,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 3097
+        "count": 13073
       },
       "source": "digikala",
       "error": null
@@ -1774,8 +1799,8 @@
       "brand": "ماربر",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8936500,
-      "rrpPrice": 9500100,
+      "price": 8933800,
+      "rrpPrice": 9497400,
       "discountPercent": 6,
       "currency": "IRR",
       "available": true,
@@ -1785,7 +1810,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 6254
+        "count": 6260
       },
       "source": "digikala",
       "error": null
@@ -1799,8 +1824,8 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 413374000,
-      "rrpPrice": 430598000,
+      "price": 414945000,
+      "rrpPrice": 432235000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
@@ -1810,7 +1835,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2813
+        "count": 2814
       },
       "source": "digikala",
       "error": null
@@ -1835,32 +1860,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 4015
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:2856082",
-      "dkp": "2856082",
-      "url": "https://www.digikala.com/product/dkp-2856082/",
-      "title": "مبدل برق هادرون مدل A10-1",
-      "titleEn": "",
-      "brand": "هادرون",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/0b752c5b561b65f28cc4622be3fa26d6c63ffedd_1767692861.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 6393000,
-      "rrpPrice": 6590000,
-      "discountPercent": 3,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی مادام‌العمر هادرون توان",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.7,
-        "count": 25692
+        "count": 4020
       },
       "source": "digikala",
       "error": null
@@ -1885,32 +1885,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25332
+        "count": 25342
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:4531896",
-      "dkp": "4531896",
-      "url": "https://www.digikala.com/product/dkp-4531896/",
-      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
-      "titleEn": "",
-      "brand": "آیلت",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3550000,
-      "rrpPrice": 3550000,
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 493000000,
+      "rrpPrice": 493000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "مرن کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "seller": "سگالینو",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.2,
-        "count": 11392
+        "rate": 4.3,
+        "count": 1725
       },
       "source": "digikala",
       "error": null
@@ -1935,7 +1935,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15223
+        "count": 15224
       },
       "source": "digikala",
       "error": null
@@ -1949,43 +1949,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 704990000,
-      "rrpPrice": 704990000,
+      "price": 706000000,
+      "rrpPrice": 706000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
+      "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1630
+        "count": 1631
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:9713997",
-      "dkp": "9713997",
-      "url": "https://www.digikala.com/product/dkp-9713997/",
-      "title": "سکه گرمی طلا 18 عیار زردیس مدل پارسیان کد 200",
+      "id": "digikala:4531896",
+      "dkp": "4531896",
+      "url": "https://www.digikala.com/product/dkp-4531896/",
+      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
       "titleEn": "",
-      "brand": "زردیس",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b67b5ada6e6ff4a4570c5194e1ff0c0615a2a6f7_1666536785.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 10090100,
-      "rrpPrice": 10090100,
+      "brand": "آیلت",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3550000,
+      "rrpPrice": 3550000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "گلدیکا",
+      "seller": "مرن کالا",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 10407
+        "rate": 4.2,
+        "count": 11398
       },
       "source": "digikala",
       "error": null
