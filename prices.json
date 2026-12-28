@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T21:15:16.516Z",
+  "updatedAt": "2026-12-28T01:28:55.759Z",
   "usdRate": {
-    "usdToman": 290253,
-    "usdBestSellToman": 290304,
+    "usdToman": 290260,
+    "usdBestSellToman": 290278,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-27T21:14:51.266Z",
+    "updatedAt": "2026-12-28T01:28:26.286Z",
     "history": [
       {
         "date": "1405/08/19",
@@ -195,13 +195,8 @@
       "error": null,
       "minPrice": 21945000,
       "maxPrice": 23210000,
-      "avgPrice": 22880000,
+      "avgPrice": 22911167,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 21945000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/07",
           "p": 21945000,
@@ -348,7 +343,7 @@
           "rrp": 23100000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/06",
           "p": 23210000,
           "rrp": 23210000
         }
@@ -381,13 +376,8 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 11927468,
+      "avgPrice": 11840806,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 14850000,
-          "rrp": 14850000
-        },
         {
           "t": "1405/09/07",
           "p": 14850000,
@@ -530,6 +520,11 @@
         },
         {
           "t": "1405/10/05",
+          "p": 12163500,
+          "rrp": 22950000
+        },
+        {
+          "t": "1405/10/06",
           "p": 12163500,
           "rrp": 22950000
         },
@@ -747,7 +742,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45049
+        "count": 45051
       },
       "source": "digikala",
       "error": null,
@@ -934,7 +929,7 @@
       "error": null,
       "minPrice": 49528100,
       "maxPrice": 62590000,
-      "avgPrice": 61212241,
+      "avgPrice": 61288783,
       "history": [
         {
           "t": "1405/09/20",
@@ -1017,6 +1012,11 @@
           "rrp": 62590000
         },
         {
+          "t": "1405/10/06",
+          "p": 62590000,
+          "rrp": 62590000
+        },
+        {
           "t": "اکنون",
           "p": 49528100,
           "rrp": 49528100
@@ -1033,12 +1033,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 77000000,
-      "rrpPrice": 77000000,
+      "price": 77990000,
+      "rrpPrice": 77990000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "میس اسمایل",
+      "seller": "داده پردازان نور",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1049,8 +1049,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 77000000,
-      "avgPrice": 66673771,
+      "maxPrice": 77990000,
+      "avgPrice": 66705706,
       "history": [
         {
           "t": "1405/09/06",
@@ -1204,8 +1204,8 @@
         },
         {
           "t": "اکنون",
-          "p": 77000000,
-          "rrp": 77000000
+          "p": 77990000,
+          "rrp": 77990000
         }
       ],
       "stale": false
@@ -1219,9 +1219,9 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 9546000,
+      "price": 11004000,
       "rrpPrice": 14686000,
-      "discountPercent": 35,
+      "discountPercent": 25,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1230,19 +1230,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 55076
+        "count": 55077
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
-      "maxPrice": 9546000,
-      "avgPrice": 7000035,
+      "maxPrice": 11004000,
+      "avgPrice": 7117942,
       "history": [
-        {
-          "t": "1405/09/06",
-          "p": 4999000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/07",
           "p": 4999000,
@@ -1389,8 +1384,13 @@
           "rrp": 14686000
         },
         {
+          "t": "1405/10/06",
+          "p": 7196100,
+          "rrp": 14686000
+        },
+        {
           "t": "اکنون",
-          "p": 9546000,
+          "p": 11004000,
           "rrp": 14686000
         }
       ],
@@ -1416,7 +1416,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1745
+        "count": 1747
       },
       "source": "digikala",
       "error": null,
@@ -1610,7 +1610,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 19878
+        "count": 19882
       },
       "source": "digikala",
       "error": null
@@ -1624,7 +1624,7 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 982900,
+      "price": 985200,
       "rrpPrice": 2574000,
       "discountPercent": 62,
       "currency": "IRR",
@@ -1635,7 +1635,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20271
+        "count": 20274
       },
       "source": "digikala",
       "error": null
@@ -1649,7 +1649,7 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2798400,
+      "price": 2804000,
       "rrpPrice": 6420000,
       "discountPercent": 56,
       "currency": "IRR",
@@ -1660,7 +1660,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26892
+        "count": 26897
       },
       "source": "digikala",
       "error": null
@@ -1685,7 +1685,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.7,
-        "count": 928
+        "count": 929
       },
       "source": "digikala",
       "error": null
@@ -1710,7 +1710,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8667
+        "count": 8671
       },
       "source": "digikala",
       "error": null
@@ -1735,7 +1735,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13065
+        "count": 13067
       },
       "source": "digikala",
       "error": null
@@ -1799,18 +1799,18 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 413247000,
-      "rrpPrice": 430465000,
+      "price": 413374000,
+      "rrpPrice": 430598000,
       "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": " گارانتی 18 ماهه دیجی کالا سرویس",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2812
+        "count": 2813
       },
       "source": "digikala",
       "error": null
@@ -1835,7 +1835,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 4013
+        "count": 4015
       },
       "source": "digikala",
       "error": null
@@ -1860,7 +1860,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.7,
-        "count": 25689
+        "count": 25692
       },
       "source": "digikala",
       "error": null
@@ -1885,7 +1885,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25331
+        "count": 25332
       },
       "source": "digikala",
       "error": null
@@ -1910,7 +1910,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11388
+        "count": 11392
       },
       "source": "digikala",
       "error": null
@@ -1935,7 +1935,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15222
+        "count": 15223
       },
       "source": "digikala",
       "error": null
