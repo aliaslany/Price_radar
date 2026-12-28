@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T08:45:02.793Z",
+  "updatedAt": "2026-12-28T19:46:27.654Z",
   "usdRate": {
-    "usdToman": 292860,
-    "usdBestSellToman": 293197,
+    "usdToman": 294611,
+    "usdBestSellToman": 294650,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-28T08:44:36.924Z",
+    "updatedAt": "2026-12-28T19:45:58.464Z",
     "history": [
       {
         "date": "1405/08/19",
@@ -556,7 +556,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4200
+        "count": 4205
       },
       "source": "digikala",
       "error": null,
@@ -742,7 +742,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45059
+        "count": 45076
       },
       "source": "digikala",
       "error": null,
@@ -912,14 +912,14 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 49528100,
-      "rrpPrice": 49528100,
-      "discountPercent": 0,
+      "price": 59460500,
+      "rrpPrice": 62590000,
+      "discountPercent": 5,
       "currency": "IRR",
       "available": true,
-      "seller": "فروشگاه کالامان",
-      "warranty": "گارانتی 12 ماهه بازار تدبیر آسیا",
-      "badge": "",
+      "seller": "سرای ایران",
+      "warranty": "گارانتی 18 ماهه همراه سرویس طلایی (LetMeRepair)",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
@@ -927,9 +927,9 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 49528100,
+      "minPrice": 59460500,
       "maxPrice": 62590000,
-      "avgPrice": 61288783,
+      "avgPrice": 61840583,
       "history": [
         {
           "t": "1405/09/20",
@@ -1018,8 +1018,8 @@
         },
         {
           "t": "اکنون",
-          "p": 49528100,
-          "rrp": 49528100
+          "p": 59460500,
+          "rrp": 62590000
         }
       ],
       "stale": false
@@ -1033,12 +1033,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 77000000,
-      "rrpPrice": 77000000,
+      "price": 74000000,
+      "rrpPrice": 74000000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "میس اسمایل",
+      "seller": "آیرا پرو",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1049,8 +1049,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 77000000,
-      "avgPrice": 67106029,
+      "maxPrice": 74500000,
+      "avgPrice": 67009255,
       "history": [
         {
           "t": "1405/09/07",
@@ -1204,8 +1204,8 @@
         },
         {
           "t": "اکنون",
-          "p": 77000000,
-          "rrp": 77000000
+          "p": 74000000,
+          "rrp": 74000000
         }
       ],
       "stale": false
@@ -1230,7 +1230,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55081
+        "count": 55097
       },
       "source": "digikala",
       "error": null,
@@ -1405,24 +1405,24 @@
       "brand": "متفرقه",
       "category": "کفش ورزشی زنانه و مردانه",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 15990000,
-      "rrpPrice": 39000000,
-      "discountPercent": 59,
+      "price": 15750000,
+      "rrpPrice": 45000000,
+      "discountPercent": 65,
       "currency": "IRR",
       "available": true,
-      "seller": "دبلیو کالای سرگل",
+      "seller": "گنگول",
       "warranty": "گارانتی سلامت فیزیکی کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1750
+        "count": 1758
       },
       "source": "digikala",
       "error": null,
       "minPrice": 15000000,
       "maxPrice": 17970000,
-      "avgPrice": 15763535,
+      "avgPrice": 15755794,
       "history": [
         {
           "t": "1405/09/07",
@@ -1576,8 +1576,8 @@
         },
         {
           "t": "اکنون",
-          "p": 15990000,
-          "rrp": 39000000
+          "p": 15750000,
+          "rrp": 45000000
         }
       ],
       "stale": false
@@ -1599,18 +1599,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1720000,
+      "price": 1480000,
       "rrpPrice": 5720000,
-      "discountPercent": 70,
+      "discountPercent": 74,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "آرکافارمد",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19892
+        "count": 19940
       },
       "source": "digikala",
       "error": null
@@ -1624,18 +1624,18 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 985200,
+      "price": 733400,
       "rrpPrice": 2574000,
-      "discountPercent": 62,
+      "discountPercent": 72,
       "currency": "IRR",
       "available": true,
-      "seller": "بهدارو رسان",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20289
+        "count": 20343
       },
       "source": "digikala",
       "error": null
@@ -1649,18 +1649,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3000000,
+      "price": 3100000,
       "rrpPrice": 7920000,
-      "discountPercent": 62,
+      "discountPercent": 61,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 21237
+        "count": 21282
       },
       "source": "digikala",
       "error": null
@@ -1685,7 +1685,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26923
+        "count": 26992
       },
       "source": "digikala",
       "error": null
@@ -1699,18 +1699,43 @@
       "brand": "لافارر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/d31d8b8394f536921d9116d7dd91ba9de3430614_1754485434.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5972000,
+      "price": 5147500,
       "rrpPrice": 10295000,
-      "discountPercent": 42,
+      "discountPercent": 50,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.4,
+        "count": 22364
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4545846",
+      "dkp": "4545846",
+      "url": "https://www.digikala.com/product/dkp-4545846/",
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
+      "titleEn": "",
+      "brand": "راکوتن",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3940000,
+      "rrpPrice": 7570000,
+      "discountPercent": 48,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 22357
+        "count": 31799
       },
       "source": "digikala",
       "error": null
@@ -1735,32 +1760,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8676
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4545846",
-      "dkp": "4545846",
-      "url": "https://www.digikala.com/product/dkp-4545846/",
-      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "راکوتن",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5347000,
-      "rrpPrice": 7573000,
-      "discountPercent": 29,
-      "currency": "IRR",
-      "available": true,
-      "seller": "نوژانه",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 31786
+        "count": 8688
       },
       "source": "digikala",
       "error": null
@@ -1785,157 +1785,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13073
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20621503",
-      "dkp": "20621503",
-      "url": "https://www.digikala.com/product/dkp-20621503/",
-      "title": "سکه گرمی طلا 18 عیار ماربر مدل NM",
-      "titleEn": "",
-      "brand": "ماربر",
-      "category": "طلا و نقره",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8933800,
-      "rrpPrice": 9497400,
-      "discountPercent": 6,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سکه شیخ",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.6,
-        "count": 6260
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 414945000,
-      "rrpPrice": 432235000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2814
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:487232",
-      "dkp": "487232",
-      "url": "https://www.digikala.com/product/dkp-487232/",
-      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
-      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
-      "brand": "کاسپین",
-      "category": "خودرو و موتورسیکلت",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 34900000,
-      "rrpPrice": 36376000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.3,
-        "count": 4020
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:27875",
-      "dkp": "27875",
-      "url": "https://www.digikala.com/product/dkp-27875/",
-      "title": "فن هیتر پارس خزر مدل FH2000P",
-      "titleEn": "",
-      "brand": "پارس خزر",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 59882000,
-      "rrpPrice": 61105000,
-      "discountPercent": 2,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 25342
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 493000000,
-      "rrpPrice": 493000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سگالینو",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 1725
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13287099",
-      "dkp": "13287099",
-      "url": "https://www.digikala.com/product/dkp-13287099/",
-      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
-      "titleEn": "",
-      "brand": "کیو سی وای",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 32200000,
-      "rrpPrice": 32200000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 15224
+        "count": 13090
       },
       "source": "digikala",
       "error": null
@@ -1949,18 +1799,168 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 706000000,
-      "rrpPrice": 706000000,
-      "discountPercent": 0,
+      "price": 701671000,
+      "rrpPrice": 730349000,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
       "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1631
+        "count": 1635
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:27875",
+      "dkp": "27875",
+      "url": "https://www.digikala.com/product/dkp-27875/",
+      "title": "فن هیتر پارس خزر مدل FH2000P",
+      "titleEn": "",
+      "brand": "پارس خزر",
+      "category": "لوازم خانگی برقی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 65271000,
+      "rrpPrice": 66604000,
+      "discountPercent": 2,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 25366
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20621503",
+      "dkp": "20621503",
+      "url": "https://www.digikala.com/product/dkp-20621503/",
+      "title": "سکه گرمی طلا 18 عیار ماربر مدل NM",
+      "titleEn": "",
+      "brand": "ماربر",
+      "category": "طلا و نقره",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 9037600,
+      "rrpPrice": 9217400,
+      "discountPercent": 2,
+      "currency": "IRR",
+      "available": true,
+      "seller": "شهر طلای حجت",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.6,
+        "count": 6275
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 430000000,
+      "rrpPrice": 430000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "لوازما",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2824
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:487232",
+      "dkp": "487232",
+      "url": "https://www.digikala.com/product/dkp-487232/",
+      "title": "روغن موتور خودرو بنزینی کاسپین مدل SL 20W-50 Super Motor Oil حجم 4 لیتر",
+      "titleEn": "Caspian 20W-50 SL Car Engine Oil 4L",
+      "brand": "کاسپین",
+      "category": "خودرو و موتورسیکلت",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/b8578cd988970279b2eac3345e3f2581b9413cb6_1754892409.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 36376000,
+      "rrpPrice": 36376000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 4044
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 494000000,
+      "rrpPrice": 494000000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1730
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13287099",
+      "dkp": "13287099",
+      "url": "https://www.digikala.com/product/dkp-13287099/",
+      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
+      "titleEn": "",
+      "brand": "کیو سی وای",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 33700000,
+      "rrpPrice": 33700000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 15238
       },
       "source": "digikala",
       "error": null
@@ -1985,7 +1985,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11398
+        "count": 11409
       },
       "source": "digikala",
       "error": null
