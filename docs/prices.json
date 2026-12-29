@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-28T19:46:27.654Z",
+  "updatedAt": "2026-12-29T02:46:10.850Z",
   "usdRate": {
-    "usdToman": 294611,
-    "usdBestSellToman": 294650,
+    "usdToman": 294833,
+    "usdBestSellToman": 295100,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-28T19:45:58.464Z",
+    "updatedAt": "2026-12-29T02:45:40.974Z",
     "history": [
-      {
-        "date": "1405/08/19",
-        "rateToman": 259900
-      },
       {
         "date": "1405/08/20",
         "rateToman": 264070
@@ -165,6 +161,10 @@
       {
         "date": "1405/10/06",
         "rateToman": 285770
+      },
+      {
+        "date": "1405/10/07",
+        "rateToman": 289500
       }
     ]
   },
@@ -370,7 +370,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.1,
-        "count": 7830
+        "count": 7831
       },
       "source": "digikala",
       "error": null,
@@ -556,7 +556,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 4205
+        "count": 4207
       },
       "source": "digikala",
       "error": null,
@@ -742,19 +742,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45076
+        "count": 45081
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 31793000,
+      "minPrice": 32000000,
       "maxPrice": 44900000,
-      "avgPrice": 37947033,
+      "avgPrice": 38151767,
       "history": [
-        {
-          "t": "1405/09/07",
-          "p": 31793000,
-          "rrp": 38658000
-        },
         {
           "t": "1405/09/08",
           "p": 32000000,
@@ -897,6 +892,11 @@
         },
         {
           "t": "1405/10/06",
+          "p": 37935000,
+          "rrp": 44629000
+        },
+        {
+          "t": "1405/10/07",
           "p": 37935000,
           "rrp": 44629000
         }
@@ -1050,13 +1050,8 @@
       "error": null,
       "minPrice": 41780000,
       "maxPrice": 74500000,
-      "avgPrice": 67009255,
+      "avgPrice": 67392897,
       "history": [
-        {
-          "t": "1405/09/07",
-          "p": 55500000,
-          "rrp": 83621000
-        },
         {
           "t": "1405/09/08",
           "p": 55500000,
@@ -1203,7 +1198,7 @@
           "rrp": 89699000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/07",
           "p": 74000000,
           "rrp": 74000000
         }
@@ -1230,19 +1225,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55097
+        "count": 55101
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
       "maxPrice": 8500000,
-      "avgPrice": 6985632,
+      "avgPrice": 7051853,
       "history": [
-        {
-          "t": "1405/09/07",
-          "p": 4999000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/08",
           "p": 4999000,
@@ -1389,7 +1379,7 @@
           "rrp": 14686000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/07",
           "p": 6902400,
           "rrp": 14686000
         }
@@ -1416,19 +1406,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1758
+        "count": 1760
       },
       "source": "digikala",
       "error": null,
       "minPrice": 15000000,
       "maxPrice": 17970000,
-      "avgPrice": 15755794,
+      "avgPrice": 15749987,
       "history": [
-        {
-          "t": "1405/09/07",
-          "p": 15770000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/09/08",
           "p": 15770000,
@@ -1575,6 +1560,11 @@
           "rrp": 45000000
         },
         {
+          "t": "1405/10/07",
+          "p": 15590000,
+          "rrp": 45000000
+        },
+        {
           "t": "اکنون",
           "p": 15750000,
           "rrp": 45000000
@@ -1610,7 +1600,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 19940
+        "count": 19946
       },
       "source": "digikala",
       "error": null
@@ -1624,7 +1614,7 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 733400,
+      "price": 718800,
       "rrpPrice": 2574000,
       "discountPercent": 72,
       "currency": "IRR",
@@ -1635,7 +1625,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20343
+        "count": 20350
       },
       "source": "digikala",
       "error": null
@@ -1649,18 +1639,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3100000,
+      "price": 2900000,
       "rrpPrice": 7920000,
-      "discountPercent": 61,
+      "discountPercent": 63,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "آریاکده طهران",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 21282
+        "count": 21290
       },
       "source": "digikala",
       "error": null
@@ -1674,7 +1664,7 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2804000,
+      "price": 2815800,
       "rrpPrice": 6420000,
       "discountPercent": 56,
       "currency": "IRR",
@@ -1685,7 +1675,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 26992
+        "count": 27010
       },
       "source": "digikala",
       "error": null
@@ -1749,18 +1739,18 @@
       "brand": "ویتالیر",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbde703b381162c8471c8bcb47bf77553d379045_1754252367.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2616400,
-      "rrpPrice": 4220000,
-      "discountPercent": 38,
+      "price": 3480000,
+      "rrpPrice": 5800000,
+      "discountPercent": 40,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8688
+        "count": 8692
       },
       "source": "digikala",
       "error": null
@@ -1785,7 +1775,57 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13090
+        "count": 13092
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 413869000,
+      "rrpPrice": 431113000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2826
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 475650000,
+      "rrpPrice": 495468000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 1731
       },
       "source": "digikala",
       "error": null
@@ -1799,7 +1839,7 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 701671000,
+      "price": 701371000,
       "rrpPrice": 730349000,
       "discountPercent": 4,
       "currency": "IRR",
@@ -1810,7 +1850,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 1635
+        "count": 1636
       },
       "source": "digikala",
       "error": null
@@ -1835,7 +1875,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25366
+        "count": 25369
       },
       "source": "digikala",
       "error": null
@@ -1860,32 +1900,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 6275
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 430000000,
-      "rrpPrice": 430000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "لوازما",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2824
+        "count": 6280
       },
       "source": "digikala",
       "error": null
@@ -1910,32 +1925,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 4044
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20110012",
-      "dkp": "20110012",
-      "url": "https://www.digikala.com/product/dkp-20110012/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 494000000,
-      "rrpPrice": 494000000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "اسمارت تکنولوژی قشم",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 1730
+        "count": 4049
       },
       "source": "digikala",
       "error": null
@@ -1960,7 +1950,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15238
+        "count": 15240
       },
       "source": "digikala",
       "error": null
@@ -1985,7 +1975,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11409
+        "count": 11414
       },
       "source": "digikala",
       "error": null
