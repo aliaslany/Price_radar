@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T13:01:44.628Z",
+  "updatedAt": "2026-12-30T20:22:14.171Z",
   "usdRate": {
-    "usdToman": 299276,
-    "usdBestSellToman": 299496,
+    "usdToman": 301723,
+    "usdBestSellToman": 301726,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-30T13:01:22.342Z",
+    "updatedAt": "2026-12-30T20:21:50.646Z",
     "history": [
       {
         "date": "1405/08/21",
@@ -359,15 +359,15 @@
       "brand": "لافارر",
       "category": "تقویت کننده مو",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f31c87996cb8fe8f02b4f69734e3dd568a7d4af3_1785508981.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 13770000,
+      "price": 11475000,
       "rrpPrice": 22950000,
-      "discountPercent": 40,
+      "discountPercent": 50,
       "currency": "IRR",
       "available": true,
       "seller": "تجارت الکترونیک امید",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.1,
         "count": 7833
@@ -376,7 +376,7 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 11704500,
+      "avgPrice": 11697097,
       "history": [
         {
           "t": "1405/09/09",
@@ -527,6 +527,11 @@
           "t": "1405/10/08",
           "p": 13770000,
           "rrp": 22950000
+        },
+        {
+          "t": "اکنون",
+          "p": 11475000,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -540,8 +545,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 33790000,
-      "rrpPrice": 39752000,
+      "price": 33644000,
+      "rrpPrice": 39581000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -551,13 +556,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4218
+        "count": 4220
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30569000,
-      "maxPrice": 33790000,
-      "avgPrice": 31458032,
+      "maxPrice": 33644000,
+      "avgPrice": 31453323,
       "history": [
         {
           "t": "1405/09/09",
@@ -711,8 +716,8 @@
         },
         {
           "t": "اکنون",
-          "p": 33790000,
-          "rrp": 39752000
+          "p": 33644000,
+          "rrp": 39581000
         }
       ],
       "stale": false
@@ -726,24 +731,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 37016000,
-      "rrpPrice": 43548000,
+      "price": 36890000,
+      "rrpPrice": 43400000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45119
+        "count": 45129
       },
       "source": "digikala",
       "error": null,
       "minPrice": 35900000,
       "maxPrice": 44800000,
-      "avgPrice": 39601710,
+      "avgPrice": 39597645,
       "history": [
         {
           "t": "1405/09/09",
@@ -897,8 +902,8 @@
         },
         {
           "t": "اکنون",
-          "p": 37016000,
-          "rrp": 43548000
+          "p": 36890000,
+          "rrp": 43400000
         }
       ],
       "stale": false
@@ -1229,24 +1234,24 @@
       "brand": "مای",
       "category": "کرم ضد آفتاب",
       "image": "https://dkstatics-public.digikala.com/digikala-products/4f9e4d4972d7878c553096e7456e2ee1d1da4bed_1754245493.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 11014500,
+      "price": 9105300,
       "rrpPrice": 14686000,
-      "discountPercent": 25,
+      "discountPercent": 38,
       "currency": "IRR",
       "available": true,
-      "seller": "آنیلیا شاپ",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "seller": "گلد آفر",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55139
+        "count": 55149
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
-      "maxPrice": 11014500,
-      "avgPrice": 7241081,
+      "maxPrice": 9105300,
+      "avgPrice": 7179494,
       "history": [
         {
           "t": "1405/09/09",
@@ -1400,7 +1405,7 @@
         },
         {
           "t": "اکنون",
-          "p": 11014500,
+          "p": 9105300,
           "rrp": 14686000
         }
       ],
@@ -1426,7 +1431,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 1772
+        "count": 1777
       },
       "source": "digikala",
       "error": null,
@@ -1604,9 +1609,9 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 654500,
+      "price": 658000,
       "rrpPrice": 2574000,
-      "discountPercent": 75,
+      "discountPercent": 74,
       "currency": "IRR",
       "available": true,
       "seller": "بهدارو رسان",
@@ -1615,7 +1620,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20408
+        "count": 20430
       },
       "source": "digikala",
       "error": null
@@ -1640,7 +1645,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20058
+        "count": 20091
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3150000,
+      "rrpPrice": 10120000,
+      "discountPercent": 69,
+      "currency": "IRR",
+      "available": true,
+      "seller": "داروخانه مکمل کده",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 21389
       },
       "source": "digikala",
       "error": null
@@ -1654,7 +1684,7 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/fc58549f249907e312f1efb77cbd207506c2343b_1683632029.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2736500,
+      "price": 2726600,
       "rrpPrice": 6600000,
       "discountPercent": 59,
       "currency": "IRR",
@@ -1665,7 +1695,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 6860
+        "count": 6862
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8423381",
+      "dkp": "8423381",
+      "url": "https://www.digikala.com/product/dkp-8423381/",
+      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4290000,
+      "rrpPrice": 9900000,
+      "discountPercent": 57,
+      "currency": "IRR",
+      "available": true,
+      "seller": "مشهد فارمسی",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 10286
       },
       "source": "digikala",
       "error": null
@@ -1679,7 +1734,7 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2827100,
+      "price": 2833300,
       "rrpPrice": 6420000,
       "discountPercent": 56,
       "currency": "IRR",
@@ -1690,7 +1745,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27127
+        "count": 27161
       },
       "source": "digikala",
       "error": null
@@ -1715,57 +1770,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45374
+        "count": 45382
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "id": "digikala:4545846",
+      "dkp": "4545846",
+      "url": "https://www.digikala.com/product/dkp-4545846/",
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
       "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5490000,
-      "rrpPrice": 10120000,
-      "discountPercent": 46,
+      "brand": "راکوتن",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3900000,
+      "rrpPrice": 7570000,
+      "discountPercent": 48,
       "currency": "IRR",
       "available": true,
-      "seller": "هلثی فارما",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "شگفت‌انگیز سفارشی",
+      "seller": "دیجی‌کالا",
+      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
+      "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
-        "rate": 4.5,
-        "count": 21368
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8423381",
-      "dkp": "8423381",
-      "url": "https://www.digikala.com/product/dkp-8423381/",
-      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5700000,
-      "rrpPrice": 9900000,
-      "discountPercent": 42,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهفام دارو",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 10271
+        "rate": 4.4,
+        "count": 31838
       },
       "source": "digikala",
       "error": null
@@ -1790,32 +1820,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8724
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4545846",
-      "dkp": "4545846",
-      "url": "https://www.digikala.com/product/dkp-4545846/",
-      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
-      "titleEn": "",
-      "brand": "راکوتن",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d62215d2ed8d71a057f3242923b51465205326af_1754244443.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5301100,
-      "rrpPrice": 7570000,
-      "discountPercent": 30,
-      "currency": "IRR",
-      "available": true,
-      "seller": "آنیلیا شاپ",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 31829
+        "count": 8735
       },
       "source": "digikala",
       "error": null
@@ -1829,18 +1834,18 @@
       "brand": "کالیستا",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e9fc5f500d4cbe714825b963cb0305d291b73c3_1635866190.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 9109000,
+      "price": 8210200,
       "rrpPrice": 12631100,
-      "discountPercent": 28,
+      "discountPercent": 35,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "seller": "گلد آفر",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21696
+        "count": 21717
       },
       "source": "digikala",
       "error": null
@@ -1854,18 +1859,43 @@
       "brand": "انکر",
       "category": "کالای دیجیتال",
       "image": "https://dkstatics-public.digikala.com/digikala-products/f0cc2b8d3d94b3256c2fd82437900fbe7461fc0d_1786571878.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 49617000,
-      "rrpPrice": 58372000,
+      "price": 49990000,
+      "rrpPrice": 58820000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
+      "warranty": "گارانتی 18 ماهه ایستا",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.4,
+        "count": 13145
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4531896",
+      "dkp": "4531896",
+      "url": "https://www.digikala.com/product/dkp-4531896/",
+      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
+      "titleEn": "",
+      "brand": "آیلت",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3519000,
+      "rrpPrice": 3910000,
+      "discountPercent": 10,
+      "currency": "IRR",
+      "available": true,
+      "seller": "سایت سرای کالا",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 13136
+        "rate": 4.2,
+        "count": 11459
       },
       "source": "digikala",
       "error": null
@@ -1890,32 +1920,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 6313
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 412014000,
-      "rrpPrice": 429181000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2844
+        "count": 6328
       },
       "source": "digikala",
       "error": null
@@ -1929,9 +1934,9 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 65271000,
+      "price": 64212000,
       "rrpPrice": 66604000,
-      "discountPercent": 2,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1940,7 +1945,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25408
+        "count": 25416
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 429980000,
+      "rrpPrice": 429980000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آزاد ارتباط",
+      "warranty": "گارانتی 18 ماهه اندیشه مبین راتا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2852
       },
       "source": "digikala",
       "error": null
@@ -1965,32 +1995,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15260
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4531896",
-      "dkp": "4531896",
-      "url": "https://www.digikala.com/product/dkp-4531896/",
-      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
-      "titleEn": "",
-      "brand": "آیلت",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3478000,
-      "rrpPrice": 3478000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": " سی سی",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 11447
+        "count": 15265
       },
       "source": "digikala",
       "error": null
