@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-12-31T16:38:31.985Z",
+  "updatedAt": "2026-12-31T22:28:53.938Z",
   "usdRate": {
-    "usdToman": 303391,
-    "usdBestSellToman": 303593,
+    "usdToman": 303166,
+    "usdBestSellToman": 303168,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-31T16:38:07.664Z",
+    "updatedAt": "2026-12-31T22:28:27.934Z",
     "history": [
-      {
-        "date": "1405/08/23",
-        "rateToman": 269900
-      },
       {
         "date": "1405/08/24",
         "rateToman": 265805
@@ -165,6 +161,10 @@
       {
         "date": "1405/10/09",
         "rateToman": 293500
+      },
+      {
+        "date": "1405/10/10",
+        "rateToman": 294940
       }
     ]
   },
@@ -540,8 +540,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/431635a681fa279daf72dce2c60d9530eb71859d_1786571882.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 33644000,
-      "rrpPrice": 39581000,
+      "price": 34532000,
+      "rrpPrice": 40625000,
       "discountPercent": 15,
       "currency": "IRR",
       "available": true,
@@ -551,13 +551,13 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4223
+        "count": 4225
       },
       "source": "digikala",
       "error": null,
       "minPrice": 30569000,
-      "maxPrice": 33644000,
-      "avgPrice": 31499161,
+      "maxPrice": 34532000,
+      "avgPrice": 31527806,
       "history": [
         {
           "t": "1405/09/10",
@@ -711,8 +711,8 @@
         },
         {
           "t": "اکنون",
-          "p": 33644000,
-          "rrp": 39581000
+          "p": 34532000,
+          "rrp": 40625000
         }
       ],
       "stale": false
@@ -737,19 +737,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45143
+        "count": 45149
       },
       "source": "digikala",
       "error": null,
       "minPrice": 35900000,
       "maxPrice": 44800000,
-      "avgPrice": 39843129,
+      "avgPrice": 39956032,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 36500000,
-          "rrp": 36500000
-        },
         {
           "t": "1405/09/11",
           "p": 36500000,
@@ -896,6 +891,11 @@
           "rrp": 43600000
         },
         {
+          "t": "1405/10/10",
+          "p": 40000000,
+          "rrp": 40000000
+        },
+        {
           "t": "اکنون",
           "p": 36890000,
           "rrp": 43400000
@@ -923,7 +923,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 228
+        "count": 229
       },
       "source": "digikala",
       "error": null,
@@ -1048,12 +1048,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 79980000,
-      "rrpPrice": 79980000,
+      "price": 77800000,
+      "rrpPrice": 77800000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "داده پردازان نور",
+      "seller": "پارسا سیستم همدان",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1064,8 +1064,8 @@
       "source": "digikala",
       "error": null,
       "minPrice": 41780000,
-      "maxPrice": 79980000,
-      "avgPrice": 69031190,
+      "maxPrice": 77800000,
+      "avgPrice": 68960868,
       "history": [
         {
           "t": "1405/09/10",
@@ -1219,8 +1219,8 @@
         },
         {
           "t": "اکنون",
-          "p": 79980000,
-          "rrp": 79980000
+          "p": 77800000,
+          "rrp": 77800000
         }
       ],
       "stale": false
@@ -1245,7 +1245,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55165
+        "count": 55176
       },
       "source": "digikala",
       "error": null,
@@ -1426,7 +1426,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 1784
+        "count": 1787
       },
       "source": "digikala",
       "error": null,
@@ -1609,18 +1609,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1500000,
+      "price": 1480000,
       "rrpPrice": 5720000,
       "discountPercent": 74,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
-      "warranty": "تاریخ انقضا بین سه تا شش ماه",
-      "badge": "",
-      "isIncredible": false,
+      "seller": "فارماکده طهران",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 20155
+        "count": 20179
       },
       "source": "digikala",
       "error": null
@@ -1634,9 +1634,9 @@
       "brand": "هلث اید",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 671400,
+      "price": 690400,
       "rrpPrice": 2574000,
-      "discountPercent": 74,
+      "discountPercent": 73,
       "currency": "IRR",
       "available": true,
       "seller": "بهدارو رسان",
@@ -1645,7 +1645,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20472
+        "count": 20481
       },
       "source": "digikala",
       "error": null
@@ -1659,18 +1659,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2850000,
+      "price": 3000000,
       "rrpPrice": 10120000,
-      "discountPercent": 72,
+      "discountPercent": 70,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
+      "seller": "داروخانه مکمل کده",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 21430
+        "count": 21447
       },
       "source": "digikala",
       "error": null
@@ -1695,7 +1695,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10313
+        "count": 10322
       },
       "source": "digikala",
       "error": null
@@ -1709,9 +1709,9 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2848400,
+      "price": 2866900,
       "rrpPrice": 6420000,
-      "discountPercent": 56,
+      "discountPercent": 55,
       "currency": "IRR",
       "available": true,
       "seller": "بهدارو رسان",
@@ -1720,32 +1720,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27221
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4012333",
-      "dkp": "4012333",
-      "url": "https://www.digikala.com/product/dkp-4012333/",
-      "title": "تونر پاک کننده صورت لافارر مدل مولتی اکتیو مناسب پوست های چرب و مختلط حجم 170 میلی لیتر",
-      "titleEn": "",
-      "brand": "لافارر",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/d17d7f933f4f7418d7d8debbb9b403d3fb9d466f_1794490762.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3947500,
-      "rrpPrice": 7895000,
-      "discountPercent": 50,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.4,
-        "count": 45397
+        "count": 27245
       },
       "source": "digikala",
       "error": null
@@ -1770,7 +1745,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 31861
+        "count": 31873
       },
       "source": "digikala",
       "error": null
@@ -1795,7 +1770,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8751
+        "count": 8757
       },
       "source": "digikala",
       "error": null
@@ -1820,7 +1795,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21734
+        "count": 21751
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4012333",
+      "dkp": "4012333",
+      "url": "https://www.digikala.com/product/dkp-4012333/",
+      "title": "تونر پاک کننده صورت لافارر مدل مولتی اکتیو مناسب پوست های چرب و مختلط حجم 170 میلی لیتر",
+      "titleEn": "",
+      "brand": "لافارر",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/d17d7f933f4f7418d7d8debbb9b403d3fb9d466f_1794490762.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5966000,
+      "rrpPrice": 7895000,
+      "discountPercent": 24,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی سلامت فیزیکی کالا",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 45402
       },
       "source": "digikala",
       "error": null
@@ -1845,7 +1845,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13160
+        "count": 13165
       },
       "source": "digikala",
       "error": null
@@ -1859,9 +1859,9 @@
       "brand": "ماربر",
       "category": "طلا و نقره",
       "image": "https://dkstatics-public.digikala.com/digikala-products/5f7a62bf6ebf61acae399810e46b15b4d349c718_1759901934.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 8891000,
-      "rrpPrice": 9359300,
-      "discountPercent": 5,
+      "price": 8817200,
+      "rrpPrice": 9351000,
+      "discountPercent": 6,
       "currency": "IRR",
       "available": true,
       "seller": "شهر طلای حجت",
@@ -1870,7 +1870,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 6355
+        "count": 6360
       },
       "source": "digikala",
       "error": null
@@ -1884,7 +1884,7 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 64160000,
+      "price": 64071000,
       "rrpPrice": 66604000,
       "discountPercent": 4,
       "currency": "IRR",
@@ -1895,7 +1895,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25439
+        "count": 25451
       },
       "source": "digikala",
       "error": null
@@ -1920,7 +1920,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2866
+        "count": 2868
       },
       "source": "digikala",
       "error": null
@@ -1945,32 +1945,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15275
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20490694",
-      "dkp": "20490694",
-      "url": "https://www.digikala.com/product/dkp-20490694/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
-      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 736990000,
-      "rrpPrice": 736990000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.4,
-        "count": 1658
+        "count": 15282
       },
       "source": "digikala",
       "error": null
@@ -1996,6 +1971,31 @@
       "rating": {
         "rate": 4.3,
         "count": 1754
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4531896",
+      "dkp": "4531896",
+      "url": "https://www.digikala.com/product/dkp-4531896/",
+      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
+      "titleEn": "",
+      "brand": "آیلت",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3420000,
+      "rrpPrice": 3420000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "کیلین استور",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 11490
       },
       "source": "digikala",
       "error": null
