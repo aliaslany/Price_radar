@@ -1,170 +1,170 @@
 {
-  "updatedAt": "2026-12-30T20:22:14.171Z",
+  "updatedAt": "2026-12-31T01:13:41.144Z",
   "usdRate": {
-    "usdToman": 301723,
-    "usdBestSellToman": 301726,
+    "usdToman": 302183,
+    "usdBestSellToman": 302300,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-30T20:21:50.646Z",
+    "updatedAt": "2026-12-31T01:13:14.645Z",
     "history": [
       {
-        "date": "1405/08/21",
-        "rateToman": 266900
-      },
-      {
-        "date": "1405/08/23",
+        "date": "2026-11-14",
         "rateToman": 269900
       },
       {
-        "date": "1405/08/24",
+        "date": "2026-11-15",
         "rateToman": 265805
       },
       {
-        "date": "1405/08/25",
+        "date": "2026-11-16",
         "rateToman": 268705
       },
       {
-        "date": "1405/08/26",
+        "date": "2026-11-17",
         "rateToman": 266710
       },
       {
-        "date": "1405/08/27",
+        "date": "2026-11-18",
         "rateToman": 266330
       },
       {
-        "date": "1405/08/28",
+        "date": "2026-11-19",
         "rateToman": 269970
       },
       {
-        "date": "1405/08/30",
+        "date": "2026-11-21",
         "rateToman": 268960
       },
       {
-        "date": "1405/09/01",
+        "date": "2026-11-22",
         "rateToman": 267375
       },
       {
-        "date": "1405/09/02",
+        "date": "2026-11-23",
         "rateToman": 270970
       },
       {
-        "date": "1405/09/03",
+        "date": "2026-11-24",
         "rateToman": 283890
       },
       {
-        "date": "1405/09/04",
+        "date": "2026-11-25",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/05",
+        "date": "2026-11-26",
         "rateToman": 292890
       },
       {
-        "date": "1405/09/07",
+        "date": "2026-11-28",
         "rateToman": 298700
       },
       {
-        "date": "1405/09/08",
+        "date": "2026-11-29",
         "rateToman": 298970
       },
       {
-        "date": "1405/09/09",
+        "date": "2026-11-30",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/10",
+        "date": "2026-12-01",
         "rateToman": 295021
       },
       {
-        "date": "1405/09/11",
+        "date": "2026-12-02",
         "rateToman": 295000
       },
       {
-        "date": "1405/09/12",
+        "date": "2026-12-03",
         "rateToman": 294050
       },
       {
-        "date": "1405/09/14",
+        "date": "2026-12-05",
         "rateToman": 294000
       },
       {
-        "date": "1405/09/15",
+        "date": "2026-12-06",
         "rateToman": 292500
       },
       {
-        "date": "1405/09/16",
+        "date": "2026-12-07",
         "rateToman": 290920
       },
       {
-        "date": "1405/09/17",
+        "date": "2026-12-08",
         "rateToman": 289500
       },
       {
-        "date": "1405/09/18",
+        "date": "2026-12-09",
         "rateToman": 291100
       },
       {
-        "date": "1405/09/19",
+        "date": "2026-12-10",
         "rateToman": 291000
       },
       {
-        "date": "1405/09/21",
+        "date": "2026-12-12",
         "rateToman": 287750
       },
       {
-        "date": "1405/09/22",
+        "date": "2026-12-13",
         "rateToman": 288500
       },
       {
-        "date": "1405/09/23",
+        "date": "2026-12-14",
         "rateToman": 285200
       },
       {
-        "date": "1405/09/24",
+        "date": "2026-12-15",
         "rateToman": 285500
       },
       {
-        "date": "1405/09/25",
+        "date": "2026-12-16",
         "rateToman": 287500
       },
       {
-        "date": "1405/09/26",
+        "date": "2026-12-17",
         "rateToman": 286500
       },
       {
-        "date": "1405/09/28",
+        "date": "2026-12-19",
         "rateToman": 287500
       },
       {
-        "date": "1405/09/29",
+        "date": "2026-12-20",
         "rateToman": 287290
       },
       {
-        "date": "1405/09/30",
+        "date": "2026-12-21",
         "rateToman": 290090
       },
       {
-        "date": "1405/10/01",
+        "date": "2026-12-22",
         "rateToman": 289500
       },
       {
-        "date": "1405/10/03",
+        "date": "2026-12-24",
         "rateToman": 289710
       },
       {
-        "date": "1405/10/05",
+        "date": "2026-12-26",
         "rateToman": 286200
       },
       {
-        "date": "1405/10/06",
+        "date": "2026-12-27",
         "rateToman": 285770
       },
       {
-        "date": "1405/10/07",
+        "date": "2026-12-28",
         "rateToman": 289500
       },
       {
-        "date": "1405/10/08",
+        "date": "2026-12-29",
         "rateToman": 290700
+      },
+      {
+        "date": "2026-12-30",
+        "rateToman": 293500
       }
     ]
   },
@@ -195,13 +195,8 @@
       "error": null,
       "minPrice": 21945000,
       "maxPrice": 23210000,
-      "avgPrice": 22995500,
+      "avgPrice": 23037667,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 21945000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/10",
           "p": 21945000,
@@ -346,6 +341,11 @@
           "t": "1405/10/08",
           "p": 23210000,
           "rrp": 23210000
+        },
+        {
+          "t": "1405/10/09",
+          "p": 23210000,
+          "rrp": 23210000
         }
       ],
       "stale": false
@@ -376,13 +376,8 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 11697097,
+      "avgPrice": 11592000,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 14850000,
-          "rrp": 14850000
-        },
         {
           "t": "1405/09/10",
           "p": 8167500,
@@ -529,7 +524,7 @@
           "rrp": 22950000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/09",
           "p": 11475000,
           "rrp": 22950000
         }
@@ -562,13 +557,8 @@
       "error": null,
       "minPrice": 30569000,
       "maxPrice": 33644000,
-      "avgPrice": 31453323,
+      "avgPrice": 31499161,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 30569000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/10",
           "p": 30569000,
@@ -715,6 +705,11 @@
           "rrp": 30900000
         },
         {
+          "t": "1405/10/09",
+          "p": 31990000,
+          "rrp": 31990000
+        },
+        {
           "t": "اکنون",
           "p": 33644000,
           "rrp": 39581000
@@ -742,19 +737,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45129
+        "count": 45130
       },
       "source": "digikala",
       "error": null,
       "minPrice": 35900000,
       "maxPrice": 44800000,
-      "avgPrice": 39597645,
+      "avgPrice": 39843129,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 35990000,
-          "rrp": 43900000
-        },
         {
           "t": "1405/09/10",
           "p": 36500000,
@@ -901,6 +891,11 @@
           "rrp": 40000000
         },
         {
+          "t": "1405/10/09",
+          "p": 43600000,
+          "rrp": 43600000
+        },
+        {
           "t": "اکنون",
           "p": 36890000,
           "rrp": 43400000
@@ -934,7 +929,7 @@
       "error": null,
       "minPrice": 49528100,
       "maxPrice": 62590000,
-      "avgPrice": 61105955,
+      "avgPrice": 61027600,
       "history": [
         {
           "t": "1405/09/20",
@@ -1028,6 +1023,11 @@
         },
         {
           "t": "1405/10/08",
+          "p": 59460500,
+          "rrp": 62590000
+        },
+        {
+          "t": "1405/10/09",
           "p": 59460500,
           "rrp": 62590000
         },
@@ -1420,15 +1420,15 @@
       "brand": "متفرقه",
       "category": "کفش ورزشی زنانه و مردانه",
       "image": "https://dkstatics-public.digikala.com/digikala-products/1583357fe205bfc91950f3c7bc1b3544dcd11f16_1794830987.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 15750000,
+      "price": 15490000,
       "rrpPrice": 45000000,
-      "discountPercent": 65,
+      "discountPercent": 66,
       "currency": "IRR",
       "available": true,
       "seller": "گنگول",
       "warranty": "گارانتی سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 3.8,
         "count": 1777
@@ -1437,13 +1437,8 @@
       "error": null,
       "minPrice": 15000000,
       "maxPrice": 17970000,
-      "avgPrice": 15749320,
+      "avgPrice": 15740310,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 15770000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/09/10",
           "p": 15770000,
@@ -1588,6 +1583,16 @@
           "t": "1405/10/08",
           "p": 15750000,
           "rrp": 45000000
+        },
+        {
+          "t": "1405/10/09",
+          "p": 15750000,
+          "rrp": 45000000
+        },
+        {
+          "t": "اکنون",
+          "p": 15490000,
+          "rrp": 45000000
         }
       ],
       "stale": false
@@ -1601,26 +1606,26 @@
   ],
   "trending": [
     {
-      "id": "digikala:3536523",
-      "dkp": "3536523",
-      "url": "https://www.digikala.com/product/dkp-3536523/",
-      "title": "قرص ویتامین د 3 Health اید بسته 30 عددی",
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
       "titleEn": "",
-      "brand": "هلث اید",
+      "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 658000,
-      "rrpPrice": 2574000,
-      "discountPercent": 74,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2206900,
+      "rrpPrice": 10120000,
+      "discountPercent": 78,
       "currency": "IRR",
       "available": true,
-      "seller": "بهدارو رسان",
+      "seller": "مکس  مکمل",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.4,
-        "count": 20430
+        "rate": 4.5,
+        "count": 21395
       },
       "source": "digikala",
       "error": null
@@ -1634,43 +1639,43 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/c64720f4446aa94b873dab4ae35091bc3f0fcc22_1637680139.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 1690000,
+      "price": 1500000,
       "rrpPrice": 5720000,
-      "discountPercent": 70,
+      "discountPercent": 74,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "seller": "آریاکده طهران",
+      "warranty": "تاریخ انقضا بین سه تا شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20091
+        "count": 20097
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "id": "digikala:3536523",
+      "dkp": "3536523",
+      "url": "https://www.digikala.com/product/dkp-3536523/",
+      "title": "قرص ویتامین د 3 Health اید بسته 30 عددی",
       "titleEn": "",
-      "brand": "یوروویتال",
+      "brand": "هلث اید",
       "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3150000,
-      "rrpPrice": 10120000,
-      "discountPercent": 69,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/c2db653cfabe404e1d0225ac31ffb68853ff7d31_1602596054.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 669800,
+      "rrpPrice": 2574000,
+      "discountPercent": 74,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 21389
+        "rate": 4.4,
+        "count": 20434
       },
       "source": "digikala",
       "error": null
@@ -1695,32 +1700,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 6862
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8423381",
-      "dkp": "8423381",
-      "url": "https://www.digikala.com/product/dkp-8423381/",
-      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 4290000,
-      "rrpPrice": 9900000,
-      "discountPercent": 57,
-      "currency": "IRR",
-      "available": true,
-      "seller": "مشهد فارمسی",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
-      "rating": {
-        "rate": 4.5,
-        "count": 10286
+        "count": 6864
       },
       "source": "digikala",
       "error": null
@@ -1734,7 +1714,7 @@
       "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/bbd607ee3a612dda2baaf12ef62a8ff2dc8a83fa_1602004475.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2833300,
+      "price": 2842700,
       "rrpPrice": 6420000,
       "discountPercent": 56,
       "currency": "IRR",
@@ -1745,7 +1725,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27161
+        "count": 27165
       },
       "source": "digikala",
       "error": null
@@ -1770,7 +1750,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45382
+        "count": 45385
       },
       "source": "digikala",
       "error": null
@@ -1795,7 +1775,32 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 31838
+        "count": 31840
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8423381",
+      "dkp": "8423381",
+      "url": "https://www.digikala.com/product/dkp-8423381/",
+      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 5620000,
+      "rrpPrice": 9900000,
+      "discountPercent": 43,
+      "currency": "IRR",
+      "available": true,
+      "seller": "بهفام دارو",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.5,
+        "count": 10290
       },
       "source": "digikala",
       "error": null
@@ -1820,7 +1825,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8735
+        "count": 8738
       },
       "source": "digikala",
       "error": null
@@ -1845,7 +1850,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21717
+        "count": 21719
       },
       "source": "digikala",
       "error": null
@@ -1865,37 +1870,12 @@
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه ایستا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "پیشنهاد شگفت انگیز",
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13145
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:4531896",
-      "dkp": "4531896",
-      "url": "https://www.digikala.com/product/dkp-4531896/",
-      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
-      "titleEn": "",
-      "brand": "آیلت",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3519000,
-      "rrpPrice": 3910000,
-      "discountPercent": 10,
-      "currency": "IRR",
-      "available": true,
-      "seller": "سایت سرای کالا",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.2,
-        "count": 11459
+        "count": 13146
       },
       "source": "digikala",
       "error": null
@@ -1920,32 +1900,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 6328
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:27875",
-      "dkp": "27875",
-      "url": "https://www.digikala.com/product/dkp-27875/",
-      "title": "فن هیتر پارس خزر مدل FH2000P",
-      "titleEn": "",
-      "brand": "پارس خزر",
-      "category": "لوازم خانگی برقی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 64212000,
-      "rrpPrice": 66604000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 24 ماهه پارس خزر",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 25416
+        "count": 6330
       },
       "source": "digikala",
       "error": null
@@ -1959,18 +1914,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 429980000,
-      "rrpPrice": 429980000,
-      "discountPercent": 0,
+      "price": 414050000,
+      "rrpPrice": 431302000,
+      "discountPercent": 4,
       "currency": "IRR",
       "available": true,
-      "seller": "آزاد ارتباط",
-      "warranty": "گارانتی 18 ماهه اندیشه مبین راتا",
-      "badge": "",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 2852
+        "count": 2854
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:27875",
+      "dkp": "27875",
+      "url": "https://www.digikala.com/product/dkp-27875/",
+      "title": "فن هیتر پارس خزر مدل FH2000P",
+      "titleEn": "",
+      "brand": "پارس خزر",
+      "category": "لوازم خانگی برقی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 64160000,
+      "rrpPrice": 66604000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 24 ماهه پارس خزر",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 25417
       },
       "source": "digikala",
       "error": null
@@ -1995,7 +1975,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15265
+        "count": 15268
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:4531896",
+      "dkp": "4531896",
+      "url": "https://www.digikala.com/product/dkp-4531896/",
+      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
+      "titleEn": "",
+      "brand": "آیلت",
+      "category": "آرایشی و بهداشتی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 3510000,
+      "rrpPrice": 3510000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": " سی سی",
+      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.2,
+        "count": 11463
       },
       "source": "digikala",
       "error": null
