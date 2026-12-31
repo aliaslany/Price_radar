@@ -1,169 +1,169 @@
 {
-  "updatedAt": "2026-12-31T01:13:41.144Z",
+  "updatedAt": "2026-12-31T08:20:33.651Z",
   "usdRate": {
-    "usdToman": 302183,
-    "usdBestSellToman": 302300,
+    "usdToman": 302667,
+    "usdBestSellToman": 302650,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-31T01:13:14.645Z",
+    "updatedAt": "2026-12-31T08:20:09.744Z",
     "history": [
       {
-        "date": "2026-11-14",
+        "date": "1405/08/23",
         "rateToman": 269900
       },
       {
-        "date": "2026-11-15",
+        "date": "1405/08/24",
         "rateToman": 265805
       },
       {
-        "date": "2026-11-16",
+        "date": "1405/08/25",
         "rateToman": 268705
       },
       {
-        "date": "2026-11-17",
+        "date": "1405/08/26",
         "rateToman": 266710
       },
       {
-        "date": "2026-11-18",
+        "date": "1405/08/27",
         "rateToman": 266330
       },
       {
-        "date": "2026-11-19",
+        "date": "1405/08/28",
         "rateToman": 269970
       },
       {
-        "date": "2026-11-21",
+        "date": "1405/08/30",
         "rateToman": 268960
       },
       {
-        "date": "2026-11-22",
+        "date": "1405/09/01",
         "rateToman": 267375
       },
       {
-        "date": "2026-11-23",
+        "date": "1405/09/02",
         "rateToman": 270970
       },
       {
-        "date": "2026-11-24",
+        "date": "1405/09/03",
         "rateToman": 283890
       },
       {
-        "date": "2026-11-25",
+        "date": "1405/09/04",
         "rateToman": 292890
       },
       {
-        "date": "2026-11-26",
+        "date": "1405/09/05",
         "rateToman": 292890
       },
       {
-        "date": "2026-11-28",
+        "date": "1405/09/07",
         "rateToman": 298700
       },
       {
-        "date": "2026-11-29",
+        "date": "1405/09/08",
         "rateToman": 298970
       },
       {
-        "date": "2026-11-30",
+        "date": "1405/09/09",
         "rateToman": 295000
       },
       {
-        "date": "2026-12-01",
+        "date": "1405/09/10",
         "rateToman": 295021
       },
       {
-        "date": "2026-12-02",
+        "date": "1405/09/11",
         "rateToman": 295000
       },
       {
-        "date": "2026-12-03",
+        "date": "1405/09/12",
         "rateToman": 294050
       },
       {
-        "date": "2026-12-05",
+        "date": "1405/09/14",
         "rateToman": 294000
       },
       {
-        "date": "2026-12-06",
+        "date": "1405/09/15",
         "rateToman": 292500
       },
       {
-        "date": "2026-12-07",
+        "date": "1405/09/16",
         "rateToman": 290920
       },
       {
-        "date": "2026-12-08",
+        "date": "1405/09/17",
         "rateToman": 289500
       },
       {
-        "date": "2026-12-09",
+        "date": "1405/09/18",
         "rateToman": 291100
       },
       {
-        "date": "2026-12-10",
+        "date": "1405/09/19",
         "rateToman": 291000
       },
       {
-        "date": "2026-12-12",
+        "date": "1405/09/21",
         "rateToman": 287750
       },
       {
-        "date": "2026-12-13",
+        "date": "1405/09/22",
         "rateToman": 288500
       },
       {
-        "date": "2026-12-14",
+        "date": "1405/09/23",
         "rateToman": 285200
       },
       {
-        "date": "2026-12-15",
+        "date": "1405/09/24",
         "rateToman": 285500
       },
       {
-        "date": "2026-12-16",
+        "date": "1405/09/25",
         "rateToman": 287500
       },
       {
-        "date": "2026-12-17",
+        "date": "1405/09/26",
         "rateToman": 286500
       },
       {
-        "date": "2026-12-19",
+        "date": "1405/09/28",
         "rateToman": 287500
       },
       {
-        "date": "2026-12-20",
+        "date": "1405/09/29",
         "rateToman": 287290
       },
       {
-        "date": "2026-12-21",
+        "date": "1405/09/30",
         "rateToman": 290090
       },
       {
-        "date": "2026-12-22",
+        "date": "1405/10/01",
         "rateToman": 289500
       },
       {
-        "date": "2026-12-24",
+        "date": "1405/10/03",
         "rateToman": 289710
       },
       {
-        "date": "2026-12-26",
+        "date": "1405/10/05",
         "rateToman": 286200
       },
       {
-        "date": "2026-12-27",
+        "date": "1405/10/06",
         "rateToman": 285770
       },
       {
-        "date": "2026-12-28",
+        "date": "1405/10/07",
         "rateToman": 289500
       },
       {
-        "date": "2026-12-29",
+        "date": "1405/10/08",
         "rateToman": 290700
       },
       {
-        "date": "2026-12-30",
+        "date": "1405/10/09",
         "rateToman": 293500
       }
     ]
@@ -551,7 +551,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4220
+        "count": 4221
       },
       "source": "digikala",
       "error": null,
@@ -737,7 +737,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45130
+        "count": 45134
       },
       "source": "digikala",
       "error": null,
@@ -912,8 +912,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 49528100,
-      "rrpPrice": 49528100,
+      "price": 50786700,
+      "rrpPrice": 50786700,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -927,9 +927,9 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 49528100,
+      "minPrice": 50786700,
       "maxPrice": 62590000,
-      "avgPrice": 61027600,
+      "avgPrice": 61087533,
       "history": [
         {
           "t": "1405/09/20",
@@ -1033,8 +1033,8 @@
         },
         {
           "t": "اکنون",
-          "p": 49528100,
-          "rrp": 49528100
+          "p": 50786700,
+          "rrp": 50786700
         }
       ],
       "stale": false
@@ -1245,19 +1245,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55149
+        "count": 55151
       },
       "source": "digikala",
       "error": null,
       "minPrice": 4999000,
       "maxPrice": 9105300,
-      "avgPrice": 7179494,
+      "avgPrice": 7252177,
       "history": [
-        {
-          "t": "1405/09/09",
-          "p": 4999000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/10",
           "p": 4999000,
@@ -1404,7 +1399,7 @@
           "rrp": 14686000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/09",
           "p": 9105300,
           "rrp": 14686000
         }
@@ -1431,7 +1426,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 1777
+        "count": 1778
       },
       "source": "digikala",
       "error": null,
@@ -1606,31 +1601,6 @@
   ],
   "trending": [
     {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2206900,
-      "rrpPrice": 10120000,
-      "discountPercent": 78,
-      "currency": "IRR",
-      "available": true,
-      "seller": "مکس  مکمل",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 21395
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
       "id": "digikala:7158804",
       "dkp": "7158804",
       "url": "https://www.digikala.com/product/dkp-7158804/",
@@ -1650,7 +1620,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 20097
+        "count": 20112
       },
       "source": "digikala",
       "error": null
@@ -1675,32 +1645,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20434
+        "count": 20441
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:11294389",
-      "dkp": "11294389",
-      "url": "https://www.digikala.com/product/dkp-11294389/",
-      "title": "ویال خوراکی ال-کارنیتین عصاره قهوه سبز با طعم پرتقال یوروویتال  بسته 6 عددی",
+      "id": "digikala:13364158",
+      "dkp": "13364158",
+      "url": "https://www.digikala.com/product/dkp-13364158/",
+      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
       "titleEn": "",
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/fc58549f249907e312f1efb77cbd207506c2343b_1683632029.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 2726600,
-      "rrpPrice": 6600000,
-      "discountPercent": 59,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2900000,
+      "rrpPrice": 10120000,
+      "discountPercent": 71,
       "currency": "IRR",
       "available": true,
-      "seller": " دارو کاپ",
+      "seller": "آریاکده طهران",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.2,
-        "count": 6864
+        "rate": 4.5,
+        "count": 21401
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:8423381",
+      "dkp": "8423381",
+      "url": "https://www.digikala.com/product/dkp-8423381/",
+      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
+      "titleEn": "",
+      "brand": "یوروویتال",
+      "category": "سلامت و پزشکی",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 4290000,
+      "rrpPrice": 9900000,
+      "discountPercent": 57,
+      "currency": "IRR",
+      "available": true,
+      "seller": "مشهد فارمسی",
+      "warranty": "تاریخ انقضا بیشتر از شش ماه",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.5,
+        "count": 10294
       },
       "source": "digikala",
       "error": null
@@ -1725,7 +1720,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27165
+        "count": 27179
       },
       "source": "digikala",
       "error": null
@@ -1750,7 +1745,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45385
+        "count": 45388
       },
       "source": "digikala",
       "error": null
@@ -1775,32 +1770,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 31840
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:8423381",
-      "dkp": "8423381",
-      "url": "https://www.digikala.com/product/dkp-8423381/",
-      "title": "کپسول ژلاتینی امگا 3 یوروویتال بسته 30 عددی",
-      "titleEn": "",
-      "brand": "یوروویتال",
-      "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/9d2f1dbce14414b9c17025b20acfcb1abf7f9f99_1651483015.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 5620000,
-      "rrpPrice": 9900000,
-      "discountPercent": 43,
-      "currency": "IRR",
-      "available": true,
-      "seller": "بهفام دارو",
-      "warranty": "تاریخ انقضا بیشتر از شش ماه",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 10290
+        "count": 31846
       },
       "source": "digikala",
       "error": null
@@ -1825,7 +1795,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8738
+        "count": 8742
       },
       "source": "digikala",
       "error": null
@@ -1850,7 +1820,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21719
+        "count": 21725
       },
       "source": "digikala",
       "error": null
@@ -1875,7 +1845,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13146
+        "count": 13149
       },
       "source": "digikala",
       "error": null
@@ -1900,32 +1870,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 6330
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:20109389",
-      "dkp": "20109389",
-      "url": "https://www.digikala.com/product/dkp-20109389/",
-      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
-      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
-      "brand": "سامسونگ",
-      "category": "موبایل",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 414050000,
-      "rrpPrice": 431302000,
-      "discountPercent": 4,
-      "currency": "IRR",
-      "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "فروش ویژه",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.3,
-        "count": 2854
+        "count": 6339
       },
       "source": "digikala",
       "error": null
@@ -1950,7 +1895,57 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25417
+        "count": 25423
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20490694",
+      "dkp": "20490694",
+      "url": "https://www.digikala.com/product/dkp-20490694/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "titleEn": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 4GB Ram Mobile Phone - Vietnam",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/874aae18f993ad077c32ebd9b5948797bcdde9b2_1765798798.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 709990000,
+      "rrpPrice": 736990000,
+      "discountPercent": 4,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "فروش ویژه",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.4,
+        "count": 1652
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:20109389",
+      "dkp": "20109389",
+      "url": "https://www.digikala.com/product/dkp-20109389/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 429980000,
+      "rrpPrice": 429980000,
+      "discountPercent": 0,
+      "currency": "IRR",
+      "available": true,
+      "seller": "آزاد ارتباط",
+      "warranty": "گارانتی 18 ماهه همراه رایان سازان هیراد",
+      "badge": "",
+      "isIncredible": false,
+      "rating": {
+        "rate": 4.3,
+        "count": 2856
       },
       "source": "digikala",
       "error": null
@@ -1975,32 +1970,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 15268
+        "count": 15272
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:4531896",
-      "dkp": "4531896",
-      "url": "https://www.digikala.com/product/dkp-4531896/",
-      "title": "موس مو آیلت مدل Extra Care حجم 200 میلی لیتر",
-      "titleEn": "",
-      "brand": "آیلت",
-      "category": "آرایشی و بهداشتی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3510000,
-      "rrpPrice": 3510000,
+      "id": "digikala:20110012",
+      "dkp": "20110012",
+      "url": "https://www.digikala.com/product/dkp-20110012/",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت ",
+      "titleEn": "Samsung Galaxy A07 Dual SIM Storage 128GB And 4GB RAM Mobile Phone",
+      "brand": "سامسونگ",
+      "category": "موبایل",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 498629000,
+      "rrpPrice": 498629000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": " سی سی",
-      "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.2,
-        "count": 11463
+        "rate": 4.3,
+        "count": 1753
       },
       "source": "digikala",
       "error": null
