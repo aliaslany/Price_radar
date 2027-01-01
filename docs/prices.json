@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T11:47:35.168Z",
+  "updatedAt": "2027-01-01T19:28:34.080Z",
   "usdRate": {
-    "usdToman": 302926,
-    "usdBestSellToman": 302990,
+    "usdToman": 300945,
+    "usdBestSellToman": 301000,
     "source": "nobitex+tgju",
-    "updatedAt": "2027-01-01T11:39:17.073Z",
+    "updatedAt": "2027-01-01T19:28:05.251Z",
     "history": [
       {
         "date": "1405/08/24",
@@ -192,16 +192,11 @@
         "count": 11
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 21945000,
       "maxPrice": 23210000,
-      "avgPrice": 23037667,
+      "avgPrice": 22155833,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 21945000,
-          "rrp": 23100000
-        },
         {
           "t": "1405/09/11",
           "p": 21945000,
@@ -209,122 +204,122 @@
         },
         {
           "t": "1405/09/12",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/13",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/14",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/15",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/16",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/17",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/18",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/19",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/20",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/21",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/22",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/23",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/24",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/25",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/26",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/27",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/28",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/29",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/09/30",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/10/01",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/10/02",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/10/03",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/10/04",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
           "t": "1405/10/05",
-          "p": 23100000,
+          "p": 21945000,
           "rrp": 23100000
         },
         {
@@ -346,9 +341,14 @@
           "t": "1405/10/09",
           "p": 23210000,
           "rrp": 23210000
+        },
+        {
+          "t": "1405/10/10",
+          "p": 23210000,
+          "rrp": 23210000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:646752",
@@ -373,7 +373,7 @@
         "count": 7833
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
       "avgPrice": 11702250,
@@ -529,7 +529,7 @@
           "rrp": 22950000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:16994906",
@@ -551,19 +551,14 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4226
+        "count": 4228
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
-      "minPrice": 30569000,
+      "error": null,
+      "minPrice": 30590000,
       "maxPrice": 34532000,
-      "avgPrice": 31527806,
+      "avgPrice": 31573645,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 30569000,
-          "rrp": 34389000
-        },
         {
           "t": "1405/09/11",
           "p": 30590000,
@@ -710,12 +705,17 @@
           "rrp": 31990000
         },
         {
+          "t": "1405/10/10",
+          "p": 31990000,
+          "rrp": 31990000
+        },
+        {
           "t": "اکنون",
           "p": 34532000,
           "rrp": 40625000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:11801878",
@@ -726,24 +726,24 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/98bb110cefc58dcc0ed96eff8914c2bb3d48d318_1786533653.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 36890000,
-      "rrpPrice": 43400000,
-      "discountPercent": 15,
+      "price": 36900000,
+      "rrpPrice": 36900000,
+      "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "دیجی‌کالا",
-      "warranty": "گارانتی 18 ماهه شرکتی",
-      "badge": "پیشنهاد شگفت انگیز",
-      "isIncredible": true,
+      "seller": "هوشمند تکنو  یوسفی",
+      "warranty": "گارانتی 36 ماهه پدیده نو",
+      "badge": "",
+      "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45151
+        "count": 45170
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 35900000,
       "maxPrice": 44800000,
-      "avgPrice": 39956032,
+      "avgPrice": 39956355,
       "history": [
         {
           "t": "1405/09/11",
@@ -897,11 +897,11 @@
         },
         {
           "t": "اکنون",
-          "p": 36890000,
-          "rrp": 43400000
+          "p": 36900000,
+          "rrp": 36900000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:15375697",
@@ -912,8 +912,8 @@
       "brand": "انکر",
       "category": "هدفون، هدست و هندزفری",
       "image": "https://dkstatics-public.digikala.com/digikala-products/0eae248e4cd04bf87dde85582e941cd0db1428fd_1786571874.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 48954700,
-      "rrpPrice": 48954700,
+      "price": 39649600,
+      "rrpPrice": 39649600,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
@@ -926,10 +926,10 @@
         "count": 229
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
-      "minPrice": 48954700,
+      "error": null,
+      "minPrice": 39649600,
       "maxPrice": 62590000,
-      "avgPrice": 61000295,
+      "avgPrice": 60052145,
       "history": [
         {
           "t": "1405/09/20",
@@ -1032,12 +1032,17 @@
           "rrp": 62590000
         },
         {
+          "t": "1405/10/10",
+          "p": 49446100,
+          "rrp": 62590000
+        },
+        {
           "t": "اکنون",
-          "p": 48954700,
-          "rrp": 48954700
+          "p": 39649600,
+          "rrp": 39649600
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:15148662",
@@ -1048,12 +1053,12 @@
       "brand": "تی پی-لینک",
       "category": "مودم - روتر ADSL",
       "image": "https://dkstatics-public.digikala.com/digikala-products/76880922a73f47c8e2b6e73a01185970919d45d1_1787420216.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90",
-      "price": 77800000,
-      "rrpPrice": 77800000,
+      "price": 79980000,
+      "rrpPrice": 79980000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "پارسا سیستم همدان",
+      "seller": "داده پردازان نور",
       "warranty": "گارانتی 36 ماهه پارس ارتباط افزار",
       "badge": "",
       "isIncredible": false,
@@ -1062,10 +1067,10 @@
         "count": 765
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 63900000,
-      "maxPrice": 77800000,
-      "avgPrice": 70093771,
+      "maxPrice": 79980000,
+      "avgPrice": 70164094,
       "history": [
         {
           "t": "1405/09/11",
@@ -1219,11 +1224,11 @@
         },
         {
           "t": "اکنون",
-          "p": 77800000,
-          "rrp": 77800000
+          "p": 79980000,
+          "rrp": 79980000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:5715766",
@@ -1245,19 +1250,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55177
+        "count": 55193
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 4999000,
       "maxPrice": 9105300,
-      "avgPrice": 7252177,
+      "avgPrice": 7389053,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 4999000,
-          "rrp": 14686000
-        },
         {
           "t": "1405/09/11",
           "p": 4999000,
@@ -1402,9 +1402,14 @@
           "t": "1405/10/09",
           "p": 9105300,
           "rrp": 14686000
+        },
+        {
+          "t": "1405/10/10",
+          "p": 9105300,
+          "rrp": 14686000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:18236685",
@@ -1429,7 +1434,7 @@
         "count": 1788
       },
       "source": "digikala",
-      "error": "stale fallback (HTTP 403)",
+      "error": null,
       "minPrice": 15000000,
       "maxPrice": 17970000,
       "avgPrice": 15739320,
@@ -1585,7 +1590,7 @@
           "rrp": 45000000
         }
       ],
-      "stale": true
+      "stale": false
     },
     {
       "id": "digikala:18506530",
@@ -1615,7 +1620,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 20181
+        "count": 20227
       },
       "source": "digikala",
       "error": null
@@ -1640,32 +1645,32 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20482
+        "count": 20521
       },
       "source": "digikala",
       "error": null
     },
     {
-      "id": "digikala:13364158",
-      "dkp": "13364158",
-      "url": "https://www.digikala.com/product/dkp-13364158/",
-      "title": "کپسول ویتامین ای 400 واحد یوروویتال بسته 40 عددی",
+      "id": "digikala:5113170",
+      "dkp": "5113170",
+      "url": "https://www.digikala.com/product/dkp-5113170/",
+      "title": "کپسول پاورفیت هولیستیکا بسته 32 عددی",
       "titleEn": "",
-      "brand": "یوروویتال",
+      "brand": "هولیستیکا",
       "category": "سلامت و پزشکی",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3400000,
-      "rrpPrice": 10120000,
-      "discountPercent": 66,
+      "image": "https://dkstatics-public.digikala.com/digikala-products/01e69e57425451e11b8cdb63531bd15177ae1173_1620472326.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 2887100,
+      "rrpPrice": 10560000,
+      "discountPercent": 73,
       "currency": "IRR",
       "available": true,
-      "seller": "آریاکده طهران",
+      "seller": "بهدارو رسان",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.5,
-        "count": 21450
+        "rate": 4.4,
+        "count": 6399
       },
       "source": "digikala",
       "error": null
@@ -1690,7 +1695,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10325
+        "count": 10352
       },
       "source": "digikala",
       "error": null
@@ -1715,7 +1720,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27246
+        "count": 27323
       },
       "source": "digikala",
       "error": null
@@ -1740,7 +1745,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 31876
+        "count": 31893
       },
       "source": "digikala",
       "error": null
@@ -1765,7 +1770,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8758
+        "count": 8774
       },
       "source": "digikala",
       "error": null
@@ -1790,7 +1795,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21753
+        "count": 21785
       },
       "source": "digikala",
       "error": null
@@ -1815,7 +1820,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45403
+        "count": 45415
       },
       "source": "digikala",
       "error": null
@@ -1840,7 +1845,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 13165
+        "count": 13187
       },
       "source": "digikala",
       "error": null
@@ -1865,7 +1870,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.6,
-        "count": 6360
+        "count": 6383
       },
       "source": "digikala",
       "error": null
@@ -1879,9 +1884,9 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 64075000,
+      "price": 63036000,
       "rrpPrice": 66604000,
-      "discountPercent": 4,
+      "discountPercent": 5,
       "currency": "IRR",
       "available": true,
       "seller": "دیجی‌کالا",
@@ -1890,7 +1895,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25453
+        "count": 25480
       },
       "source": "digikala",
       "error": null
@@ -1905,42 +1910,17 @@
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
       "price": 435000000,
-      "rrpPrice": 435000000,
-      "discountPercent": 0,
+      "rrpPrice": 443880000,
+      "discountPercent": 2,
       "currency": "IRR",
       "available": true,
-      "seller": "آزاد ارتباط",
-      "warranty": "گارانتی 18 ماهه کسری پارس",
-      "badge": "",
-      "isIncredible": false,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 2868
-      },
-      "source": "digikala",
-      "error": null
-    },
-    {
-      "id": "digikala:13287099",
-      "dkp": "13287099",
-      "url": "https://www.digikala.com/product/dkp-13287099/",
-      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
-      "titleEn": "",
-      "brand": "کیو سی وای",
-      "category": "کالای دیجیتال",
-      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 31100000,
-      "rrpPrice": 31100000,
-      "discountPercent": 0,
-      "currency": "IRR",
-      "available": true,
-      "seller": "کالا تراز",
-      "warranty": "سرویس ویژه دیجی کالا: 7 روز تضمین بازگشت کالا",
-      "badge": "",
-      "isIncredible": false,
-      "rating": {
-        "rate": 4.5,
-        "count": 15282
+        "count": 2885
       },
       "source": "digikala",
       "error": null
@@ -1954,18 +1934,43 @@
       "brand": "سامسونگ",
       "category": "موبایل",
       "image": "https://dkstatics-public.digikala.com/digikala-products/69c8ee8dcb6d825fdb6de8a8515b2a45b4fb7a79_1763385430.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 499990000,
-      "rrpPrice": 499990000,
+      "price": 494990000,
+      "rrpPrice": 505100000,
+      "discountPercent": 2,
+      "currency": "IRR",
+      "available": true,
+      "seller": "دیجی‌کالا",
+      "warranty": "گارانتی 18 ماهه شرکتی",
+      "badge": "پیشنهاد شگفت انگیز",
+      "isIncredible": true,
+      "rating": {
+        "rate": 4.3,
+        "count": 1759
+      },
+      "source": "digikala",
+      "error": null
+    },
+    {
+      "id": "digikala:13287099",
+      "dkp": "13287099",
+      "url": "https://www.digikala.com/product/dkp-13287099/",
+      "title": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC)، نویز کنسلینگ میکروفون (ENC) و پخش صدای محیطی (Transparency)، درگاه شارژ USB Type-C، با قابلیت اتصال به چند دستگاه، کنترل لمسی، مقاوم در برابر آب و گردوغبار",
+      "titleEn": "",
+      "brand": "کیو سی وای",
+      "category": "کالای دیجیتال",
+      "image": "https://dkstatics-public.digikala.com/digikala-products/04b17a7c2be3a34d44411f0e99e1b011e6d981f8_1786533654.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
+      "price": 33700000,
+      "rrpPrice": 33700000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "بهار کیهان ارتباطات",
-      "warranty": "گارانتی 18 ماهه هماهنگ (داریا همراه)",
+      "seller": "اسمارت تکنولوژی قشم",
+      "warranty": "گارانتی 18 ماهه همراه پخش آینده",
       "badge": "",
       "isIncredible": false,
       "rating": {
-        "rate": 4.3,
-        "count": 1754
+        "rate": 4.5,
+        "count": 15289
       },
       "source": "digikala",
       "error": null
@@ -1979,18 +1984,18 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3810000,
-      "rrpPrice": 3810000,
+      "price": 3449300,
+      "rrpPrice": 3449300,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "لوازم آرایشی بهداشتی گلرز",
+      "seller": "مدرنلیز",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.2,
-        "count": 11490
+        "count": 11513
       },
       "source": "digikala",
       "error": null
