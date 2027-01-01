@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T03:06:02.833Z",
+  "updatedAt": "2027-01-01T11:47:35.168Z",
   "usdRate": {
-    "usdToman": 303223,
-    "usdBestSellToman": 303245,
+    "usdToman": 302926,
+    "usdBestSellToman": 302990,
     "source": "nobitex+tgju",
-    "updatedAt": "2027-01-01T03:05:38.977Z",
+    "updatedAt": "2027-01-01T11:39:17.073Z",
     "history": [
       {
         "date": "1405/08/24",
@@ -192,7 +192,7 @@
         "count": 11
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 21945000,
       "maxPrice": 23210000,
       "avgPrice": 23037667,
@@ -348,7 +348,7 @@
           "rrp": 23210000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:646752",
@@ -373,7 +373,7 @@
         "count": 7833
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 3712500,
       "maxPrice": 22491000,
       "avgPrice": 11702250,
@@ -529,7 +529,7 @@
           "rrp": 22950000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:16994906",
@@ -554,7 +554,7 @@
         "count": 4226
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 30569000,
       "maxPrice": 34532000,
       "avgPrice": 31527806,
@@ -715,7 +715,7 @@
           "rrp": 40625000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:11801878",
@@ -740,7 +740,7 @@
         "count": 45151
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 35900000,
       "maxPrice": 44800000,
       "avgPrice": 39956032,
@@ -901,7 +901,7 @@
           "rrp": 43400000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:15375697",
@@ -926,7 +926,7 @@
         "count": 229
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 48954700,
       "maxPrice": 62590000,
       "avgPrice": 61000295,
@@ -1037,7 +1037,7 @@
           "rrp": 48954700
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:15148662",
@@ -1062,7 +1062,7 @@
         "count": 765
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 63900000,
       "maxPrice": 77800000,
       "avgPrice": 70093771,
@@ -1223,7 +1223,7 @@
           "rrp": 77800000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:5715766",
@@ -1248,7 +1248,7 @@
         "count": 55177
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 4999000,
       "maxPrice": 9105300,
       "avgPrice": 7252177,
@@ -1404,7 +1404,7 @@
           "rrp": 14686000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:18236685",
@@ -1429,7 +1429,7 @@
         "count": 1788
       },
       "source": "digikala",
-      "error": null,
+      "error": "stale fallback (HTTP 403)",
       "minPrice": 15000000,
       "maxPrice": 17970000,
       "avgPrice": 15739320,
@@ -1585,7 +1585,7 @@
           "rrp": 45000000
         }
       ],
-      "stale": false
+      "stale": true
     },
     {
       "id": "digikala:18506530",
