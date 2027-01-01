@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T22:28:53.938Z",
+  "updatedAt": "2027-01-01T03:06:02.833Z",
   "usdRate": {
-    "usdToman": 303166,
-    "usdBestSellToman": 303168,
+    "usdToman": 303223,
+    "usdBestSellToman": 303245,
     "source": "nobitex+tgju",
-    "updatedAt": "2026-12-31T22:28:27.934Z",
+    "updatedAt": "2027-01-01T03:05:38.977Z",
     "history": [
       {
         "date": "1405/08/24",
@@ -376,13 +376,8 @@
       "error": null,
       "minPrice": 3712500,
       "maxPrice": 22491000,
-      "avgPrice": 11592000,
+      "avgPrice": 11702250,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 8167500,
-          "rrp": 14850000
-        },
         {
           "t": "1405/09/11",
           "p": 8167500,
@@ -527,6 +522,11 @@
           "t": "1405/10/09",
           "p": 11475000,
           "rrp": 22950000
+        },
+        {
+          "t": "1405/10/10",
+          "p": 11475000,
+          "rrp": 22950000
         }
       ],
       "stale": false
@@ -551,7 +551,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 3.8,
-        "count": 4225
+        "count": 4226
       },
       "source": "digikala",
       "error": null,
@@ -737,7 +737,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 45149
+        "count": 45151
       },
       "source": "digikala",
       "error": null,
@@ -1063,15 +1063,10 @@
       },
       "source": "digikala",
       "error": null,
-      "minPrice": 41780000,
+      "minPrice": 63900000,
       "maxPrice": 77800000,
-      "avgPrice": 68960868,
+      "avgPrice": 70093771,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 41780000,
-          "rrp": 41780000
-        },
         {
           "t": "1405/09/11",
           "p": 65000000,
@@ -1089,8 +1084,8 @@
         },
         {
           "t": "1405/09/14",
-          "p": 68900000,
-          "rrp": 68900000
+          "p": 69000000,
+          "rrp": 69000000
         },
         {
           "t": "1405/09/15",
@@ -1218,6 +1213,11 @@
           "rrp": 75200000
         },
         {
+          "t": "1405/10/10",
+          "p": 76800000,
+          "rrp": 76800000
+        },
+        {
           "t": "اکنون",
           "p": 77800000,
           "rrp": 77800000
@@ -1245,7 +1245,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 55176
+        "count": 55177
       },
       "source": "digikala",
       "error": null,
@@ -1426,19 +1426,14 @@
       "isIncredible": true,
       "rating": {
         "rate": 3.8,
-        "count": 1787
+        "count": 1788
       },
       "source": "digikala",
       "error": null,
       "minPrice": 15000000,
       "maxPrice": 17970000,
-      "avgPrice": 15740310,
+      "avgPrice": 15739320,
       "history": [
-        {
-          "t": "1405/09/10",
-          "p": 15770000,
-          "rrp": 45000000
-        },
         {
           "t": "1405/09/11",
           "p": 15770000,
@@ -1585,7 +1580,7 @@
           "rrp": 45000000
         },
         {
-          "t": "اکنون",
+          "t": "1405/10/10",
           "p": 15490000,
           "rrp": 45000000
         }
@@ -1620,7 +1615,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 20179
+        "count": 20181
       },
       "source": "digikala",
       "error": null
@@ -1645,7 +1640,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 20481
+        "count": 20482
       },
       "source": "digikala",
       "error": null
@@ -1659,18 +1654,18 @@
       "brand": "یوروویتال",
       "category": "سلامت و پزشکی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/e2b0964d6225689b73e05e10d5529102ca6e10ec_1700034169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3000000,
+      "price": 3400000,
       "rrpPrice": 10120000,
-      "discountPercent": 70,
+      "discountPercent": 66,
       "currency": "IRR",
       "available": true,
-      "seller": "داروخانه مکمل کده",
+      "seller": "آریاکده طهران",
       "warranty": "تاریخ انقضا بیشتر از شش ماه",
       "badge": "",
       "isIncredible": false,
       "rating": {
         "rate": 4.5,
-        "count": 21447
+        "count": 21450
       },
       "source": "digikala",
       "error": null
@@ -1695,7 +1690,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.5,
-        "count": 10322
+        "count": 10325
       },
       "source": "digikala",
       "error": null
@@ -1720,7 +1715,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.6,
-        "count": 27245
+        "count": 27246
       },
       "source": "digikala",
       "error": null
@@ -1745,7 +1740,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.4,
-        "count": 31873
+        "count": 31876
       },
       "source": "digikala",
       "error": null
@@ -1770,7 +1765,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.3,
-        "count": 8757
+        "count": 8758
       },
       "source": "digikala",
       "error": null
@@ -1795,7 +1790,7 @@
       "isIncredible": true,
       "rating": {
         "rate": 4.2,
-        "count": 21751
+        "count": 21753
       },
       "source": "digikala",
       "error": null
@@ -1820,7 +1815,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.4,
-        "count": 45402
+        "count": 45403
       },
       "source": "digikala",
       "error": null
@@ -1884,7 +1879,7 @@
       "brand": "پارس خزر",
       "category": "لوازم خانگی برقی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/36d16a652782552ff27f8b534fc7459febd55801_1786910151.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 64071000,
+      "price": 64075000,
       "rrpPrice": 66604000,
       "discountPercent": 4,
       "currency": "IRR",
@@ -1895,7 +1890,7 @@
       "isIncredible": false,
       "rating": {
         "rate": 4.3,
-        "count": 25451
+        "count": 25453
       },
       "source": "digikala",
       "error": null
@@ -1984,12 +1979,12 @@
       "brand": "آیلت",
       "category": "آرایشی و بهداشتی",
       "image": "https://dkstatics-public.digikala.com/digikala-products/439e5918321c205caf8ed66ae80352793fa1182e_1787433984.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/quality,q_80",
-      "price": 3420000,
-      "rrpPrice": 3420000,
+      "price": 3810000,
+      "rrpPrice": 3810000,
       "discountPercent": 0,
       "currency": "IRR",
       "available": true,
-      "seller": "کیلین استور",
+      "seller": "لوازم آرایشی بهداشتی گلرز",
       "warranty": "گارانتی اصالت و سلامت فیزیکی کالا",
       "badge": "",
       "isIncredible": false,
