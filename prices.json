@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T00:54:50.510Z",
+  "updatedAt": "2027-01-02T07:31:13.022Z",
   "usdRate": {
-    "usdToman": 300683,
-    "usdBestSellToman": 300746,
+    "usdToman": 300368,
+    "usdBestSellToman": 300437,
     "source": "nobitex+tgju",
-    "updatedAt": "2027-01-02T00:53:48.886Z",
+    "updatedAt": "2027-01-02T07:30:24.272Z",
     "history": [
       {
         "date": "1405/08/24",
